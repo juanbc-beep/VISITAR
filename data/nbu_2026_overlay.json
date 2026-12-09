@@ -22,10 +22,10 @@
   "ya_en_la_base": 1379,
   "no_vigentes_2026": 436,
   "unico_codigos": 1719,
-  "unico_cambian_ub": 438,
-  "unico_cambian_equivalencia": 222,
-  "unico_pendientes": 5,
-  "unico_alertas": 18,
+  "unico_cambian_ub": 440,
+  "unico_cambian_equivalencia": 224,
+  "unico_pendientes": 4,
+  "unico_alertas": 13,
   "sinonimias": 187,
   "abreviaturas": 541,
   "normativa": 14
@@ -45124,19 +45124,13 @@
    "origen": "Equivalencia ya curada en la app"
   },
   "60660307": {
-   "ub": 25.0,
+   "ub": 10.0,
    "ub_app": 10.0,
-   "nbu2026": "667435",
-   "nbu2026_det": "METANOL - sangre",
-   "nbu2026_ub": 25.0,
+   "nbu2026": "660017",
+   "nbu2026_det": "ALCOHOL ETÍLICO - sangre (ALCOHOLEMIA)",
+   "nbu2026_ub": 10.0,
    "nbu2026_estado": "vigente",
-   "origen": "Excel · hoja «Cambios aplicados»",
-   "alerta": {
-    "motivo": "El código 2026 667435 «METANOL - sangre» ya es el equivalente de U64667435 «METANOL PLASMÁTICO». Esta práctica quedaría facturada con la determinación de la otra.",
-    "candidato": "660307 ETANOL, ALCOHOL ETÍLICO - urinario. (ALCOLURIA) (U.B. 10.0)",
-    "ub_conservada": 25.0,
-    "ub_anterior": 10.0
-   }
+   "origen": "Decisión del usuario · libro de resultado 2026"
   },
   "60660308": {
    "ub": 5.0,
@@ -51517,13 +51511,7 @@
    "nbu2026_det": "DROGAS de ABUSO screening (x cada analito - ver Norma)",
    "nbu2026_ub": 15.0,
    "nbu2026_estado": "vigente",
-   "origen": "Excel · hoja «Cambios aplicados»",
-   "alerta": {
-    "motivo": "El código 2026 661050 «DROGAS de ABUSO screening (x cada analito - ver Norma)» ya es el equivalente de U61661050 «Drogas de abuso screening». Esta práctica quedaría facturada con la determinación de la otra.",
-    "candidato": "662688 ANFETAMINAS / METANFETAMINAS, confirmatorio (U.B. 120.0)",
-    "ub_conservada": 15.0,
-    "ub_anterior": 11.2
-   }
+   "origen": "Decisión del usuario · libro de resultado 2026"
   },
   "64662700": {
    "ub": 330.0,
@@ -52582,13 +52570,7 @@
    "nbu2026_det": "MUCOSA GÁSTRICA, Ac. Anti- (IFI)",
    "nbu2026_ub": 19.0,
    "nbu2026_estado": "vigente",
-   "origen": "Excel · hoja «Cambios aplicados»",
-   "alerta": {
-    "motivo": "El código 2026 667614 «MUCOSA GÁSTRICA, Ac. Anti- (IFI)» ya es el equivalente de U64667623 «MUCOSA GÁSTRICA, Ac. Anti». Esta práctica quedaría facturada con la determinación de la otra.",
-    "candidato": null,
-    "ub_conservada": 19.0,
-    "ub_anterior": 9.0
-   }
+   "origen": "Decisión del usuario · libro de resultado 2026"
   },
   "64663580": {
    "ub": 14.0,
@@ -53356,13 +53338,13 @@
    "origen": "Excel · hoja «Cambios aplicados»"
   },
   "64664204": {
-   "ub": 412.0,
+   "ub": 230.0,
    "ub_app": 412.0,
    "nbu2026": "664204",
    "nbu2026_det": "CROSS MATCH, DONANTE - Citom. de Flujo",
    "nbu2026_ub": 230.0,
    "nbu2026_estado": "vigente",
-   "origen": "Sin cambios — decisión del usuario en la hoja 7"
+   "origen": "Decisión del usuario · libro de resultado 2026"
   },
   "64664213": {
    "ub": 190.0,
@@ -58216,19 +58198,13 @@
    "origen": "Equivalencia ya curada en la app"
   },
   "64668588": {
-   "ub": 60.0,
+   "ub": 30.0,
    "ub_app": 60.0,
-   "nbu2026": "668588",
-   "nbu2026_det": "PROPAZINA",
-   "nbu2026_ub": 60.0,
+   "nbu2026": "667289",
+   "nbu2026_det": "MACROPROLACTINEMIA",
+   "nbu2026_ub": 30.0,
    "nbu2026_estado": "vigente",
-   "origen": "Equivalencia ya curada en la app",
-   "alerta": {
-    "motivo": "El nombre del Único y la determinación 2026 668588 «PROPAZINA» no comparten ningún término: el cruce es por número, no por práctica.",
-    "candidato": "660759 PROLACTINA (Prl) (U.B. 10.0)",
-    "ub_conservada": 60.0,
-    "ub_anterior": 60.0
-   }
+   "origen": "Decisión del usuario · libro de resultado 2026"
   },
   "64668597": {
    "ub": 23.0,
@@ -59869,19 +59845,13 @@
    "origen": "Excel · hoja «Cambios aplicados»"
   },
   "64669930": {
-   "ub": 4.0,
+   "ub": 0.0,
    "ub_app": 4.0,
-   "nbu2026": "669930",
-   "nbu2026_det": "VLDL-COLESTEROL, LIPOPROTEINA DE MUY BAJA DENSIDAD.",
-   "nbu2026_ub": 4.0,
-   "nbu2026_estado": "vigente",
-   "origen": "Equivalencia ya curada en la app",
-   "alerta": {
-    "motivo": "El código 2026 669930 «VLDL-COLESTEROL, LIPOPROTEINA DE MUY BAJA DENSIDAD.» ya es el equivalente de U64667195 «LIPOPROTEÍNA de MUY BAJA DENSIDAD (VLDL-Colesterol)». Esta práctica quedaría facturada con la determinación de la otra.",
-    "candidato": null,
-    "ub_conservada": 4.0,
-    "ub_anterior": 4.0
-   }
+   "nbu2026": "663158",
+   "nbu2026_det": "BRUCELLA ABORTUS, REACCIÓN DE WRIGHT",
+   "nbu2026_ub": 0.0,
+   "nbu2026_estado": "sin U.B. propia",
+   "origen": "Decisión del usuario · libro de resultado 2026"
   },
   "64669939": {
    "ub": 10.0,
@@ -60128,13 +60098,6 @@
    "de": 0.0,
    "a": 30.0,
    "nbu2026": "660299"
-  },
-  {
-   "unico": "60660307",
-   "practica": "Etanol toxico en sangre",
-   "de": 10.0,
-   "a": 25.0,
-   "nbu2026": "667435"
   },
   {
    "unico": "60660354",
@@ -61649,6 +61612,13 @@
    "nbu2026": "664196"
   },
   {
+   "unico": "64664204",
+   "practica": "CROSS MATCH, DONANTE",
+   "de": 412.0,
+   "a": 230.0,
+   "nbu2026": "664204"
+  },
+  {
    "unico": "64664213",
    "practica": "CROSS MATCH, DONANTE - Citom. de Flujo",
    "de": 65.0,
@@ -62671,6 +62641,13 @@
    "nbu2026": "668563"
   },
   {
+   "unico": "64668588",
+   "practica": "PROLACTINA FORMAS MOLECULARES",
+   "de": 60.0,
+   "a": 30.0,
+   "nbu2026": "667289"
+  },
+  {
    "unico": "64668606",
    "practica": "PROTEÍNA BÁSICA de MIELINA",
    "de": 120.0,
@@ -63007,6 +62984,13 @@
    "nbu2026": "663159"
   },
   {
+   "unico": "64669930",
+   "practica": "WRIGHT, Test",
+   "de": 4.0,
+   "a": 0.0,
+   "nbu2026": "663158"
+  },
+  {
    "unico": "64669964",
    "practica": "Yo (PCA-1), Ac. Anti",
    "de": 78.4,
@@ -63047,9 +63031,9 @@
    "unico": "60660307",
    "practica": "Etanol toxico en sangre",
    "de": "660307",
-   "a": "667435",
-   "det": "METANOL - sangre",
-   "origen": "Excel · hoja «Cambios aplicados»"
+   "a": "660017",
+   "det": "ALCOHOL ETÍLICO - sangre (ALCOHOLEMIA)",
+   "origen": "Decisión del usuario · libro de resultado 2026"
   },
   {
    "unico": "60660418",
@@ -63273,7 +63257,7 @@
    "de": "662692",
    "a": "661050",
    "det": "DROGAS de ABUSO screening (x cada analito - ver Norma)",
-   "origen": "Excel · hoja «Cambios aplicados»"
+   "origen": "Decisión del usuario · libro de resultado 2026"
   },
   {
    "unico": "64662708",
@@ -63441,7 +63425,7 @@
    "de": "663555",
    "a": "667614",
    "det": "MUCOSA GÁSTRICA, Ac. Anti- (IFI)",
-   "origen": "Excel · hoja «Cambios aplicados»"
+   "origen": "Decisión del usuario · libro de resultado 2026"
   },
   {
    "unico": "64663580",
@@ -64468,6 +64452,14 @@
    "origen": "Excel · hoja «Cambios aplicados»"
   },
   {
+   "unico": "64668588",
+   "practica": "PROLACTINA FORMAS MOLECULARES",
+   "de": "668588",
+   "a": "667289",
+   "det": "MACROPROLACTINEMIA",
+   "origen": "Decisión del usuario · libro de resultado 2026"
+  },
+  {
    "unico": "64668700",
    "practica": "PRUEBA DE CLEMENTS",
    "de": "668700",
@@ -64788,6 +64780,14 @@
    "origen": "Excel · hoja «Cambios aplicados»"
   },
   {
+   "unico": "64669930",
+   "practica": "WRIGHT, Test",
+   "de": "669930",
+   "a": "663158",
+   "det": "BRUCELLA ABORTUS, REACCIÓN DE WRIGHT",
+   "origen": "Decisión del usuario · libro de resultado 2026"
+  },
+  {
    "unico": "64669964",
    "practica": "Yo (PCA-1), Ac. Anti",
    "de": "669964",
@@ -64830,14 +64830,6 @@
    "motivo": "El usuario la dejó pendiente en la hoja 7."
   },
   {
-   "unico": "64664204",
-   "practica": "CROSS MATCH, DONANTE",
-   "ub_app": 412.0,
-   "nbu_asignado": "664204",
-   "ub2026": 230,
-   "motivo": "Marcada «Corregir el código», pero falta decidir a cuál."
-  },
-  {
    "unico": "64664230",
    "practica": "CROSS MATCH, FAMILIAR",
    "ub_app": 180.0,
@@ -64863,39 +64855,6 @@
   }
  ],
  "unico_alertas": [
-  {
-   "unico": "60660307",
-   "practica": "Etanol toxico en sangre",
-   "nbu2026": "667435",
-   "det": "METANOL - sangre",
-   "de": 10.0,
-   "a": 25.0,
-   "motivo": "El código 2026 667435 «METANOL - sangre» ya es el equivalente de U64667435 «METANOL PLASMÁTICO». Esta práctica quedaría facturada con la determinación de la otra.",
-   "candidato": "660307 ETANOL, ALCOHOL ETÍLICO - urinario. (ALCOLURIA) (U.B. 10.0)",
-   "mueve_valor": true
-  },
-  {
-   "unico": "64662692",
-   "practica": "ANFETAMINAS, Urinarias",
-   "nbu2026": "661050",
-   "det": "DROGAS de ABUSO screening (x cada analito - ver Norma)",
-   "de": 11.2,
-   "a": 15.0,
-   "motivo": "El código 2026 661050 «DROGAS de ABUSO screening (x cada analito - ver Norma)» ya es el equivalente de U61661050 «Drogas de abuso screening». Esta práctica quedaría facturada con la determinación de la otra.",
-   "candidato": "662688 ANFETAMINAS / METANFETAMINAS, confirmatorio (U.B. 120.0)",
-   "mueve_valor": true
-  },
-  {
-   "unico": "64663555",
-   "practica": "CELULAS PARIETALES, Ac. Anti",
-   "nbu2026": "667614",
-   "det": "MUCOSA GÁSTRICA, Ac. Anti- (IFI)",
-   "de": 9.0,
-   "a": 19.0,
-   "motivo": "El código 2026 667614 «MUCOSA GÁSTRICA, Ac. Anti- (IFI)» ya es el equivalente de U64667623 «MUCOSA GÁSTRICA, Ac. Anti». Esta práctica quedaría facturada con la determinación de la otra.",
-   "candidato": null,
-   "mueve_valor": true
-  },
   {
    "unico": "64667879",
    "practica": "OPIACEOS",
@@ -65029,17 +64988,6 @@
    "mueve_valor": false
   },
   {
-   "unico": "64668588",
-   "practica": "PROLACTINA FORMAS MOLECULARES",
-   "nbu2026": "668588",
-   "det": "PROPAZINA",
-   "de": 60.0,
-   "a": 60.0,
-   "motivo": "El nombre del Único y la determinación 2026 668588 «PROPAZINA» no comparten ningún término: el cruce es por número, no por práctica.",
-   "candidato": "660759 PROLACTINA (Prl) (U.B. 10.0)",
-   "mueve_valor": false
-  },
-  {
    "unico": "64669170",
    "practica": "STRESS OXIDATIVO PERFIL BÁSICO",
    "nbu2026": "669170",
@@ -65047,17 +64995,6 @@
    "de": 90.0,
    "a": 90.0,
    "motivo": "El nombre del Único y la determinación 2026 669170 «STREPTOCOCCUS PNEUMONIAE - PCR» no comparten ningún término: el cruce es por número, no por práctica.",
-   "candidato": null,
-   "mueve_valor": false
-  },
-  {
-   "unico": "64669930",
-   "practica": "WRIGHT, Test",
-   "nbu2026": "669930",
-   "det": "VLDL-COLESTEROL, LIPOPROTEINA DE MUY BAJA DENSIDAD.",
-   "de": 4.0,
-   "a": 4.0,
-   "motivo": "El código 2026 669930 «VLDL-COLESTEROL, LIPOPROTEINA DE MUY BAJA DENSIDAD.» ya es el equivalente de U64667195 «LIPOPROTEÍNA de MUY BAJA DENSIDAD (VLDL-Colesterol)». Esta práctica quedaría facturada con la determinación de la otra.",
    "candidato": null,
    "mueve_valor": false
   }

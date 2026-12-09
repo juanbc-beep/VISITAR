@@ -57,6 +57,42 @@ RENUMERADAS_HOJA8 = {
 }
 
 
+# Las correcciones que el usuario escribió en el libro de resultado
+# (`docs/RESULTADO_NBU_2026.xlsx`, hojas «⚑ Cruces a revisar» y «Pendientes»), al
+# revisar lo que ya estaba cargado. Es la autoridad más alta: le gana a todo lo
+# anterior, incluido el Excel original, porque es su decisión mirando el resultado.
+#
+# El valor va escrito sólo donde él lo escribió. Donde puso `None` se aplica la
+# regla de siempre —la U.B. del 2026 cuando es un valor real— y queda anotado
+# acá, porque no es lo mismo «lo decidió él» que «lo resolvió la regla».
+#
+# Marcarlas como decisión suya además APAGA la alerta de cruce: cuatro de estas
+# seis mandan dos códigos del Único al mismo código 2026, que es justamente lo
+# que la alerta detecta. Ya lo miró; volver a marcárselo sería ruido.
+DECISIONES_RESULTADO = {
+    "60660307": ("660017", 10.0,
+                 "«Etanol tóxico en sangre» no es metanol: va a ALCOHOL ETÍLICO - sangre "
+                 "(ALCOHOLEMIA), 10 U.B. Apuntaba al 667435 METANOL - sangre por el Excel. "
+                 "Comparte destino con U60660017 «Alcoholemia»: en el Único la misma "
+                 "determinación está dos veces."),
+    "64662692": ("661050", None,
+                 "ANFETAMINAS urinarias: confirmado en DROGAS de ABUSO screening, "
+                 "que es donde el 2026 juntó las drogas de abuso una por una."),
+    "64663555": ("667614", None,
+                 "CÉLULAS PARIETALES Ac. Anti-: confirmado en MUCOSA GÁSTRICA Ac. Anti- "
+                 "(IFI), que es la misma determinación con el nombre del 2026."),
+    "64664204": ("664204", None,
+                 "CROSS MATCH, DONANTE → por citometría de flujo. ⚠️ La U.B. la resuelve "
+                 "la regla: 412 → 230, que es lo que el 2026 le pone al 664204."),
+    "64668588": ("667289", 30.0,
+                 "PROLACTINA FORMAS MOLECULARES → MACROPROLACTINEMIA, 30 U.B. El 668588 "
+                 "del 2026 es PROPAZINA, un herbicida."),
+    "64669930": ("663158", 0.0,
+                 "WRIGHT Test → BRUCELLA ABORTUS, REACCIÓN DE WRIGHT. El 2026 le pone "
+                 "0,0: se hace, pero no se factura aparte. El 669930 es VLDL-colesterol."),
+}
+
+
 def leer_decisiones():
     """Lee la columna «Tu decisión» de la hoja 7 del libro que devolvió el usuario."""
     wb = openpyxl.load_workbook(DEC, data_only=True)
@@ -281,8 +317,20 @@ def main():
                                    and c not in CODIGO_ELEGIDO))
         if quieto:
             nbu, origen = equ, "Sin cambios — decisión del usuario en la hoja 7"
+
+        # Lo último, porque es lo más nuevo: lo que corrigió mirando el resultado ya
+        # cargado. Saca de «pendientes» a la que resolvió y desarma el «quieto».
+        ub_escrita = None
+        if c in DECISIONES_RESULTADO:
+            nbu, ub_escrita, _ = DECISIONES_RESULTADO[c]
+            origen = "Decisión del usuario · libro de resultado 2026"
+            quieto = False
+            pendientes = [x for x in pendientes if x["unico"] != c]
+
         p = pdf.get(nbu) if nbu else None
-        if quieto:
+        if ub_escrita is not None:
+            ub = ub_escrita                  # la escribió él, no se discute
+        elif quieto:
             ub = ub_app                      # ni el Excel ni el 2026 la mueven
         elif p and p["ub"] not in (None, 0):
             ub = p["ub"]                     # ← la regla de valor

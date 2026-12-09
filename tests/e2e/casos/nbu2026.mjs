@@ -66,7 +66,7 @@ async function main() {
       o['Estado en el NBU 2026'] = false;
       localStorage.setItem('nbu-secs', JSON.stringify(o));
     });
-    await abrir('U60660307');
+    await abrir('U64662743');
     const aviso = page.locator('#drawer .e26-aviso');
     afirmar(await aviso.count() > 0, 'el cruce a revisar tiene que estar en la ficha');
     afirmar(await aviso.first().isVisible(),
@@ -111,7 +111,7 @@ async function main() {
     for (const f of ['renum2026', 'nuevo2026']) {
       afirmar(await contar(f) > 0, `el filtro «${f}» no devolvió ninguna práctica en el NBU`);
     }
-    /* Las 18 alertas de cruce son del Único: el listado arranca en Laboratorio (NBU) y ahí
+    /* Las 13 alertas de cruce son del Único: el listado arranca en Laboratorio (NBU) y ahí
        el filtro daría cero con razón. Se cambia de nomenclador, que es lo que haría quien
        las va a revisar. */
     await page.click('.modebtn[data-mode="UNICO"]');

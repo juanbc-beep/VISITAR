@@ -10,7 +10,7 @@
 > · En la base: **1.379 actualizadas · 237 nuevas · 66 renumeradas · 584 U.B. movidas ·
 > 436 fuera de la edición** (se conservan rotuladas, no se borran: siguen apareciendo en
 > facturación vieja).
-> · En el Único: **222 equivalencias reapuntadas · 479 U.B. actualizadas · 18 cruces con
+> · En el Único: **224 equivalencias reapuntadas · 440 U.B. actualizadas · 13 cruces con
 > alerta** (`alerta_cruce_2026`, filtro «⚑ Cruce a revisar» en la app).
 > · Nuevo en la ficha: sección **«Estado en el NBU 2026»** y **«Auditoría de
 > autorizaciones»** (`auditoria_autorizacion`), separada de la de facturación.
@@ -2624,15 +2624,35 @@ y uno de los dos coincide casi palabra por palabra con su nombre) y **sin raíz 
 Compara **raíces**, no palabras: tira el `ANTI-`/`PARA-` del principio y el `-EMIA`/`-URIA`
 del final, y deja fuera las palabras de material y método (`plasmático`, `citometría de
 flujo`, `panel`…), que aparecen en cientos de prácticas y hacen parecer parecido a cualquier
-par. Quedan **18** y ninguna cambia de valor sola: la U.B. que aprobó el usuario se respeta y
+par. Quedan **13** y ninguna cambia de valor sola: la U.B. que aprobó el usuario se respeta y
 la alerta viaja hasta la ficha y la auditoría. **No se revierte en silencio una decisión suya.**
 
-**El caso que conviene mirar primero**: `U60660307` «Etanol tóxico en sangre» quedó mapeado a
-`667435 METANOL - sangre` (10 → 25 U.B.) por la hoja «Cambios aplicados». Etanol no es
-metanol, el `667435` ya es el equivalente de `U64667435 METANOL PLASMÁTICO`, y el `660017
-ALCOHOL ETÍLICO - sangre (ALCOHOLEMIA)` del 2026 trae «ETANOL - sangre» entre sus sinonimias.
-La corrección probablemente sea `660017` (10 U.B.) o `660307` (10 U.B.); está sin tocar
-esperando la decisión.
+**Segunda tanda de decisiones: el libro de resultado corregido.** El usuario revisó
+`docs/RESULTADO_NBU_2026.xlsx` y devolvió seis correcciones, que viven en
+`DECISIONES_RESULTADO` dentro de `unico_ub_2026.py` y **mandan sobre todo lo demás** (son lo
+último de la cascada; el código que él escribió no se discute, y la fila sale de `pendientes`
+y de las alertas):
+
+| Único | Iba a | Quedó en | Por qué |
+|---|---|---|---|
+| `60660307` Etanol tóxico en sangre | `667435` METANOL - sangre | **`660017`** ALCOHOLEMIA, 10 U.B. | etanol no es metanol |
+| `64662692` Anfetaminas urinarias | — | **`661050`** DROGAS DE ABUSO, screening | |
+| `64663555` Células parietales Ac. Anti- | — | **`667614`** MUCOSA GÁSTRICA Ac. Anti- (IFI) | |
+| `64664204` Cross match donante | pendiente | **`664204`** (por citometría de flujo) | la U.B. la resolvió la regla: 412 → 230 |
+| `64668588` Prolactina formas moleculares | `668588` PROPAZINA (un herbicida) | **`667289`** MACROPROLACTINEMIA, 30 U.B. | |
+| `64669930` Wright test | `669930` VLDL-colesterol | **`663158`** BRUCELLA ABORTUS, R. DE WRIGHT, 0,0 | el 2026 lo lista **en desuso** |
+
+⚠️ **Sólo se leen las filas que él editó.** En la primera lectura metí `64664230` «Cross match
+familiar» porque estaba al lado; el diff mostraba que no lo había tocado y volvió a
+`pendientes`. Las otras 12 alertas las miró y las dejó como estaban — eso **no** es aceptarlas:
+siguen marcadas hasta que lo diga.
+
+⚠️ **Al cambiar la equivalencia hay que refrescar *todo* lo que viene del equivalente**, no
+sólo la U.B.: `repropagar_unico_lab()` copia `nbu_valor`, `flags`, `norma`, `frecuencia`,
+`seriado`, `relaciones`, `anula`, `sinonimos`, `abreviaturas` **y `referencias`**. La última
+faltaba y el `U64668588`, ya apuntando a `MACROPROLACTINEMIA`, seguía diciendo «remite a la
+norma general 668327 — PESTICIDAS NITROGENADOS», heredada de cuando ese número era PROPAZINA.
+Es el mismo error que la referencia inversa: reapuntar sólo la ida deja la vuelta mintiendo.
 
 **El pipeline (reproducible entero desde el repo).**
 
@@ -2678,7 +2698,7 @@ irían separando en la primera corrección.
 |---|---|
 | Base | **6.478 → 6.715** códigos |
 | NBU | 1.379 actualizadas · **237 nuevas** · **66 renumeradas** · 584 U.B. movidas · **436 fuera de la edición 2026** |
-| Único (lab) | **222** equivalencias reapuntadas · **479** U.B. actualizadas · **18** alertas de cruce · 5 pendientes |
+| Único (lab) | **224** equivalencias reapuntadas · **440** U.B. actualizadas · **13** alertas de cruce · 4 pendientes |
 | Auditorías | 3.771 fichas con auditoría de facturación y de autorizaciones |
 
 **Los cinco estados 2026** (campo `nbu2026.estado`, se muestran en la ficha):
@@ -2716,10 +2736,15 @@ irían separando en la primera corrección.
 11 hojas, con la marca compartida en `scripts/estilo_xlsx.py` (estaba dentro de
 `verificar_nbu2026.py` y el segundo libro la iba a copiar).
 
-**Lo que quedó pendiente de criterio del usuario** (5 códigos del Único, sin tocar — conservan
-su U.B. y su equivalencia anterior): `64662375` Ácidos grasos saturados · `64664204` Cross
-match donante · `64664230` Cross match familiar · `64667144` Linfocitos B totales ·
-`64667170` Linfocitos T totales. Están en `data/unico_ub_2026.json` → `pendientes`.
+**Lo que quedó pendiente de criterio del usuario** (4 códigos del Único, sin tocar — conservan
+su U.B. y su equivalencia anterior): `64662375` Ácidos grasos saturados · `64664230` Cross
+match familiar · `64667144` Linfocitos B totales · `64667170` Linfocitos T totales. Están en
+`data/unico_ub_2026.json` → `pendientes`.
+
+**Idempotencia del pipeline.** `unico_ub_2026.py` parte de `valor.ub_edicion_anterior` y
+`equivalencia_edicion_anterior` cuando existen, así que correrlo sobre la base ya actualizada
+da exactamente los mismos números en vez de «0 cambian de U.B.». Es lo que permite aplicar una
+tanda nueva de decisiones sin reconstruir desde cero.
 
 ---
 

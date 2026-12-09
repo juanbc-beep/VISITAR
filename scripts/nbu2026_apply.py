@@ -405,6 +405,11 @@ def repropagar_unico_lab(records, OV):
             sv = src.get("valor") or {}
             r["nbu_valor"] = {k: sv[k] for k in ("ub", "ub_vigente", "ub_2026", "ub_fuente")
                               if k in sv}
+            # Las referencias a normas generales también son del equivalente, no del
+            # código del Único: dejar las viejas mandaba a leer la norma de pesticidas
+            # nitrogenados desde «Prolactina, formas moleculares», heredada de cuando
+            # ese número era PROPAZINA.
+            r["referencias"] = list(src.get("referencias") or [])
             r["flags"] = dict(src.get("flags") or {})
             r["norma"] = src.get("norma")
             r["frecuencia"] = list(src.get("frecuencia") or [])
