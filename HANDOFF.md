@@ -1,8 +1,20 @@
 # TRASPASO DE SESIÓN — Manual Inteligente Unificado (VISITAR SRL)
 
 > Documento para retomar el trabajo en una sesión nueva sobre **la misma app**.
-> Última actualización: 2026-09-29, rama `claude/nomenclador-sweep-continue-1ayph3`
-> (sobre `claude/unified-medical-codes-manual-o9nw1w`, que ya trae mergeado el PR #58).
+> Última actualización: 2026-12-09, rama `claude/vigilant-curie-ie3jkx`.
+>
+> **⏳ NBU 2026: verificación del cruce lista; la app TODAVÍA NO se tocó (9/12/2026)** — salió
+> la actualización 2026 del NBU (CUBRA). Se leyó el PDF oficial (`data/nbu2026.pdf` →
+> `scripts/parse_nbu2026.py` → `data/nbu_2026.json`, **1.616 prácticas**) y se cruzó contra el
+> Único (`data/unico_ub_2026.xlsx`, que ya trae la U.B. 2026 aplicada) y contra la base de la
+> app. Resultado en **`docs/VERIFICACION_NBU_2026.xlsx`** (`scripts/verificar_nbu2026.py`).
+> ⚠️ **El cruce entre nomencladores NO es por número**: el NBU 2026 renumeró prácticas y en
+> **212 de los 451 cambios** el código NBU 2026 no es el sufijo del código del Único (p. ej.
+> el Único `60660418` «Glucosa 6-fosfato» NO es el NBU 2026 `660418`, que es «Glucosa en
+> orina»). Cruzar por número le pone a una práctica la U.B. de otra. Orden de preferencia:
+> código de la hoja «Cambios aplicados» → equivalencia curada en la base → sufijo.
+> Pendiente antes de tocar la base: las **36 decisiones** de la hoja «7 · Único · a revisar» y
+> qué hacer con los **436 códigos NBU que salieron de la edición 2026**. Ver **4.13**.
 >
 > **✅ U.B. faltantes del NBU completadas con el PDF «NBU CUBRA 2012» (1/10/2026)** — se
 > cargó la U.B. en **100 códigos que no tenían ninguna** (`valor.ub`). **No se cambió ninguna
@@ -2555,6 +2567,72 @@ se escribió con `json.dumps(…, ensure_ascii=False, separators=(',',':'))`, qu
 v2016: 15»**; `660001` (fuera del PDF) igual; la ficha del Único cita «CUBRA 2012: 6»; y los
 datos: sólo los 100 llevan `ub_fuente` y los 114 que difieren conservan la U.B. de la base.
 `scripts/comprobar_datos.mjs` sin errores.
+
+### 4.13 NBU 2026: verificación del cruce (9/12/2026) — ⏳ la app todavía no se tocó
+
+**Pedido.** Salió la **actualización 2026** del NBU (CUBRA). El usuario pasó el PDF oficial
+y un Excel del Único con la U.B. 2026 ya aplicada, y pidió **verificar que el cruce entre
+los dos nomencladores haga la equivalencia** antes de tocar la app.
+
+**Fuentes, todas versionadas.**
+
+| Archivo | Qué es |
+|---|---|
+| `data/nbu2026.pdf` | PDF oficial «NBU — Versión 2012 · Actualización 2026», 131 págs. |
+| `data/nbu_2026.json` | la tabla leída del PDF: **1.616 códigos** (`scripts/parse_nbu2026.py`) |
+| `data/unico_ub_2026.xlsx` | el Único con la U.B. 2026 aplicada; su hoja «Cambios aplicados» trae **el código NBU 2026 explícito por fila** |
+| `docs/VERIFICACION_NBU_2026.xlsx` | el libro de verificación, 10 hojas (`scripts/verificar_nbu2026.py`) |
+
+**Cómo se lee el PDF.** `pdftotext -layout` separa cada fila de la tabla con una línea en
+blanco: el parser ancla en el **bloque**, no en el renglón, porque el nombre de la práctica
+se parte en varias líneas y el código queda centrado. El código, la U.B. y la frecuencia
+salen siempre de la línea del código. **`PP` ≠ `0,0`**: `PP` es por presupuesto (queda en
+`None`); `0,0` es un valor real y quiere decir que la práctica **no se factura aparte**
+porque quedó incluida dentro de otro código (p. ej. BICARBONATO dentro de `660005`).
+
+**Control de la lectura.** Las **451** filas de «Cambios aplicados» del Excel se contrastaron
+contra la U.B. que el parser leyó del PDF: **coinciden las 451, 0 diferencias**.
+
+**⚠️ EL CRUCE NO ES POR NÚMERO (no re-litigar).** El Único de laboratorio es el NBU con dos
+dígitos de prefijo (3.0), pero **el NBU 2026 renumeró prácticas**: en **212 de los 451
+cambios** el código NBU 2026 no es el sufijo del código del Único. Ejemplos de lo que pasa
+si se cruza por número: el Único `60660418` «Glucosa 6-fosfato» agarraría la U.B. de
+`660418` «Glucosa **en orina**»; `64662277` «Ácido **mucónico**» la de `662277` «Ácido
+**micofenólico**»; `64667144` «Linfocitos **B** totales» la de `667144` «Linfocitos **T**
+reguladores». (El conflicto `660417`/`660418` ya venía anotado en 4.12.) Orden de
+preferencia para resolver cada equivalencia, en `verificar_nbu2026.py`:
+**(1)** código NBU de la hoja «Cambios aplicados» → **(2)** equivalencia ya curada en la
+base → **(3)** sufijo del código del Único.
+
+**Dónde quedó parado cada lado.**
+
+- **Único (1.719)**: 451 actualizadas por el Excel · 841 ya coincidían · 301 sin par en 2026
+  · 90 el NBU 2026 las pasa a presupuesto · **36 a decidir**.
+- **NBU (1.815 en la base, U.B. 2016)**: 961 coinciden · **312 cambian de U.B.** · **237
+  nuevos** en 2026 · **436 salieron** de la edición 2026 · 106 pasan a presupuesto.
+
+**Pendiente antes de tocar `nbu_db.json` (es lo que falta para arrancar):**
+
+1. Las **36 decisiones** de la hoja «7 · Único · a revisar». De ésas, 4 son renumeración
+   pura (misma práctica, otro número, **misma U.B.**: Ácido mucónico → `662279`, Dengue IgM
+   → `664363`, Histamina urinaria → `666225`, Gangliósido asialo GM1 → `665529`), 16 no se
+   tocan porque el 2026 les quitó la U.B. propia, y 16 necesitan criterio del usuario.
+2. Qué hacer con los **436 códigos NBU que salieron de la edición 2026**. Propuesta puesta
+   sobre la mesa: **conservarlos con su valor histórico** y rotularlos «no vigente en el NBU
+   2026», en vez de borrarlos.
+3. Decidir si los `0,0` y los `PP` del 2026 se cargan como valor oficial con cartel
+   explicativo en la ficha, o se conserva el valor anterior.
+
+**Todavía no se cambió nada de la app**: ni `data/nbu_db.json`, ni `web/index.html`, ni
+`assemble.py`. El trabajo de esta sesión es sólo lectura + verificación, y es reproducible
+entero desde el repo:
+
+```
+pdftotext -layout data/nbu2026.pdf /tmp/nbu2026.txt
+python3 scripts/parse_nbu2026.py /tmp/nbu2026.txt data/nbu_2026.json
+python3 scripts/verificar_nbu2026.py
+```
+
 
 ---
 
