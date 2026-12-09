@@ -32,7 +32,15 @@ concurrency:
 
 jobs:
   interfaz:
-    runs-on: ubuntu-latest
+    # Fijado a 24.04 a proposito, no «ubuntu-latest». GitHub movio «latest» a
+    # Ubuntu 26.04 y Playwright 1.56.1 no trae navegador para esa imagen: el paso
+    # de instalacion muere con «Playwright does not support chromium on
+    # ubuntu26.04-x64» y la suite entera no llega a correr. Subir Playwright para
+    # seguirle el paso a «latest» cambiaria el navegador con el que estan
+    # verificados los 63 casos; fijar la imagen no cambia nada de lo que se prueba.
+    # Para volver a «latest» hay que subir primero la version de Playwright en
+    # tests/e2e/package.json y correr la suite completa con el navegador nuevo.
+    runs-on: ubuntu-24.04
 
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
