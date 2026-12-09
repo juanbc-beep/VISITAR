@@ -1,0 +1,4182 @@
+{
+ "rotulo": "NBU — Versión 2012 · Actualización 2026 · CUBRA",
+ "sinonimias": {
+  "662538": [
+   "(α-HCH) - alfa-HEXACLORURO de BENCENO - alfa-HEXACLORAN - alfa - LINDANO - alfa- 1,2,3,4,5,6 - HEXACLOROCICLOHEXANO."
+  ],
+  "663016": [
+   "(β-HCH) - beta-HEXACLORURO de BENCENO - beta-HEXACLORAN - beta - LINDANO - beta - 1,2,3,4,5,6 - HEXACLOROCICLOHEXANO."
+  ],
+  "664350": [
+   "(δ-HCH) - delta-HEXACLORURO de BENCENO - delta - HEXACLORAN - delta - LINDANO - delta - 1,2,3,4,5,6 - HEXACLOROCICLOHEXANO."
+  ],
+  "665520": [
+   "( -HCH) - gamma-HEXACLORURO de BENCENO - gamma - HEXACLORAN - gamma - LINDANO - gamma-1,2,3,4,5,6 - HEXACLOROCICLOHEXANO."
+  ],
+  "663493": [
+   "(ANTÍGENO COMUN DE LA LLA). En linfocito preB."
+  ],
+  "665447": [
+   "(RFLA2G o PLA2R)"
+  ],
+  "669905": [
+   "1,25-DIHIDROXICOLECALCIFEROL O CALCITRIOL - 1,25-VITAMINA D.",
+   "CALCITRIOL - 1,25-VIT.D"
+  ],
+  "669913": [
+   "25-HIDROXICALCIFEROL"
+  ],
+  "667905": [
+   "2-METILFENOL (o - CRESOL)"
+  ],
+  "665055": [
+   "3,4-METILETILENDIOXIMETAMFETAMINA (MDMA) - ÉXTASIS",
+   "Metilendioximetanfetamina"
+  ],
+  "667597": [
+   "3-METOXI, 4-HIDROXI- FENIL ETIL GLICOL (MOPEG)"
+  ],
+  "662025": [
+   "Ac. Anti- RECEPTORES ACETILCOLINA (ACRA)",
+   "ACRA - Ac. Anti- RECEPTORES ACETILCOLINA",
+   "RECEPTORES ACETILCOLINA Ac. Anti- (ACRA)"
+  ],
+  "669270": [
+   "Ac. CISTICERCOSIS"
+  ],
+  "669896": [
+   "ÁCIDO ASCÓRBICO (líquido seminal)"
+  ],
+  "669898": [
+   "ÁCIDO ASCÓRBICO (plaquetario)"
+  ],
+  "665503": [
+   "ÁCIDO GLUTÁMICO DESCARBOXILASA, Ac Anti- (GAD, Ac. Anti- Glutamico Acid Decarboxilase)"
+  ],
+  "661135": [
+   "ÁCIDO VALPROICO, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "DIFENILHIDANTOINA, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "ETOSUXIMIDA, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "FENITOINA, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes).",
+   "FENOBARBITAL, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "PRIMIDONA, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "TEOFILINA, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "VALPROATO LIBRE, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)"
+  ],
+  "661130": [
+   "ALBUMINA URINARIA / MICROALBUMINURIA.",
+   "MAL - SINONIMA: ALBUMINA URINARIA"
+  ],
+  "660017": [
+   "ALCOHOLEMIA",
+   "ETANOL - sangre ALCOHOL ETÍLICO – sangre (ALCOHOLEMIA)"
+  ],
+  "660307": [
+   "ALCOLURIA"
+  ],
+  "661136": [
+   "AMITRIPTILINA-NORTRIPTILINA, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "BROMOZEPAN, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "CAFEÍNA, MONITOREO de FARMACOS para ENF. CRONICAS.",
+   "CARBAMAZEPINA, 10,11-DIHIDRO,10-HIDROXI- u OXCARBAZEPINA, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "CARBAMAZEPINA, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "CLOBAZAN-DESMETILCLOBAZAN, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "CLOIMIPRAMINA, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "CLONAZEPAN, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "DESMETILCLOBAZAN-CLOBAZAN, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "DIAZEPAN, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "FLUNITRAZEPAN, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "IMIPRAMINA, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "LAMOTRIGINA, MONITOREO de FARMACOS para ENF. CRONICAS.",
+   "LORAZEPAN, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "NITRAZEPAN, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "NORTRIPTILINA-AMITRIPTILINA, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)",
+   "OXCARBAZEPINA o 10,11-DIHIDRO,10- HIDROXI-CARBAMAZEPINA, MONITOREO de FÁRMACOS para ENF. CRONICAS (Anticonvulsivantes)"
+  ],
+  "663734": [
+   "ANCA C, P - c/u (CITOPLASMA DE NEUTROFILO, Ac. Anti- c/u)",
+   "ANTIPROTEINASA 3 - CITOPLASMA DE NEUTROFILO, Ac. Anti- (ANCA C)",
+   "MIELOPEROXIDASA - CITOPLASMA DE NEUTROFILO, Ac. Anti- (ANCA P)"
+  ],
+  "661050": [
+   "ANFETAMINAS - urinarias",
+   "BARBITURATOS, DROGA de ABUSO SCREENING - urinario",
+   "BENZODIAZEPINAS, DROGA de ABUSO - SCREENING - urinarias.",
+   "CANNABINOIDES, DROGA de ABUSO SCREENING (MARIHUANA) - urinario",
+   "COCAINA, DROGA de ABUSO SCREENING - urinario",
+   "MARIHUANA, DROGAS de ABUSO SCREENING (CANNABINOIDES) - urinario",
+   "OPIACEOS, DROGAS de ABUSO SCREENING - urinario",
+   "OPIACEOS, METABOLITOS - DROGAS de ABUSO SCREENING - urinario"
+  ],
+  "666554": [
+   "ANNA-1 (Hu, Ac. Anti-)"
+  ],
+  "666947": [
+   "Anti- hígado de tipo I-antígeno citosol"
+  ],
+  "668656": [
+   "Antiproteinasa 3"
+  ],
+  "667260": [
+   "(ARABINITOL o ARABITOL)"
+  ],
+  "668954": [
+   "ASCA - SACCHAROMYSES CEREVISIAE, Ac. Anti-IgA"
+  ],
+  "668956": [
+   "ASCA - SACCHAROMYSES CEREVISIAE, Ac. Anti-IgG"
+  ],
+  "669642": [
+   "BCR/ABL p210 cuantitativo - TRANSLOCACIÓN BCR/ABL - CROMOSOMA FILADELFIA",
+   "CROMOSOMA FILADELFIA - BCR/ABL p210 cuantitativo - TRANSLOCACIÓN BCR/ABL",
+   "TRANSLOCACIÓN BCR/ABL - CROMOSOMA FILADELFIA - BCR/ABL p210 cuantitativo"
+  ],
+  "663042": [
+   "Beta-d Glucosidasa (Enf. Gaucher)"
+  ],
+  "668446": [
+   "BIFENILOS POLICLORADOS"
+  ],
+  "668463": [
+   "BKV o VBK (cv)"
+  ],
+  "663145": [
+   "BRCA 1-2, PANEL ASHKENAZI - GEN SUPRESOR DE TUMOR DE MAMA",
+   "GEN SUPRESOR DE TUMOR DE MAMA – BRCA 1-2, PANEL ASHKENAZI"
+  ],
+  "660772": [
+   "BUTIRILCOLINESTERASA - PSEUDOCOLINESTERASA",
+   "COLINESTERASA INESPECÍFICA / COLINESTERASA TIPO II"
+  ],
+  "663230": [
+   "C1 INHIBIDOR INMUNOLÓGICO"
+  ],
+  "661115": [
+   "CA 125 (MARCADOR TUMORAL de OVARIO)"
+  ],
+  "661120": [
+   "CA 15. 3 (MARCADOR TUMORAL de MAMA)"
+  ],
+  "661125": [
+   "CA 19. 9 (MARCADOR TUMORAL de COLON)"
+  ],
+  "660063": [
+   "CAMBIAR A 5ta GENERACIÓN"
+  ],
+  "667614": [
+   "CELULAS PARIETALES Ac. Anti- (MUCOSA GÁSTRICA, Ac. Anti-) (IFI)"
+  ],
+  "663427": [
+   "CITOGENÉTICO de Alta Resolución (Alta Sensibilidad)"
+  ],
+  "663443": [
+   "CITOGENÉTICO de MEDULA OSEA - CARIOTIPO",
+   "MEDULA OSEA, CITOGENÉTICO - CARIOTIPO"
+  ],
+  "663720": [
+   "CITOMEGALOVIRUS, carga viral (LCR - plasma y orina)"
+  ],
+  "663722": [
+   "CITOMEGALOVIRUS, DNA por PCR"
+  ],
+  "662120": [
+   "CITRATURIA (ÁCIDO CÍTRICO - urinario)"
+  ],
+  "669909": [
+   "COLECALCIFEROL",
+   "ERGOCALCIFEROL + 25-HIDROXICALCIFEROL O COLECALCIFEROL"
+  ],
+  "662034": [
+   "COLINESTERASA ERITROCITARIA (ACETIL- )",
+   "COLINESTERASA ERITROCITARIA / COLINESTERASA TIPO I / ACETIL- COLINESTERASA"
+  ],
+  "666932": [
+   "CREMATOCRITO - GALACTOCRITO"
+  ],
+  "664145": [
+   "CROMOSOMA, ALTERACIONES del (c/u) - (FISH)",
+   "DELECCIÓN CROMOSOMA 6 MYB - CROMOSOMA, ALTERACIONES del (c/u) - (FISH)"
+  ],
+  "660465": [
+   "CURVA DE FRAGILIDAD OSMOTICA DE ERITROCITOS (HEMATIES, RESISTENCIA GLOBULAR OSMOTICA)"
+  ],
+  "663239": [
+   "CYFRA 21-1 - CA 21-1 (MARCADOR TUMORAL de PULMÓN)"
+  ],
+  "664144": [
+   "DELECCIÓN 17 P53 - CROMOSOMA, ALTERACIONES del (c/u) - (FISH)"
+  ],
+  "664146": [
+   "DELECCIÓN C11 ATM-5q-7q - gen ATM - CROMOSOMA, ALTERACIONES del (c/u) -(FISH)"
+  ],
+  "664143": [
+   "DELECCIÓN CROMOSOMA 13 - CROMOSOMA, ALTERACIONES del (c/u) -(FISH)"
+  ],
+  "667742": [
+   "DIMETILTRIPTAMINA - N,N-DIMETILTRIPTAMINA."
+  ],
+  "660484": [
+   "ECHINOCOCCUS GRANULOSUS, Ac.IgG"
+  ],
+  "661100": [
+   "ECHINOCOCCUS GRANULOSUS, Ac.IgM"
+  ],
+  "664717": [
+   "EPSTEIN BARR, carga viral - PCR"
+  ],
+  "660838": [
+   "ESPERMA, TEST POSCOITAL - SIMS-HUHNER",
+   "TEST POST-COITAL - TEST DE SIMS - HUHNER"
+  ],
+  "664858": [
+   "ESPERMOGRAMA COMPLETO"
+  ],
+  "660678": [
+   "ESPUTO, CULTIVO de (mucosidad o secreción bronquial)",
+   "SECRECIÓN BRONQUIAL, CULTIVO de (esputo o mucosidad)"
+  ],
+  "664412": [
+   "ESTALLIDO OXIDATIVO DHR"
+  ],
+  "669180": [
+   "ESTREPTOZIMA"
+  ],
+  "660373": [
+   "EXAMEN FISICO-QUIMICO Y MICROSCÓPICO DE MATERIA FECAL."
+  ],
+  "669118": [
+   "FACTOR DE CRECIMIENTO INSULÍNICO TIPO 1"
+  ],
+  "663093": [
+   "FACTOR NATRIURÉTICO (BNP)"
+  ],
+  "665144": [
+   "FEA"
+  ],
+  "660364": [
+   "GLUCOSA - 6 - FOSFATO ISOMERASA"
+  ],
+  "664964": [
+   "FRAGMENTACIÓN de ADN , TEST de (HALOSPERM / TEST DE TUNEL)",
+   "HALOSPERM / TEST DE TUNEL - TEST DE FRAGMENTACIÓN de ADN ESPERMÁTICO",
+   "TEST DE TUNEL - HALOSPERM - TEST DE FRAGMENTACIÓN de ADN ESPERMÁTICO"
+  ],
+  "660418": [
+   "GLUCOSURIA"
+  ],
+  "661170": [
+   "GONADOTROFINA CORIONICA, SUBUNIDAD BETA de (cualitativa) - HCG o BHCG"
+  ],
+  "661175": [
+   "GONADOTROFINA CORIONICA, SUBUNIDAD BETA de (cuantitativa) - HCG o BHCG"
+  ],
+  "664923": [
+   "GRADIENDE DE PERCOLL"
+  ],
+  "665785": [
+   "HEMOCROMATOSIS PRIMARIA o HEREDITARIA, Gen HH - PCR (HEMOCROMATOSIS HEREDITARIA HH - Gen HFE - CROMOSOMA 6)."
+  ],
+  "660472": [
+   "HEMOGLOBINA LIBRE"
+  ],
+  "660479": [
+   "HEMOSIDERINURIA"
+  ],
+  "665871": [
+   "HEPARINA de BAJO PESO MOLECULAR (HBPM) - ACTIVIDAD ANTI XA de la HEPARINA (LMWH)."
+  ],
+  "667999": [
+   "HEPATOPATÍA AUTOINMUNE - PANEL"
+  ],
+  "666028": [
+   "HER 2 / neu - ErbB3"
+  ],
+  "660189": [
+   "HIDROCORTISONA - CORTISOL"
+  ],
+  "669100": [
+   "INMUNOFENOTIPO CELULAR"
+  ],
+  "669120": [
+   "Insulin Like Growth Factor Bind, Prot 3",
+   "PROTEINA 3 DE FIJACIÓN AL FACTOR DE CRECIMIENTO"
+  ],
+  "669026": [
+   "INTOLERANCIA ALIMENTARIA, PANEL de Ac.IgG Anti-",
+   "PANEL ALIMENTARIO Ac. IgG Anti-"
+  ],
+  "669104": [
+   "JANUS QUINASA 2 (Jak 2) - MPL (cada mutación) – SÍNDROMES MIELOPROLIFERATIVOS - FENOTIPIFICACIÓN."
+  ],
+  "669102": [
+   "JANUS QUINASA 2 (Jak 2) - mutación: V617F - SÍNDROMES MIELOPROLIFERATIVOS - FENOTIPIFICACIÓN."
+  ],
+  "669103": [
+   "JANUS QUINASA 2 (Jak 2) - secuenciación exon 12 - SÍNDROMES MIELOPROLIFERATIVOS - FENOTIPIFICACIÓN."
+  ],
+  "667773": [
+   "JARABE DE ARCE"
+  ],
+  "666833": [
+   "LEUCEMIA MIELOIDE O SÍNDROME MIELODISPLÁSICO"
+  ],
+  "664749": [
+   "Mar Test directo"
+  ],
+  "664755": [
+   "Mar Test indirecto"
+  ],
+  "663350": [
+   "MARIHUANA, CONFIRMATORIO (LC MS/MS) - CANNABINOIDES, GC-MS"
+  ],
+  "668250": [
+   "MEMBRANA BASAL EN PIEL Ac. Anti-"
+  ],
+  "667491": [
+   "MICOGRAMA"
+  ],
+  "660053": [
+   "MICOLOGÍA, PRUEBA DE SENSIBILIDAD A ANTIFÚNGICOS"
+  ],
+  "664860": [
+   "MODULO II"
+  ],
+  "667210": [
+   "MURAMIDASA"
+  ],
+  "667640": [
+   "MUTACIONES de TIROSIN KINASA"
+  ],
+  "662410": [
+   "NEUROMIELITIS OPTICA-Ac. IgG (NMO-Ac. IgG) - ACUAPORINA 4"
+  ],
+  "668597": [
+   "NORPROPOXIFENO - PROPOXIFENO (LC-MSMS)"
+  ],
+  "668387": [
+   "PAI 4G/5G 0"
+  ],
+  "660739": [
+   "PARATHORMONA molécula intacta (PTH mi /PTH i)"
+  ],
+  "665281": [
+   "PATERNIDAD DNA HASTA 3"
+  ],
+  "660406": [
+   "PÉPTIDO DEAMIDADO de GLIADINA, Ac. IgA Anti-"
+  ],
+  "660407": [
+   "PÉPTIDO DEAMIDADO de GLIADINA, Ac. IgG Anti-"
+  ],
+  "667775": [
+   "PESQUISA NEONATAL AMPLIADA POR ESPECTROMETRIA DE MASA EN TANDEM"
+  ],
+  "669887": [
+   "PIRIDOXINA"
+  ],
+  "663531": [
+   "pNK , CD45+ CD3- CD16+, CD56+ (dim)"
+  ],
+  "660656": [
+   "PPD (MANTOUX, INTRADERMO-REACCION DE)"
+  ],
+  "665632": [
+   "PROTEÍNAS LIGADORA DE ANDROGENOS Y ESTROGENOS (GLAE / SHBG)"
+  ],
+  "665640": [
+   "PROTEÍNAS LIGADORA DE CORTICOIDES (CBG)"
+  ],
+  "660598": [
+   "PRUEBA PARA ARTRITIS REUMATOIDE"
+  ],
+  "667840": [
+   "RECEPTOR, NMDA Ac. Anti- IgG contra- en LCR"
+  ],
+  "667841": [
+   "RECEPTOR, NMDA Ac. Anti- IgG contra- en sangre"
+  ],
+  "666836": [
+   "SINDROME LINFOPROLIFERATIVO CRÓNICO - B,T Y NK"
+  ],
+  "669879": [
+   "TIAMINA DIFOSFATO"
+  ],
+  "667636": [
+   "TIROSINA KINÉTICA MUSCULO ESPECÍFICO (MuSK, Ac. ANTI-)"
+  ],
+  "669747": [
+   "TNFalfa"
+  ],
+  "668802": [
+   "TRAB's o TRAB o TBII, Ac. Anti- RECEPTOR de TSH"
+  ],
+  "669637": [
+   "TRANSLOCACIÓN (9;22) Rear. BCR/ABL LLA",
+   "TRANSLOCACIÓN (9;22) Rear. BCR/ABL LMC",
+   "TRANSLOCACIÓN 14;18",
+   "TRANSLOCACIÓN MLL/AF4, t (4,11)",
+   "TRANSLOCACIÓN t (8;21) - AML 1/ETO",
+   "TRANSLOCACIÓN TEL /AML t(12;21)"
+  ],
+  "664150": [
+   "TRANSLOCACIÓN FILADELFIA"
+  ],
+  "664147": [
+   "TRISOMÍA 12 - CENTRÓMERO 12 - CROMOSOMA, ALTERACIONES del (c/u) - (FISH)"
+  ],
+  "662712": [
+   "VASOPRESINA - HORMONA ANTIDIURÉTICA (HAD)"
+  ],
+  "662713": [
+   "VASOPRESINA, urinaria HORMONA ANTIDIURÉTICA URINARIA(HAD u)"
+  ],
+  "669503": [
+   "VEROTOXINAS - TOXINA SHIGA - ESCHERICCIA COLI"
+  ],
+  "660060": [
+   "VITAMINA C"
+  ],
+  "663067": [
+   "VITAMINA H, Vit. B7 o Vit. B8"
+  ],
+  "668466": [
+   "VJC o VJC (cv) - JC VIRUS, (Carga viral)"
+  ],
+  "668467": [
+   "VJC o VJC (PCR) - JC VIRUS, LCR (PCR)"
+  ],
+  "668682": [
+   "ZINC PROTOPORFIRINA (ZPP o ZP) - PROTOPORFIRINA ERITROCITARIA LIBRE (FEP)"
+  ]
+ },
+ "abreviaturas": [
+  {
+   "codigo": "660001",
+   "determinacion": "ACTO BIOQUÍMICO",
+   "abreviatura": "AB",
+   "abreviaturas": [
+    "AB"
+   ]
+  },
+  {
+   "codigo": "660005",
+   "determinacion": "ÁCIDO BASE, Estado Ácido Base (EAB).",
+   "abreviatura": "EAB",
+   "abreviaturas": [
+    "EAB"
+   ]
+  },
+  {
+   "codigo": "660006",
+   "determinacion": "ACTH - HORMONA ADRENOCORTICOTROFINA.",
+   "abreviatura": "ACTH",
+   "abreviaturas": [
+    "ACTH"
+   ]
+  },
+  {
+   "codigo": "660015",
+   "determinacion": "ALBUMINA - sérica",
+   "abreviatura": "Alb",
+   "abreviaturas": [
+    "Alb"
+   ]
+  },
+  {
+   "codigo": "660016",
+   "determinacion": "ALCOHOL DEHIDROGENASA, ADH.",
+   "abreviatura": "ADH",
+   "abreviaturas": [
+    "ADH"
+   ]
+  },
+  {
+   "codigo": "660018",
+   "determinacion": "ALDOLASA (Ald)",
+   "abreviatura": "Ald",
+   "abreviaturas": [
+    "Ald"
+   ]
+  },
+  {
+   "codigo": "660020",
+   "determinacion": "ALFA FETO PROTEINA (AFP)",
+   "abreviatura": "AFP",
+   "abreviaturas": [
+    "AFP"
+   ]
+  },
+  {
+   "codigo": "660035",
+   "determinacion": "ANTIBIOGRAMA (ATBG)",
+   "abreviatura": "ATBG – ATB",
+   "abreviaturas": [
+    "ATBG",
+    "ATB"
+   ]
+  },
+  {
+   "codigo": "660041",
+   "determinacion": "ANTICUERPOS ANTIMEMBRANA BASAL, (IFI)",
+   "abreviatura": "AMB",
+   "abreviaturas": [
+    "AMB"
+   ]
+  },
+  {
+   "codigo": "660042",
+   "determinacion": "ANTICUERPO ANTIMUSCULO LISO (ASMA), (IFI)",
+   "abreviatura": "ASMA – AML",
+   "abreviaturas": [
+    "ASMA",
+    "AML"
+   ]
+  },
+  {
+   "codigo": "660046",
+   "determinacion": "ANTICUERPOS ANTITIROGLOBULINA (ATG)",
+   "abreviatura": "ATG",
+   "abreviaturas": [
+    "ATG"
+   ]
+  },
+  {
+   "codigo": "660049",
+   "determinacion": "ANTIDESIXIRRIBONUCLEASA - ADNEASA - Anti-DNA.",
+   "abreviatura": "DNA",
+   "abreviaturas": [
+    "DNA"
+   ]
+  },
+  {
+   "codigo": "660051",
+   "determinacion": "ANTIESTREPTOLISINAS \"O\" (ASO / ASTO / AELO),cuantitativa",
+   "abreviatura": "ASO / ASTO / AELO",
+   "abreviaturas": [
+    "ASO",
+    "ASTO",
+    "AELO"
+   ]
+  },
+  {
+   "codigo": "660055",
+   "determinacion": "ANTIMITOCONDRIALES , ANTICUERPOS (AMA)",
+   "abreviatura": "AMA",
+   "abreviaturas": [
+    "AMA"
+   ]
+  },
+  {
+   "codigo": "660056",
+   "determinacion": "ANTINUCLEARES ANTICUERPOS (FAN / ANA / AAN)",
+   "abreviatura": "FAN / ANA / AAN",
+   "abreviaturas": [
+    "FAN",
+    "ANA",
+    "AAN"
+   ]
+  },
+  {
+   "codigo": "660057",
+   "determinacion": "ANTITRIPSINA, Alfa 1 (α1 AT) - Líq. Pleural o Mat. Fecal o Sérica - C/U - (por I.D.-Cuantitativa)",
+   "abreviatura": "α1 AT",
+   "abreviaturas": [
+    "α1 AT"
+   ]
+  },
+  {
+   "codigo": "660058",
+   "determinacion": "ANTITROMBINA FUNCIONAL III - con calibración de tres (3) puntos",
+   "abreviatura": "AT",
+   "abreviaturas": [
+    "AT"
+   ]
+  },
+  {
+   "codigo": "660059",
+   "determinacion": "ARSENICO (As) - sérico o urinario.",
+   "abreviatura": "As",
+   "abreviaturas": [
+    "As"
+   ]
+  },
+  {
+   "codigo": "660063",
+   "determinacion": "ANTICUERPOS Anti- HIV (ELISA)",
+   "abreviatura": "HIV",
+   "abreviaturas": [
+    "HIV"
+   ]
+  },
+  {
+   "codigo": "660108",
+   "determinacion": "BENCE- JONES, PROTEINAS de (HPLC / IMF)",
+   "abreviatura": "BJ",
+   "abreviaturas": [
+    "BJ"
+   ]
+  },
+  {
+   "codigo": "660110",
+   "determinacion": "BILIRRUBINEMIA TOTAL, DIRECTA E INDIRECTA",
+   "abreviatura": "Bb - BbT - BbD – BbI",
+   "abreviaturas": [
+    "Bb",
+    "BbT",
+    "BbD",
+    "BbI"
+   ]
+  },
+  {
+   "codigo": "660111",
+   "determinacion": "BILIRRUBINURIA.",
+   "abreviatura": "Bb u",
+   "abreviaturas": [
+    "Bb u"
+   ]
+  },
+  {
+   "codigo": "660132",
+   "determinacion": "CADMIO (Cd) - urinario.",
+   "abreviatura": "Cd",
+   "abreviaturas": [
+    "Cd"
+   ]
+  },
+  {
+   "codigo": "660133",
+   "determinacion": "CALCEMIA TOTAL (Ca)",
+   "abreviatura": "Ca",
+   "abreviaturas": [
+    "Ca"
+   ]
+  },
+  {
+   "codigo": "660134",
+   "determinacion": "CALCIO IONICO.",
+   "abreviatura": "Ca i",
+   "abreviaturas": [
+    "Ca i"
+   ]
+  },
+  {
+   "codigo": "660136",
+   "determinacion": "CALCIO - urinario.",
+   "abreviatura": "Ca u",
+   "abreviaturas": [
+    "Ca u"
+   ]
+  },
+  {
+   "codigo": "660144",
+   "determinacion": "CEA - ANTÍGENO CARCINOEMBRIOGENICO.",
+   "abreviatura": "CEA",
+   "abreviaturas": [
+    "CEA"
+   ]
+  },
+  {
+   "codigo": "660168",
+   "determinacion": "CLORO (Cl) - sérico.",
+   "abreviatura": "CL",
+   "abreviaturas": [
+    "CL"
+   ]
+  },
+  {
+   "codigo": "660172",
+   "determinacion": "COBRE (Cu) - sérico.",
+   "abreviatura": "Cu",
+   "abreviaturas": [
+    "Cu"
+   ]
+  },
+  {
+   "codigo": "660174",
+   "determinacion": "COLESTEROL TOTAL",
+   "abreviatura": "Col.",
+   "abreviaturas": [
+    "Col."
+   ]
+  },
+  {
+   "codigo": "660179",
+   "determinacion": "COMPLEMENTO, ACTIVIDAD TOTAL- COMPLEMENTO 50% LISIS (CH-50)",
+   "abreviatura": "CH-50",
+   "abreviaturas": [
+    "CH-50"
+   ]
+  },
+  {
+   "codigo": "660189",
+   "determinacion": "CORTISOL.",
+   "abreviatura": "Cort.",
+   "abreviaturas": [
+    "Cort."
+   ]
+  },
+  {
+   "codigo": "660190",
+   "determinacion": "CREATINQUINASA - CPK.",
+   "abreviatura": "CPK - CK",
+   "abreviaturas": [
+    "CPK",
+    "CK"
+   ]
+  },
+  {
+   "codigo": "660192",
+   "determinacion": "CREATININA - en sangre",
+   "abreviatura": "Cre - Cre u",
+   "abreviaturas": [
+    "Cre",
+    "Cre u"
+   ]
+  },
+  {
+   "codigo": "660193",
+   "determinacion": "CREATININA, CLEARENCE DE DEPURACION.",
+   "abreviatura": "DCE",
+   "abreviaturas": [
+    "DCE"
+   ]
+  },
+  {
+   "codigo": "660262",
+   "determinacion": "DEHIDROEPIANDROSTERONA, SULFATO - DHEA-S.",
+   "abreviatura": "DHEA-S",
+   "abreviaturas": [
+    "DHEA-S"
+   ]
+  },
+  {
+   "codigo": "660297",
+   "determinacion": "ERITROSEDIMENTACION",
+   "abreviatura": "VSG - ES",
+   "abreviaturas": [
+    "VSG",
+    "ES"
+   ]
+  },
+  {
+   "codigo": "660300",
+   "determinacion": "ESTRADIOL (E2) - sérico",
+   "abreviatura": "E2",
+   "abreviaturas": [
+    "E2"
+   ]
+  },
+  {
+   "codigo": "660308",
+   "determinacion": "EUGLOBULINAS, TEST DE",
+   "abreviatura": "LE",
+   "abreviaturas": [
+    "LE"
+   ]
+  },
+  {
+   "codigo": "660331",
+   "determinacion": "FACTOR DE COAGULACION V.",
+   "abreviatura": "FV",
+   "abreviaturas": [
+    "FV"
+   ]
+  },
+  {
+   "codigo": "660332",
+   "determinacion": "FACTOR DE COAGULACION VII.",
+   "abreviatura": "FVII",
+   "abreviaturas": [
+    "FVII"
+   ]
+  },
+  {
+   "codigo": "660333",
+   "determinacion": "FACTOR DE COAGULACION VIII.",
+   "abreviatura": "FVIII",
+   "abreviaturas": [
+    "FVIII"
+   ]
+  },
+  {
+   "codigo": "660334",
+   "determinacion": "FACTOR DE COAGULACION IX.",
+   "abreviatura": "FIX",
+   "abreviaturas": [
+    "FIX"
+   ]
+  },
+  {
+   "codigo": "660335",
+   "determinacion": "FACTOR DE COAGULACION X.",
+   "abreviatura": "FX",
+   "abreviaturas": [
+    "FX"
+   ]
+  },
+  {
+   "codigo": "660336",
+   "determinacion": "FACTOR DE MIGRACION LINFOCITARIA - MIF.",
+   "abreviatura": "MIF",
+   "abreviaturas": [
+    "MIF"
+   ]
+  },
+  {
+   "codigo": "660337",
+   "determinacion": "FENILALANINA CONFIRMATORIO (HPLC)",
+   "abreviatura": "PKU - Phe - FA",
+   "abreviaturas": [
+    "PKU",
+    "Phe",
+    "FA"
+   ]
+  },
+  {
+   "codigo": "660338",
+   "determinacion": "FENILALANINA, NEONATAL (PKU)",
+   "abreviatura": "PKU - Phe - FA",
+   "abreviaturas": [
+    "PKU",
+    "Phe",
+    "FA"
+   ]
+  },
+  {
+   "codigo": "660343",
+   "determinacion": "FERREMIA (Fe)",
+   "abreviatura": "Fe",
+   "abreviaturas": [
+    "Fe"
+   ]
+  },
+  {
+   "codigo": "660344",
+   "determinacion": "FIBRINÓGENO, PRODUCTOS DE DEGRADACION – PDF- (plasmático).",
+   "abreviatura": "PDF",
+   "abreviaturas": [
+    "PDF"
+   ]
+  },
+  {
+   "codigo": "660345",
+   "determinacion": "FIBRINÓGENO - plasmático.",
+   "abreviatura": "PDF Cuant",
+   "abreviaturas": [
+    "PDF Cuant"
+   ]
+  },
+  {
+   "codigo": "660350",
+   "determinacion": "FLUOREMIA (F)",
+   "abreviatura": "F",
+   "abreviaturas": [
+    "F"
+   ]
+  },
+  {
+   "codigo": "660351",
+   "determinacion": "FLUORURIA.",
+   "abreviatura": "F u",
+   "abreviaturas": [
+    "F u"
+   ]
+  },
+  {
+   "codigo": "660355",
+   "determinacion": "FOSFATASA ACIDA PROSTATICA (EFM).",
+   "abreviatura": "FAP",
+   "abreviaturas": [
+    "FAP"
+   ]
+  },
+  {
+   "codigo": "660356",
+   "determinacion": "FOSFATASA ACIDA TOTAL (EFM).",
+   "abreviatura": "FAT",
+   "abreviaturas": [
+    "FAT"
+   ]
+  },
+  {
+   "codigo": "660357",
+   "determinacion": "FOSFATASA ALCALINA (FAL)",
+   "abreviatura": "FAL / ALP",
+   "abreviaturas": [
+    "FAL",
+    "ALP"
+   ]
+  },
+  {
+   "codigo": "660362",
+   "determinacion": "FOSFATEMIA (P)",
+   "abreviatura": "P",
+   "abreviaturas": [
+    "P"
+   ]
+  },
+  {
+   "codigo": "660363",
+   "determinacion": "FOSFATURIA (P)",
+   "abreviatura": "P u",
+   "abreviaturas": [
+    "P u"
+   ]
+  },
+  {
+   "codigo": "660370",
+   "determinacion": "FSH - HORMONA FOLÍCULO ESTIMULANTE.",
+   "abreviatura": "FSH",
+   "abreviaturas": [
+    "FSH"
+   ]
+  },
+  {
+   "codigo": "660371",
+   "determinacion": "FTA/ ABS (IFI - ELISA) SIFILIS y TPHA.",
+   "abreviatura": "FTAbs",
+   "abreviaturas": [
+    "FTAbs"
+   ]
+  },
+  {
+   "codigo": "660412",
+   "determinacion": "GLUCEMIA (C/U)",
+   "abreviatura": "Glu - Gl",
+   "abreviaturas": [
+    "Glu",
+    "Gl"
+   ]
+  },
+  {
+   "codigo": "660364",
+   "determinacion": "GLUCOSA 6-FOSFATO ISOMERASA",
+   "abreviatura": "G6PDH",
+   "abreviaturas": [
+    "G6PDH"
+   ]
+  },
+  {
+   "codigo": "660420",
+   "determinacion": "GLUTAMIL TRANSPEPTIDASA. Gamma-",
+   "abreviatura": "ɣGT",
+   "abreviaturas": [
+    "ɣGT"
+   ]
+  },
+  {
+   "codigo": "660433",
+   "determinacion": "GRUPO SANGUÍNEO y FACTOR Rho - Du / Dµ",
+   "abreviatura": "GS / RH / Du / Dµ",
+   "abreviaturas": [
+    "GS",
+    "RH",
+    "Du",
+    "Dµ"
+   ]
+  },
+  {
+   "codigo": "660466",
+   "determinacion": "HEMATOCRITO.",
+   "abreviatura": "Hto",
+   "abreviaturas": [
+    "Hto"
+   ]
+  },
+  {
+   "codigo": "660470",
+   "determinacion": "HEMOGLOBINA, DOSAJE DE (Hb)",
+   "abreviatura": "Hb",
+   "abreviaturas": [
+    "Hb"
+   ]
+  },
+  {
+   "codigo": "660535",
+   "determinacion": "INMUNOELECTROFORESIS.",
+   "abreviatura": "IEF",
+   "abreviaturas": [
+    "IEF"
+   ]
+  },
+  {
+   "codigo": "660537",
+   "determinacion": "INMUNOGLOBULINA A (IgA)",
+   "abreviatura": "IgA",
+   "abreviaturas": [
+    "IgA"
+   ]
+  },
+  {
+   "codigo": "660538",
+   "determinacion": "INMUNOGLOBULINA D (IgD)",
+   "abreviatura": "IgD",
+   "abreviaturas": [
+    "IgD"
+   ]
+  },
+  {
+   "codigo": "660539",
+   "determinacion": "INMUNOGLOBULINA E (IgE)",
+   "abreviatura": "IgE",
+   "abreviaturas": [
+    "IgE"
+   ]
+  },
+  {
+   "codigo": "660540",
+   "determinacion": "INMUNOGLOBULINA G (IgG)",
+   "abreviatura": "IgG",
+   "abreviaturas": [
+    "IgG"
+   ]
+  },
+  {
+   "codigo": "660541",
+   "determinacion": "INMUNOGLOBULINA M (IgM)",
+   "abreviatura": "IgM",
+   "abreviaturas": [
+    "IgM"
+   ]
+  },
+  {
+   "codigo": "660594",
+   "determinacion": "LÁCTICO DEHIDROGENASA - LDH",
+   "abreviatura": "LDH",
+   "abreviaturas": [
+    "LDH"
+   ]
+  },
+  {
+   "codigo": "660596",
+   "determinacion": "LÁCTICO DEHIDROGENASA ISOENZIMAS – LDH Isoenzimas.",
+   "abreviatura": "LDH Isoenzimas",
+   "abreviaturas": [
+    "LDH Isoenzimas"
+   ]
+  },
+  {
+   "codigo": "660598",
+   "determinacion": "FACTOR REUMATOIDEO - ARTRITIS REUMATOIDE",
+   "abreviatura": "FR",
+   "abreviaturas": [
+    "FR"
+   ]
+  },
+  {
+   "codigo": "660606",
+   "determinacion": "LEUCINAMINOPEPTIDASA (LAP)",
+   "abreviatura": "LAP",
+   "abreviaturas": [
+    "LAP"
+   ]
+  },
+  {
+   "codigo": "660612",
+   "determinacion": "LH - HORMONA LUTEINIZANTE",
+   "abreviatura": "LH",
+   "abreviaturas": [
+    "LH"
+   ]
+  },
+  {
+   "codigo": "660623",
+   "determinacion": "LITIO (Li) (ISE - Ión selectivo - Fotometría de llama o fotometría de emisión)",
+   "abreviatura": "Li",
+   "abreviaturas": [
+    "Li"
+   ]
+  },
+  {
+   "codigo": "660624",
+   "determinacion": "LITIO (Li) (por Absorción Atómica - A.A.)",
+   "abreviatura": "Li AA",
+   "abreviaturas": [
+    "Li AA"
+   ]
+  },
+  {
+   "codigo": "660653",
+   "determinacion": "MAGNESIO (Mg) - sérico.",
+   "abreviatura": "Mg",
+   "abreviaturas": [
+    "Mg"
+   ]
+  },
+  {
+   "codigo": "660654",
+   "determinacion": "MAGNESIO (Mg) - urinario.",
+   "abreviatura": "Mg u",
+   "abreviaturas": [
+    "Mg u"
+   ]
+  },
+  {
+   "codigo": "660656",
+   "determinacion": "MANTOUX, INTRADERMO-REACCION DE (PPD)",
+   "abreviatura": "PPD",
+   "abreviaturas": [
+    "PPD"
+   ]
+  },
+  {
+   "codigo": "660660",
+   "determinacion": "MERCURIO (Hg) - sérico o urinario.",
+   "abreviatura": "Hg",
+   "abreviaturas": [
+    "Hg"
+   ]
+  },
+  {
+   "codigo": "660670",
+   "determinacion": "MONONUCLEOSIS HEMOAGLUTINACION (Paul Bunnell)",
+   "abreviatura": "PB",
+   "abreviaturas": [
+    "PB"
+   ]
+  },
+  {
+   "codigo": "660672",
+   "determinacion": "MONÓXIDO de CARBONO.",
+   "abreviatura": "CO",
+   "abreviaturas": [
+    "CO"
+   ]
+  },
+  {
+   "codigo": "660673",
+   "determinacion": "MORFINA OPIACEOS, DERIVADOS – líquidos biológicos.",
+   "abreviatura": "MOP",
+   "abreviaturas": [
+    "MOP"
+   ]
+  },
+  {
+   "codigo": "660702",
+   "determinacion": "NUCLEOTIDASA - 5' N",
+   "abreviatura": "5'-NT",
+   "abreviaturas": [
+    "5'-NT"
+   ]
+  },
+  {
+   "codigo": "660711",
+   "determinacion": "ORINA COMPLETA.",
+   "abreviatura": "OC",
+   "abreviaturas": [
+    "OC"
+   ]
+  },
+  {
+   "codigo": "660739",
+   "determinacion": "PARATHORMONA - PTH",
+   "abreviatura": "PTH / PTH mi / PTH i",
+   "abreviaturas": [
+    "PTH",
+    "PTH mi",
+    "PTH i"
+   ]
+  },
+  {
+   "codigo": "660748",
+   "determinacion": "PLASMINOGENO (IDR)",
+   "abreviatura": "PLG Ag",
+   "abreviaturas": [
+    "PLG Ag"
+   ]
+  },
+  {
+   "codigo": "660749",
+   "determinacion": "PLOMO (Pb) - sérico o urinario.",
+   "abreviatura": "Pb",
+   "abreviaturas": [
+    "Pb"
+   ]
+  },
+  {
+   "codigo": "660758",
+   "determinacion": "PROGESTERONA - Pg.",
+   "abreviatura": "Pg",
+   "abreviaturas": [
+    "Pg"
+   ]
+  },
+  {
+   "codigo": "660759",
+   "determinacion": "PROLACTINA (Prl)",
+   "abreviatura": "Prl",
+   "abreviaturas": [
+    "Prl"
+   ]
+  },
+  {
+   "codigo": "660761",
+   "determinacion": "PROTEINA C REACTIVA - PCR",
+   "abreviatura": "PCR",
+   "abreviaturas": [
+    "PCR"
+   ]
+  },
+  {
+   "codigo": "660763",
+   "determinacion": "PROTEINA TOTALES.",
+   "abreviatura": "PT",
+   "abreviaturas": [
+    "PT"
+   ]
+  },
+  {
+   "codigo": "660764",
+   "determinacion": "PROTEINOGRAMA ELECTROFORÉTICO, en suero",
+   "abreviatura": "PxE - Ptg",
+   "abreviaturas": [
+    "PxE",
+    "Ptg"
+   ]
+  },
+  {
+   "codigo": "660767",
+   "determinacion": "PROTEINURIA.",
+   "abreviatura": "PUri - PTu",
+   "abreviaturas": [
+    "PUri",
+    "PTu"
+   ]
+  },
+  {
+   "codigo": "660770",
+   "determinacion": "PROTROMBINA, RIN",
+   "abreviatura": "RIN",
+   "abreviaturas": [
+    "RIN"
+   ]
+  },
+  {
+   "codigo": "660771",
+   "determinacion": "PROTROMBINA, TIEMPO DE (TP)",
+   "abreviatura": "TP",
+   "abreviaturas": [
+    "TP"
+   ]
+  },
+  {
+   "codigo": "660772",
+   "determinacion": "PSEUDOCOLINESTERASA (CHE) o BUTIRILCOLINESTERASA.",
+   "abreviatura": "CHE",
+   "abreviaturas": [
+    "CHE"
+   ]
+  },
+  {
+   "codigo": "660820",
+   "determinacion": "ROSSE RAGAN, PRUEBA DE (RR)",
+   "abreviatura": "RR",
+   "abreviaturas": [
+    "RR"
+   ]
+  },
+  {
+   "codigo": "660833",
+   "determinacion": "SANGRE OCULTA - materia fecal (SOMF) -inmunológico",
+   "abreviatura": "SOMF",
+   "abreviaturas": [
+    "SOMF"
+   ]
+  },
+  {
+   "codigo": "660839",
+   "determinacion": "SODIO - sérico o urinario.",
+   "abreviatura": "Na",
+   "abreviaturas": [
+    "Na"
+   ]
+  },
+  {
+   "codigo": "660841",
+   "determinacion": "SOMATOTROFINA (STH)",
+   "abreviatura": "STH / GH / HGH",
+   "abreviaturas": [
+    "STH",
+    "GH",
+    "HGH"
+   ]
+  },
+  {
+   "codigo": "660862",
+   "determinacion": "TALIO (Tl) - urinario.",
+   "abreviatura": "TI",
+   "abreviaturas": [
+    "TI"
+   ]
+  },
+  {
+   "codigo": "660863",
+   "determinacion": "TESTOSTERONA - To",
+   "abreviatura": "To",
+   "abreviaturas": [
+    "To"
+   ]
+  },
+  {
+   "codigo": "660865",
+   "determinacion": "TIROTROFINA - TSH",
+   "abreviatura": "TSH",
+   "abreviaturas": [
+    "TSH"
+   ]
+  },
+  {
+   "codigo": "660866",
+   "determinacion": "TIROXINA TOTAL - T4",
+   "abreviatura": "T4",
+   "abreviaturas": [
+    "T4"
+   ]
+  },
+  {
+   "codigo": "660867",
+   "determinacion": "TIROXINA EFECTIVA - LIBRE (FT4 / T4L)",
+   "abreviatura": "FT4 / T4L",
+   "abreviaturas": [
+    "FT4",
+    "T4L"
+   ]
+  },
+  {
+   "codigo": "660870",
+   "determinacion": "TOXOPLASMOSIS (HA)",
+   "abreviatura": "Tx - Toxo HA",
+   "abreviaturas": [
+    "Tx",
+    "Toxo HA"
+   ]
+  },
+  {
+   "codigo": "660871",
+   "determinacion": "TOXOPLASMOSIS (IFI)",
+   "abreviatura": "Tx - Toxo IFI",
+   "abreviaturas": [
+    "Tx",
+    "Toxo IFI"
+   ]
+  },
+  {
+   "codigo": "660873",
+   "determinacion": "TRANSAMINASA, GLUTAMICO OXALACETICA (GOT /AST)",
+   "abreviatura": "GOT / TGO / AST / ASAT",
+   "abreviaturas": [
+    "GOT",
+    "TGO",
+    "AST",
+    "ASAT"
+   ]
+  },
+  {
+   "codigo": "660874",
+   "determinacion": "TRANSAMINASA, GLUTAMICO PIRUVICA (GPT / AGT)",
+   "abreviatura": "GPT / TGP / AGT / ALAT",
+   "abreviaturas": [
+    "GPT",
+    "TGP",
+    "AGT",
+    "ALAT"
+   ]
+  },
+  {
+   "codigo": "660876",
+   "determinacion": "TRIGLICÉRIDOS (Tg)",
+   "abreviatura": "Tg",
+   "abreviaturas": [
+    "Tg"
+   ]
+  },
+  {
+   "codigo": "660878",
+   "determinacion": "TRIIODOTIRONINA TOTAL - T3",
+   "abreviatura": "T3",
+   "abreviaturas": [
+    "T3"
+   ]
+  },
+  {
+   "codigo": "660880",
+   "determinacion": "TROMBINA, TIEMPO DE",
+   "abreviatura": "TT",
+   "abreviaturas": [
+    "TT"
+   ]
+  },
+  {
+   "codigo": "660887",
+   "determinacion": "TROMBOPLASTINA, TIEMPO DE (KPTT / APTT / TTPC /KT)",
+   "abreviatura": "KPTT - APTT - TTPC - KT",
+   "abreviaturas": [
+    "KPTT",
+    "APTT",
+    "TTPC",
+    "KT"
+   ]
+  },
+  {
+   "codigo": "660904",
+   "determinacion": "ÚRICO, ÁCIDO - sérico.",
+   "abreviatura": "AU / AcU",
+   "abreviaturas": [
+    "AU",
+    "AcU"
+   ]
+  },
+  {
+   "codigo": "660905",
+   "determinacion": "ÚRICO, ÁCIDO - urinario.",
+   "abreviatura": "AU u / AcU u",
+   "abreviaturas": [
+    "AU u",
+    "AcU u"
+   ]
+  },
+  {
+   "codigo": "660927",
+   "determinacion": "VAGINAL, BALANCE DEL CONTENIDO (BACOVA)",
+   "abreviatura": "BACOVA",
+   "abreviaturas": [
+    "BACOVA"
+   ]
+  },
+  {
+   "codigo": "660932",
+   "determinacion": "VAINILLIN MANDELICO, ÁCIDO - urinario (AVM) (HPLC)",
+   "abreviatura": "AVM",
+   "abreviaturas": [
+    "AVM"
+   ]
+  },
+  {
+   "codigo": "660937",
+   "determinacion": "VITAMINA A.",
+   "abreviatura": "Vit. A",
+   "abreviaturas": [
+    "Vit. A"
+   ]
+  },
+  {
+   "codigo": "660938",
+   "determinacion": "VITAMINA B12.",
+   "abreviatura": "Vit. B12",
+   "abreviaturas": [
+    "Vit. B12"
+   ]
+  },
+  {
+   "codigo": "660939",
+   "determinacion": "VITAMINA E.",
+   "abreviatura": "Vit. E",
+   "abreviaturas": [
+    "Vit. E"
+   ]
+  },
+  {
+   "codigo": "660982",
+   "determinacion": "ZINC (Zn) - sérico.",
+   "abreviatura": "Zn",
+   "abreviaturas": [
+    "Zn"
+   ]
+  },
+  {
+   "codigo": "661000",
+   "determinacion": "ANTIGENO PROSTATICO ESPECÍFICO TOTAL - PSA-t",
+   "abreviatura": "PSA-t",
+   "abreviaturas": [
+    "PSA-t"
+   ]
+  },
+  {
+   "codigo": "661001",
+   "determinacion": "ACTO BIOQUÍMICO DE INTERNACION - (ABI)",
+   "abreviatura": "ABI",
+   "abreviaturas": [
+    "ABI"
+   ]
+  },
+  {
+   "codigo": "661025",
+   "determinacion": "CITOMEGALOVIRUS, Ac. IgG Anti- (CMV-IgG)",
+   "abreviatura": "CMV IgG",
+   "abreviaturas": [
+    "CMV IgG"
+   ]
+  },
+  {
+   "codigo": "661030",
+   "determinacion": "CITOMEGALOVIRUS, Ac. IgM Anti- (CMV-IgM)",
+   "abreviatura": "CMV IgM",
+   "abreviaturas": [
+    "CMV IgM"
+   ]
+  },
+  {
+   "codigo": "661035",
+   "determinacion": "COLESTEROL HDL (HDL-C)",
+   "abreviatura": "HDL",
+   "abreviaturas": [
+    "HDL"
+   ]
+  },
+  {
+   "codigo": "661040",
+   "determinacion": "COLESTEROL LDL (LDL-C)",
+   "abreviatura": "LDL",
+   "abreviaturas": [
+    "LDL"
+   ]
+  },
+  {
+   "codigo": "661042",
+   "determinacion": "CORTISOL LIBRE - urinario (CLU)",
+   "abreviatura": "CLU",
+   "abreviaturas": [
+    "CLU"
+   ]
+  },
+  {
+   "codigo": "661045",
+   "determinacion": "CREATINFOSFOQUINASA, ISOENZIMA MB (CKMB /CPKMB)",
+   "abreviatura": "CK-MB / CPK-MB",
+   "abreviaturas": [
+    "CK-MB",
+    "CPK-MB"
+   ]
+  },
+  {
+   "codigo": "661055",
+   "determinacion": "EPSTEIN BARR, Ac. IgG/Totales Anti- (VEB / VCA IgG)",
+   "abreviatura": "VEB IgG",
+   "abreviaturas": [
+    "VEB IgG"
+   ]
+  },
+  {
+   "codigo": "661060",
+   "determinacion": "EPSTEIN BARR, Ac. IgM Anti- (VEB / VCA IgM)",
+   "abreviatura": "VEB IgM",
+   "abreviaturas": [
+    "VEB IgM"
+   ]
+  },
+  {
+   "codigo": "661070",
+   "determinacion": "HEMOGLOBINA GLICOSILADA (Hb A1C)",
+   "abreviatura": "Hb A1C",
+   "abreviaturas": [
+    "Hb A1C"
+   ]
+  },
+  {
+   "codigo": "661075",
+   "determinacion": "HEPATITIS A, Ac. IgM Anti- (HAV IgM)",
+   "abreviatura": "HAV IgM",
+   "abreviaturas": [
+    "HAV IgM"
+   ]
+  },
+  {
+   "codigo": "661080",
+   "determinacion": "HEPATITIS B, Ac. Anti- \"Core\" IgG (HBc -IgG )",
+   "abreviatura": "CORE",
+   "abreviaturas": [
+    "CORE"
+   ]
+  },
+  {
+   "codigo": "661085",
+   "determinacion": "HEPATITIS B, Antígeno e (Ag.HBe)",
+   "abreviatura": "Ag HBe",
+   "abreviaturas": [
+    "Ag HBe"
+   ]
+  },
+  {
+   "codigo": "661086",
+   "determinacion": "HEPATITIS B, Antígeno de Superficie (Ag.HBs )",
+   "abreviatura": "Ag HBs",
+   "abreviaturas": [
+    "Ag HBs"
+   ]
+  },
+  {
+   "codigo": "661090",
+   "determinacion": "HEPATITIS B, Ac. de Superficie Anti- (HBsAc)",
+   "abreviatura": "Ac HBs",
+   "abreviaturas": [
+    "Ac HBs"
+   ]
+  },
+  {
+   "codigo": "661095",
+   "determinacion": "HEPATITIS C, Ac. IgG Anti- (HCV Ac IgG)",
+   "abreviatura": "HCV",
+   "abreviaturas": [
+    "HCV"
+   ]
+  },
+  {
+   "codigo": "661105",
+   "determinacion": "HIV, CARGA VIRAL.",
+   "abreviatura": "HIV CV",
+   "abreviaturas": [
+    "HIV CV"
+   ]
+  },
+  {
+   "codigo": "661115",
+   "determinacion": "MARCADOR TUMORAL de OVARIO (CA 125)",
+   "abreviatura": "CA 125",
+   "abreviaturas": [
+    "CA 125"
+   ]
+  },
+  {
+   "codigo": "661120",
+   "determinacion": "MARCADOR TUMORAL de MAMA (CA 15. 3)",
+   "abreviatura": "CA 15-3",
+   "abreviaturas": [
+    "CA 15-3"
+   ]
+  },
+  {
+   "codigo": "661125",
+   "determinacion": "MARCADOR TUMORAL de COLON (CA 19. 9)",
+   "abreviatura": "CA 19-9",
+   "abreviaturas": [
+    "CA 19-9"
+   ]
+  },
+  {
+   "codigo": "661130",
+   "determinacion": "MICROALBUMINURIA / ALBUMINA URINARIA",
+   "abreviatura": "MAL",
+   "abreviaturas": [
+    "MAL"
+   ]
+  },
+  {
+   "codigo": "661141",
+   "determinacion": "PÉPTIDO CITRULINADO CICLICO - Ac. Anti- IgG (Ac.Anti- CCP / PCC)",
+   "abreviatura": "PCC IgG / CCP IgG",
+   "abreviaturas": [
+    "PCC IgG",
+    "CCP IgG"
+   ]
+  },
+  {
+   "codigo": "661170",
+   "determinacion": "SUBUNIDAD BETA de GONADOTROFINA CORIONICA (cualitativa) - HCG o β-HCG - Sub β",
+   "abreviatura": "HCG / βHCG / Sub β (cualitativa)",
+   "abreviaturas": [
+    "HCG",
+    "βHCG",
+    "Sub β (cualitativa)"
+   ]
+  },
+  {
+   "codigo": "661175",
+   "determinacion": "SUBUNIDAD BETA de GONADOTROFINA CORIONICA (cuantitativa) - HCG o β-HCG - Sub β",
+   "abreviatura": "HCG / βHCG / Sub β (cuantitativa)",
+   "abreviaturas": [
+    "HCG",
+    "βHCG",
+    "Sub β (cuantitativa)"
+   ]
+  },
+  {
+   "codigo": "661180",
+   "determinacion": "TEST RÁPIDO en FAUCES para STREPTOCOCCUS β- HEMOLÍTICO Grupo \"A\"",
+   "abreviatura": "StβHGA",
+   "abreviaturas": [
+    "StβHGA"
+   ]
+  },
+  {
+   "codigo": "661192",
+   "determinacion": "TRANSGLUTAMINASA, Ac. IgA Anti- (TGA)",
+   "abreviatura": "TGA",
+   "abreviaturas": [
+    "TGA"
+   ]
+  },
+  {
+   "codigo": "661193",
+   "determinacion": "TRANSGLUTAMINASA, Ac. IgG Anti- (TGG)",
+   "abreviatura": "TGG",
+   "abreviaturas": [
+    "TGG"
+   ]
+  },
+  {
+   "codigo": "662001",
+   "determinacion": "ABC - ACTO BIOQUÍMICO COMPLEMENTARIO",
+   "abreviatura": "ABC",
+   "abreviaturas": [
+    "ABC"
+   ]
+  },
+  {
+   "codigo": "662025",
+   "determinacion": "ACETILCOLINA, Ac. Anti- RECEPTORES (ACRA)",
+   "abreviatura": "ACRA",
+   "abreviaturas": [
+    "ACRA"
+   ]
+  },
+  {
+   "codigo": "662034",
+   "determinacion": "ACETILCOLINESTERASA ERITROCITARIA (ACHE)",
+   "abreviatura": "ACHE",
+   "abreviaturas": [
+    "ACHE"
+   ]
+  },
+  {
+   "codigo": "662128",
+   "determinacion": "ÁCIDO FENIL ACÉTICO (AFA)",
+   "abreviatura": "AFA",
+   "abreviaturas": [
+    "AFA"
+   ]
+  },
+  {
+   "codigo": "662182",
+   "determinacion": "ÁCIDO GAMMA-AMINOBUTÍRICO (GABA)",
+   "abreviatura": "GABA",
+   "abreviaturas": [
+    "GABA"
+   ]
+  },
+  {
+   "codigo": "662205",
+   "determinacion": "ÁCIDO HOMOVANÍLICO - HVA",
+   "abreviatura": "HVA",
+   "abreviaturas": [
+    "HVA"
+   ]
+  },
+  {
+   "codigo": "662247",
+   "determinacion": "ÁCIDO LISÉRGICO (LSD)",
+   "abreviatura": "LSD",
+   "abreviaturas": [
+    "LSD"
+   ]
+  },
+  {
+   "codigo": "662358",
+   "determinacion": "ÁCIDO TRICLOROACÉTICO",
+   "abreviatura": "TCA",
+   "abreviaturas": [
+    "TCA"
+   ]
+  },
+  {
+   "codigo": "662379",
+   "determinacion": "ÁCIDOS GRASOS NO ESTERIFICADOS (NEFA)",
+   "abreviatura": "NEFA",
+   "abreviaturas": [
+    "NEFA"
+   ]
+  },
+  {
+   "codigo": "662401",
+   "determinacion": "ACIL CARNITINAS - plasmáticos",
+   "abreviatura": "AC",
+   "abreviaturas": [
+    "AC"
+   ]
+  },
+  {
+   "codigo": "662410",
+   "determinacion": "ACUAPORINA 4 - Neuromielitis Optica-Ac. IgG (NMO-Ac. IgG)",
+   "abreviatura": "AAC",
+   "abreviaturas": [
+    "AAC"
+   ]
+  },
+  {
+   "codigo": "662495",
+   "determinacion": "Alfa 1 ANTITRIPSINA, CLEARENCE de (α1 AT -Clearence) - M.F. / sérica.",
+   "abreviatura": "α1 AT - Clearence",
+   "abreviaturas": [
+    "α1 AT",
+    "Clearence"
+   ]
+  },
+  {
+   "codigo": "662521",
+   "determinacion": "Alfa 2 ANTIPLASMINA - funcional",
+   "abreviatura": "A2ap",
+   "abreviaturas": [
+    "A2ap"
+   ]
+  },
+  {
+   "codigo": "662538",
+   "determinacion": "Alfa-BHC (α-HCH) - alfa-HEXACLORURO de BENCENO - alfa-HEXACLORAN - alfa-LINDANO - α-1,2,3,4,5,6-HEXACLOROCICLOHEXANO",
+   "abreviatura": "α BHC - α HCH",
+   "abreviaturas": [
+    "α BHC",
+    "α HCH"
+   ]
+  },
+  {
+   "codigo": "662587",
+   "determinacion": "ALUMINIO - pelo",
+   "abreviatura": "Al pelo",
+   "abreviaturas": [
+    "Al pelo"
+   ]
+  },
+  {
+   "codigo": "662589",
+   "determinacion": "ALUMINIO - sérico",
+   "abreviatura": "Al",
+   "abreviaturas": [
+    "Al"
+   ]
+  },
+  {
+   "codigo": "662591",
+   "determinacion": "ALUMINIO - urinario",
+   "abreviatura": "Al u",
+   "abreviaturas": [
+    "Al u"
+   ]
+  },
+  {
+   "codigo": "662675",
+   "determinacion": "ANDROSTENEDIONA, Delta 4- (∆4)",
+   "abreviatura": "Δ 4",
+   "abreviaturas": [
+    "Δ 4"
+   ]
+  },
+  {
+   "codigo": "662704",
+   "determinacion": "ANION GAP",
+   "abreviatura": "A G",
+   "abreviaturas": [
+    "A G"
+   ]
+  },
+  {
+   "codigo": "662709",
+   "determinacion": "ANTICOAGULANTE LÚPICO",
+   "abreviatura": "AL - LA - IL",
+   "abreviaturas": [
+    "AL",
+    "LA",
+    "IL"
+   ]
+  },
+  {
+   "codigo": "662712",
+   "determinacion": "ANTIDIURÉTICA, HORMONA (HAD) -VASOPRESINA",
+   "abreviatura": "HAD",
+   "abreviaturas": [
+    "HAD"
+   ]
+  },
+  {
+   "codigo": "662713",
+   "determinacion": "ANTIDIURÉTICA, HORMONA - urinaria (HAD u) - VASOPRESINA urinaria",
+   "abreviatura": "HAD u",
+   "abreviaturas": [
+    "HAD u"
+   ]
+  },
+  {
+   "codigo": "662730",
+   "determinacion": "ANTÍGENO PROSTÁTICO ESPECÍFICO, COMPLEJADO (PSA c)",
+   "abreviatura": "PSA c / PSA cx",
+   "abreviaturas": [
+    "PSA c",
+    "PSA cx"
+   ]
+  },
+  {
+   "codigo": "662734",
+   "determinacion": "ANTÍGENO PROSTÁTICO ESPECÍFICO, Libre+Total (PSA-L+T)",
+   "abreviatura": "PSA-L+T",
+   "abreviaturas": [
+    "PSA-L+T"
+   ]
+  },
+  {
+   "codigo": "662780",
+   "determinacion": "ANTIMONIO - sérico",
+   "abreviatura": "Sb",
+   "abreviaturas": [
+    "Sb"
+   ]
+  },
+  {
+   "codigo": "662782",
+   "determinacion": "ANTIMONIO - urinario",
+   "abreviatura": "Sb u",
+   "abreviaturas": [
+    "Sb u"
+   ]
+  },
+  {
+   "codigo": "662803",
+   "determinacion": "ANTITROMBINA III FUNCIONAL",
+   "abreviatura": "AT",
+   "abreviaturas": [
+    "AT"
+   ]
+  },
+  {
+   "codigo": "662810",
+   "determinacion": "APOLIPOPROTEINA A (ApoA)",
+   "abreviatura": "APO A",
+   "abreviaturas": [
+    "APO A"
+   ]
+  },
+  {
+   "codigo": "662811",
+   "determinacion": "APOLIPOPROTEINA B (ApoB)",
+   "abreviatura": "APO B",
+   "abreviaturas": [
+    "APO B"
+   ]
+  },
+  {
+   "codigo": "662815",
+   "determinacion": "APOLIPOPROTEINA E, GENOTIPO (Apo E)",
+   "abreviatura": "APO E",
+   "abreviaturas": [
+    "APO E"
+   ]
+  },
+  {
+   "codigo": "662834",
+   "determinacion": "ARSÉNICO - pelo",
+   "abreviatura": "As pelo",
+   "abreviaturas": [
+    "As pelo"
+   ]
+  },
+  {
+   "codigo": "662837",
+   "determinacion": "ARSÉNICO - uña",
+   "abreviatura": "As uña",
+   "abreviaturas": [
+    "As uña"
+   ]
+  },
+  {
+   "codigo": "662896",
+   "determinacion": "BARIO - sérico.",
+   "abreviatura": "Ba",
+   "abreviaturas": [
+    "Ba"
+   ]
+  },
+  {
+   "codigo": "662897",
+   "determinacion": "BARIO - urinario",
+   "abreviatura": "Ba u",
+   "abreviaturas": [
+    "Ba u"
+   ]
+  },
+  {
+   "codigo": "662931",
+   "determinacion": "BENCENO-ETILBENCENO-TOLUENO-XILENO (BETX)",
+   "abreviatura": "BETX",
+   "abreviaturas": [
+    "BETX"
+   ]
+  },
+  {
+   "codigo": "662963",
+   "determinacion": "BERILIO - sérico",
+   "abreviatura": "Be",
+   "abreviaturas": [
+    "Be"
+   ]
+  },
+  {
+   "codigo": "662965",
+   "determinacion": "BERILIO - urinario",
+   "abreviatura": "Be u",
+   "abreviaturas": [
+    "Be u"
+   ]
+  },
+  {
+   "codigo": "663016",
+   "determinacion": "Beta-BHC (β-HCH) - beta-HEXACLORURO de BENCENO - beta-HEXACLORAN - beta-LINDANO - beta- 1,2,3,4,5,6 HEXACLOROCICLOHEXANO.",
+   "abreviatura": "β BCH / β HCH",
+   "abreviaturas": [
+    "β BCH",
+    "β HCH"
+   ]
+  },
+  {
+   "codigo": "663025",
+   "determinacion": "Beta CROSS LAPS - CTX-C - TELOPÉPTIDO DE COLÁGENO TIPO I",
+   "abreviatura": "CTX",
+   "abreviaturas": [
+    "CTX"
+   ]
+  },
+  {
+   "codigo": "663042",
+   "determinacion": "BETA GLUCOCEREBROSIDASA",
+   "abreviatura": "B-GA",
+   "abreviaturas": [
+    "B-GA"
+   ]
+  },
+  {
+   "codigo": "663051",
+   "determinacion": "BETA LACTAMASA",
+   "abreviatura": "ß-lactamasa",
+   "abreviaturas": [
+    "ß-lactamasa"
+   ]
+  },
+  {
+   "codigo": "663056",
+   "determinacion": "Beta Libre hCG",
+   "abreviatura": "FREE HCG",
+   "abreviaturas": [
+    "FREE HCG"
+   ]
+  },
+  {
+   "codigo": "663076",
+   "determinacion": "BLADER TEST ANTÍGENO - NMP22 (B.T.A.)",
+   "abreviatura": "BTA",
+   "abreviaturas": [
+    "BTA"
+   ]
+  },
+  {
+   "codigo": "663093",
+   "determinacion": "BNP (FACTOR NATRIURÉTICO)",
+   "abreviatura": "BNP",
+   "abreviaturas": [
+    "BNP"
+   ]
+  },
+  {
+   "codigo": "663145",
+   "determinacion": "BRCA 1-2, PANEL ASHKENAZI",
+   "abreviatura": "BRCA",
+   "abreviaturas": [
+    "BRCA"
+   ]
+  },
+  {
+   "codigo": "663159",
+   "determinacion": "BRUCELLAS, TEST DE WRIGHT, con 2-Mercaptoetanol (W-2ME)",
+   "abreviatura": "W-2ME",
+   "abreviaturas": [
+    "W-2ME"
+   ]
+  },
+  {
+   "codigo": "663230",
+   "determinacion": "C1 INHIBIDOR (C1 INHIBIDOR INMUNOLÓGICO)",
+   "abreviatura": "INH C1 / C1 INH",
+   "abreviaturas": [
+    "INH C1",
+    "C1 INH"
+   ]
+  },
+  {
+   "codigo": "663239",
+   "determinacion": "CA 21-1 (MARCADOR TUMORAL de PULMÓN) – CYFRA 21-1",
+   "abreviatura": "CYFRA 21-1",
+   "abreviaturas": [
+    "CYFRA 21-1"
+   ]
+  },
+  {
+   "codigo": "663262",
+   "determinacion": "CADMIO (Cd) - pelo",
+   "abreviatura": "Cd pelo",
+   "abreviaturas": [
+    "Cd pelo"
+   ]
+  },
+  {
+   "codigo": "663264",
+   "determinacion": "CADMIO (Cd) - sanguíneo",
+   "abreviatura": "Cd",
+   "abreviaturas": [
+    "Cd"
+   ]
+  },
+  {
+   "codigo": "663290",
+   "determinacion": "CALCIO (Ca) - pelo",
+   "abreviatura": "Ca pelo",
+   "abreviaturas": [
+    "Ca pelo"
+   ]
+  },
+  {
+   "codigo": "663292",
+   "determinacion": "CALCIO (Ca) - saliva",
+   "abreviatura": "Ca saliva",
+   "abreviaturas": [
+    "Ca saliva"
+   ]
+  },
+  {
+   "codigo": "663310",
+   "determinacion": "CALPROTECTINA (CPMF)",
+   "abreviatura": "CPMF",
+   "abreviaturas": [
+    "CPMF"
+   ]
+  },
+  {
+   "codigo": "663531",
+   "determinacion": "CD56/CD16, SUBPOBLACIONES NK (endometriales). Panel: CD45- CD3- CD56- CD16- Citometría de Flujo",
+   "abreviatura": "pNK",
+   "abreviaturas": [
+    "pNK"
+   ]
+  },
+  {
+   "codigo": "663546",
+   "determinacion": "CELULAS LE",
+   "abreviatura": "LE",
+   "abreviaturas": [
+    "LE"
+   ]
+  },
+  {
+   "codigo": "663717",
+   "determinacion": "CITOMEGALOVIRUS, ANTIGENEMIA (CMV - PP65)",
+   "abreviatura": "CMV - PP65",
+   "abreviaturas": [
+    "CMV",
+    "PP65"
+   ]
+  },
+  {
+   "codigo": "663720",
+   "determinacion": "CITOMEGALOVIRUS, detección cuantitativa - PCR",
+   "abreviatura": "CMV-DNA (cuanti)",
+   "abreviaturas": [
+    "CMV-DNA (cuanti)"
+   ]
+  },
+  {
+   "codigo": "663722",
+   "determinacion": "CITOMEGALOVIRUS, detección cualitativa - PCR",
+   "abreviatura": "CMV-DNA (cuali)",
+   "abreviaturas": [
+    "CMV-DNA (cuali)"
+   ]
+  },
+  {
+   "codigo": "663734",
+   "determinacion": "CITOPLASMA DE NEUTROFILO, Ac. Anti - (ANCA C).",
+   "abreviatura": "ANCA C - Anti. PR3",
+   "abreviaturas": [
+    "ANCA C",
+    "Anti. PR3"
+   ]
+  },
+  {
+   "codigo": "663740",
+   "determinacion": "CITOPLASMA DE NEUTROFILO, Ac. Anti - (ANCA P).",
+   "abreviatura": "ANCA P",
+   "abreviaturas": [
+    "ANCA P"
+   ]
+  },
+  {
+   "codigo": "663786",
+   "determinacion": "COBALTO, plasmático",
+   "abreviatura": "Co",
+   "abreviaturas": [
+    "Co"
+   ]
+  },
+  {
+   "codigo": "663788",
+   "determinacion": "COBALTO - urinario",
+   "abreviatura": "Co u",
+   "abreviaturas": [
+    "Co u"
+   ]
+  },
+  {
+   "codigo": "663814",
+   "determinacion": "COBRE - eritrocitario",
+   "abreviatura": "Cu eritrocitario",
+   "abreviaturas": [
+    "Cu eritrocitario"
+   ]
+  },
+  {
+   "codigo": "663820",
+   "determinacion": "COBRE - urinario",
+   "abreviatura": "Cu u",
+   "abreviaturas": [
+    "Cu u"
+   ]
+  },
+  {
+   "codigo": "663880",
+   "determinacion": "COCLEARES, Ac. Anti- (Anti- P68 KDA) (Western Blot)",
+   "abreviatura": "Anti- P68 KDA",
+   "abreviaturas": [
+    "Anti- P68 KDA"
+   ]
+  },
+  {
+   "codigo": "663905",
+   "determinacion": "COFACTOR DE RISTOCETINA (Agregometría)",
+   "abreviatura": "FVW - CoR",
+   "abreviaturas": [
+    "FVW",
+    "CoR"
+   ]
+  },
+  {
+   "codigo": "663910",
+   "determinacion": "COLESTEROL NO HDL",
+   "abreviatura": "Col no HDL",
+   "abreviaturas": [
+    "Col no HDL"
+   ]
+  },
+  {
+   "codigo": "663913",
+   "determinacion": "COLESTEROL, 7-DEHIDRO-",
+   "abreviatura": "7-DHC",
+   "abreviaturas": [
+    "7-DHC"
+   ]
+  },
+  {
+   "codigo": "663922",
+   "determinacion": "COMPLEMENTO C1Q (PROTEINA 11S)",
+   "abreviatura": "C1Q",
+   "abreviaturas": [
+    "C1Q"
+   ]
+  },
+  {
+   "codigo": "663939",
+   "determinacion": "CONCENTRACIÓN BACTERICIDA MÍNIMA (CBM)",
+   "abreviatura": "CBM",
+   "abreviaturas": [
+    "CBM"
+   ]
+  },
+  {
+   "codigo": "663948",
+   "determinacion": "CONCENTRACION INHIBITORIA MINIMA (CIM)",
+   "abreviatura": "CIM",
+   "abreviaturas": [
+    "CIM"
+   ]
+  },
+  {
+   "codigo": "664002",
+   "determinacion": "CORTEX ADRENAL, Ac. ANTI- (A.A.C.A)",
+   "abreviatura": "AACA",
+   "abreviaturas": [
+    "AACA"
+   ]
+  },
+  {
+   "codigo": "664132",
+   "determinacion": "CROMO (Cr)- pelo",
+   "abreviatura": "Cr pelo",
+   "abreviaturas": [
+    "Cr pelo"
+   ]
+  },
+  {
+   "codigo": "664134",
+   "determinacion": "CROMO (Cr) - sérico",
+   "abreviatura": "Cr",
+   "abreviaturas": [
+    "Cr"
+   ]
+  },
+  {
+   "codigo": "664136",
+   "determinacion": "CROMO (Cr) - urinario",
+   "abreviatura": "Cr u",
+   "abreviaturas": [
+    "Cr u"
+   ]
+  },
+  {
+   "codigo": "664141",
+   "determinacion": "CROMOGRANINA A",
+   "abreviatura": "CgA",
+   "abreviaturas": [
+    "CgA"
+   ]
+  },
+  {
+   "codigo": "664340",
+   "determinacion": "DEHIDROEPIANDROSTERONA",
+   "abreviatura": "DHEA",
+   "abreviaturas": [
+    "DHEA"
+   ]
+  },
+  {
+   "codigo": "664350",
+   "determinacion": "Delta-BHC (δ-HCH) - delta-HEXACLORURO de BENCENO delta-HEXACLORAN - delta-LINDANO -delta-1,2,3,4,5,6- HEXACLOROCICLOHEXANO",
+   "abreviatura": "δ-BHC / δ-HCH",
+   "abreviaturas": [
+    "δ-BHC",
+    "δ-HCH"
+   ]
+  },
+  {
+   "codigo": "664375",
+   "determinacion": "DEOXIPIRIDINOLINAS (DPD)",
+   "abreviatura": "DPD",
+   "abreviaturas": [
+    "DPD"
+   ]
+  },
+  {
+   "codigo": "664391",
+   "determinacion": "DIAMINO OXIDASA (DAO)",
+   "abreviatura": "DAO",
+   "abreviaturas": [
+    "DAO"
+   ]
+  },
+  {
+   "codigo": "664418",
+   "determinacion": "DIMERO D (cuantitativo)",
+   "abreviatura": "DD Cuanti",
+   "abreviaturas": [
+    "DD Cuanti"
+   ]
+  },
+  {
+   "codigo": "664444",
+   "determinacion": "DIMETOXIFENILETILAMINA, 3,4- (DMFA)",
+   "abreviatura": "DMFA",
+   "abreviaturas": [
+    "DMFA"
+   ]
+  },
+  {
+   "codigo": "664461",
+   "determinacion": "DNA, SS - CADENA SIMPLE (DNAss)",
+   "abreviatura": "DNAss",
+   "abreviaturas": [
+    "DNAss"
+   ]
+  },
+  {
+   "codigo": "664623",
+   "determinacion": "ENA, Ac. Anti- (ANTÍGENOS NUCLEARES EXTRAIDOS, Ac. Anti- ) - (SSA, SSB, Sm, RNP o U1RNP)",
+   "abreviatura": "ENA",
+   "abreviaturas": [
+    "ENA"
+   ]
+  },
+  {
+   "codigo": "664632",
+   "determinacion": "ENDOMISIO, Ac. IgA Anti- (EMA IgA)",
+   "abreviatura": "EMA IgA",
+   "abreviaturas": [
+    "EMA IgA"
+   ]
+  },
+  {
+   "codigo": "664640",
+   "determinacion": "ENDOMISIO, Ac. IgG Anti- (EMA IgG)",
+   "abreviatura": "EMA IgG",
+   "abreviaturas": [
+    "EMA IgG"
+   ]
+  },
+  {
+   "codigo": "664700",
+   "determinacion": "ENZIMA CONVERTIDORA de ANGIOTENSINA (ECA)",
+   "abreviatura": "ECA",
+   "abreviaturas": [
+    "ECA"
+   ]
+  },
+  {
+   "codigo": "664709",
+   "determinacion": "EPSTEIN BARR, Anti- EBNA (Epstein Barr Nuclear Associated Antigen)",
+   "abreviatura": "EBNA",
+   "abreviaturas": [
+    "EBNA"
+   ]
+  },
+  {
+   "codigo": "664717",
+   "determinacion": "EPSTEIN BARR, detección cuantitativa - PCR",
+   "abreviatura": "VEB / EBV cv PCR",
+   "abreviaturas": [
+    "VEB",
+    "EBV cv PCR"
+   ]
+  },
+  {
+   "codigo": "664726",
+   "determinacion": "EPSTEIN BARR, Early Antig. Ac.",
+   "abreviatura": "VEB / EBV Ag. Ac",
+   "abreviaturas": [
+    "VEB",
+    "EBV Ag. Ac"
+   ]
+  },
+  {
+   "codigo": "664728",
+   "determinacion": "EPSTEIN BARR, detección cualitativa - PCR",
+   "abreviatura": "VEB / EBV DNA PCR",
+   "abreviaturas": [
+    "VEB",
+    "EBV DNA PCR"
+   ]
+  },
+  {
+   "codigo": "664734",
+   "determinacion": "ERITROPOYETINA (EPO)",
+   "abreviatura": "EPO",
+   "abreviaturas": [
+    "EPO"
+   ]
+  },
+  {
+   "codigo": "665016",
+   "determinacion": "ESTRADIOL BIODISPONIBLE (E2 Biodisponible)",
+   "abreviatura": "E2 Biodisponible",
+   "abreviaturas": [
+    "E2 Biodisponible"
+   ]
+  },
+  {
+   "codigo": "665055",
+   "determinacion": "EXTASIS - MDMA (Inmunoensayo)",
+   "abreviatura": "MDMA / XTC",
+   "abreviaturas": [
+    "MDMA",
+    "XTC"
+   ]
+  },
+  {
+   "codigo": "665059",
+   "determinacion": "FACTOR de COAGULACIÓN II",
+   "abreviatura": "FII",
+   "abreviaturas": [
+    "FII"
+   ]
+  },
+  {
+   "codigo": "665061",
+   "determinacion": "FACTOR DE COAGULACIÓN (NO VIII / NO IX) DETECCIÓN DE ANTICUERPO",
+   "abreviatura": "INH-V",
+   "abreviaturas": [
+    "INH-V"
+   ]
+  },
+  {
+   "codigo": "665063",
+   "determinacion": "FACTOR DE COAGULACIÓN VIII, TITULACIÓN DE ANTICUERPO (Titulación - Met. Bethesda)",
+   "abreviatura": "BETH VIII",
+   "abreviaturas": [
+    "BETH VIII"
+   ]
+  },
+  {
+   "codigo": "665065",
+   "determinacion": "FACTOR DE COAGULACION VIII, CROMOGÉNICO.",
+   "abreviatura": "FVIII Crom - VIII CROM",
+   "abreviaturas": [
+    "FVIII Crom",
+    "VIII CROM"
+   ]
+  },
+  {
+   "codigo": "665066",
+   "determinacion": "FACTOR DE COAGULACIÓN VIII, DETECCIÓN DE ANTICUERPO Post-INCUBACIÓN",
+   "abreviatura": "INH - VIII",
+   "abreviaturas": [
+    "INH",
+    "VIII"
+   ]
+  },
+  {
+   "codigo": "665067",
+   "determinacion": "FACTOR de COAGULACIÓN XI",
+   "abreviatura": "FXI",
+   "abreviaturas": [
+    "FXI"
+   ]
+  },
+  {
+   "codigo": "665068",
+   "determinacion": "FACTOR DE COAGULACIÓN IX, TITULACIÓN DE ANTICUERPO (Titulación - Met. Bethesda)",
+   "abreviatura": "BETH IX",
+   "abreviaturas": [
+    "BETH IX"
+   ]
+  },
+  {
+   "codigo": "665069",
+   "determinacion": "FACTOR DE COAGULACIÓN IX, DETECCIÓN DEANTICUERPO",
+   "abreviatura": "INH IX",
+   "abreviaturas": [
+    "INH IX"
+   ]
+  },
+  {
+   "codigo": "665076",
+   "determinacion": "FACTOR de COAGULACIÓN XII",
+   "abreviatura": "FXII",
+   "abreviaturas": [
+    "FXII"
+   ]
+  },
+  {
+   "codigo": "665077",
+   "determinacion": "FACTOR de COAGULACIÓN XIII",
+   "abreviatura": "FXIII",
+   "abreviaturas": [
+    "FXIII"
+   ]
+  },
+  {
+   "codigo": "665080",
+   "determinacion": "FACTOR de CRECIMIENTO PLACENTARIO (PIGF)",
+   "abreviatura": "PIGF",
+   "abreviaturas": [
+    "PIGF"
+   ]
+  },
+  {
+   "codigo": "665116",
+   "determinacion": "FACTOR VON WILLEBRAND, Funcional",
+   "abreviatura": "FvWF - FVW:RCO - FVW:GPIbR - FVW:GPIbM - FVW: Ab",
+   "abreviaturas": [
+    "FvWF",
+    "FVW:RCO",
+    "FVW:GPIbR",
+    "FVW:GPIbM",
+    "FVW: Ab"
+   ]
+  },
+  {
+   "codigo": "665119",
+   "determinacion": "FACTOR VON WILLEBRAND (Inmunológico)",
+   "abreviatura": "FVW:Ag",
+   "abreviaturas": [
+    "FVW:Ag"
+   ]
+  },
+  {
+   "codigo": "665136",
+   "determinacion": "FENCICLIDINA - FENILCICLOHEXILPIPERIDINA –PCP (IFP)",
+   "abreviatura": "PCP",
+   "abreviaturas": [
+    "PCP"
+   ]
+  },
+  {
+   "codigo": "665144",
+   "determinacion": "FENETILAMINA - F.E.A.",
+   "abreviatura": "FEA",
+   "abreviaturas": [
+    "FEA"
+   ]
+  },
+  {
+   "codigo": "665238",
+   "determinacion": "FIBRINÓGENO, PRODUCTOS DE DEGRADACIÓN (P.D.F.) - urinario",
+   "abreviatura": "PDFu",
+   "abreviaturas": [
+    "PDFu"
+   ]
+  },
+  {
+   "codigo": "665298",
+   "determinacion": "FK - 506 - Tacrolimus",
+   "abreviatura": "FK",
+   "abreviaturas": [
+    "FK"
+   ]
+  },
+  {
+   "codigo": "665324",
+   "determinacion": "FOSFATASA ACIDA PROSTATICA (RIA)",
+   "abreviatura": "FAc / ACP / FAP",
+   "abreviaturas": [
+    "FAc",
+    "ACP",
+    "FAP"
+   ]
+  },
+  {
+   "codigo": "665443",
+   "determinacion": "FOSFOHEXOSA ISOMERASA, Sérica - PHI",
+   "abreviatura": "PHI",
+   "abreviaturas": [
+    "PHI"
+   ]
+  },
+  {
+   "codigo": "665447",
+   "determinacion": "FOSFOLIPASA A2, Ac. IgG RECEPTOR (RFLA2G o PLA2R)",
+   "abreviatura": "(RFLA2G o PLA2R)",
+   "abreviaturas": [
+    "(RFLA2G o PLA2R)"
+   ]
+  },
+  {
+   "codigo": "665469",
+   "determinacion": "FREE ANDROGEN INDEX-FAI",
+   "abreviatura": "FAI",
+   "abreviaturas": [
+    "FAI"
+   ]
+  },
+  {
+   "codigo": "665486",
+   "determinacion": "FSH, Urinaria (HORMONA FOLÍCULO ESTIMULANTE - Urinaria)",
+   "abreviatura": "FSH",
+   "abreviaturas": [
+    "FSH"
+   ]
+  },
+  {
+   "codigo": "665503",
+   "determinacion": "GAD, Ac. Anti- Glutamico Acid Decarboxilase (ÁCIDO GLUTÁMICO DESCARBOXILASA, Ac. Anti-)",
+   "abreviatura": "GAD",
+   "abreviaturas": [
+    "GAD"
+   ]
+  },
+  {
+   "codigo": "665520",
+   "determinacion": "Gamma-BHC (ɣ-HCH) - gamma-HEXACLORURO de BENCENO - gamma-HEXACLORAN - gamma-LINDANO - gamma-1,2,3,4,5,6-HEXACLOROCICLOHEXANO.",
+   "abreviatura": "ɣ-BHC / ɣ-HCH",
+   "abreviaturas": [
+    "ɣ-BHC",
+    "ɣ-HCH"
+   ]
+  },
+  {
+   "codigo": "665546",
+   "determinacion": "GANGLIOSIDOS PANEL, Ac. (IgG + IgM) GM1 Asialo, GM2, GD1A, GD1b, GQ1b",
+   "abreviatura": "GM1 Asialo, GM2, GD1A, GD1b, GQ1b",
+   "abreviaturas": [
+    "GM1 Asialo, GM2, GD1A, GD1b, GQ1b"
+   ]
+  },
+  {
+   "codigo": "660406",
+   "determinacion": "GLIADINA, Ac. IgA Anti- PÉPTIDO DEAMIDADO de (DGP-IgA Anti-)",
+   "abreviatura": "DGP IgA",
+   "abreviaturas": [
+    "DGP IgA"
+   ]
+  },
+  {
+   "codigo": "660407",
+   "determinacion": "GLIADINA, Ac. IgG Anti- PÉPTIDO DEAMIDADO de (DGP-IgG Anti-)",
+   "abreviatura": "DGP IgG",
+   "abreviaturas": [
+    "DGP IgG"
+   ]
+  },
+  {
+   "codigo": "665632",
+   "determinacion": "GLOBULINA LIGADORA DE ANDROGENOS Y ESTROGENOS (GLAE / SHBG)",
+   "abreviatura": "GLAE / SHBG",
+   "abreviaturas": [
+    "GLAE",
+    "SHBG"
+   ]
+  },
+  {
+   "codigo": "665640",
+   "determinacion": "GLOBULINA LIGADORA DE CORTICOIDES (CBG)",
+   "abreviatura": "CBG",
+   "abreviaturas": [
+    "CBG"
+   ]
+  },
+  {
+   "codigo": "665666",
+   "determinacion": "GLUTATIÓN PEROXIDASA (GPO)",
+   "abreviatura": "GPO",
+   "abreviaturas": [
+    "GPO"
+   ]
+  },
+  {
+   "codigo": "665787",
+   "determinacion": "HEMOCROMATOSIS, MUTACIÓN Gen C282Y - PCR",
+   "abreviatura": "C282Y",
+   "abreviaturas": [
+    "C282Y"
+   ]
+  },
+  {
+   "codigo": "665789",
+   "determinacion": "HEMOCROMATOSIS, MUTACIÓN Gen H63D - PCR",
+   "abreviatura": "H63D",
+   "abreviaturas": [
+    "H63D"
+   ]
+  },
+  {
+   "codigo": "665791",
+   "determinacion": "HEMOCROMATOSIS, MUTACIÓN Gen S65C - PCR",
+   "abreviatura": "S65C",
+   "abreviaturas": [
+    "S65C"
+   ]
+  },
+  {
+   "codigo": "665802",
+   "determinacion": "HEMOGLOBINA A1 (Hb-A1) Electroforesis",
+   "abreviatura": "Hb-A1",
+   "abreviaturas": [
+    "Hb-A1"
+   ]
+  },
+  {
+   "codigo": "665811",
+   "determinacion": "HEMOGLOBINA A2 (HbA2) (Cromatografía/Intercambio Iónico)",
+   "abreviatura": "Hb-A2",
+   "abreviaturas": [
+    "Hb-A2"
+   ]
+  },
+  {
+   "codigo": "665820",
+   "determinacion": "HEMOGLOBINA FETAL",
+   "abreviatura": "Hb F",
+   "abreviaturas": [
+    "Hb F"
+   ]
+  },
+  {
+   "codigo": "665828",
+   "determinacion": "HEMOGLOBINA S",
+   "abreviatura": "Hb S",
+   "abreviaturas": [
+    "Hb S"
+   ]
+  },
+  {
+   "codigo": "665868",
+   "determinacion": "HEPARINA, Ac. Anti- (PFA4)",
+   "abreviatura": "anti-PF4",
+   "abreviaturas": [
+    "anti-PF4"
+   ]
+  },
+  {
+   "codigo": "665871",
+   "determinacion": "HEPARINA, ACTIVIDAD ANTI XA de la (LMWH) - HEPARINA de BAJO PESO MOLECULAR (HBPM).",
+   "abreviatura": "LMWH o HBPM",
+   "abreviaturas": [
+    "LMWH o HBPM"
+   ]
+  },
+  {
+   "codigo": "665888",
+   "determinacion": "HEPATITIS A, Ac. Anti- IgG (HVA IgG) o Ac. Totales (RIA o ELISA)",
+   "abreviatura": "HAV IgG",
+   "abreviaturas": [
+    "HAV IgG"
+   ]
+  },
+  {
+   "codigo": "665896",
+   "determinacion": "HEPATITIS B, Ac. Anti- \"e\" (HBe Ac)",
+   "abreviatura": "Ac Hbe",
+   "abreviaturas": [
+    "Ac Hbe"
+   ]
+  },
+  {
+   "codigo": "665905",
+   "determinacion": "HEPATITIS B, Ac. Anti- \"Core\" IgM (HBcM) - (RIA o ELISA)",
+   "abreviatura": "CORE IgM",
+   "abreviaturas": [
+    "CORE IgM"
+   ]
+  },
+  {
+   "codigo": "665914",
+   "determinacion": "HEPATITIS B, Carga viral",
+   "abreviatura": "HVB cv",
+   "abreviaturas": [
+    "HVB cv"
+   ]
+  },
+  {
+   "codigo": "665931",
+   "determinacion": "HEPATITIS B, DNA viral (HBV-DNA) (PCR - Cualitativo)",
+   "abreviatura": "HBV-DNA",
+   "abreviaturas": [
+    "HBV-DNA"
+   ]
+  },
+  {
+   "codigo": "665939",
+   "determinacion": "HEPATITIS C, Ac. Anti- IgM",
+   "abreviatura": "HVC IgM",
+   "abreviaturas": [
+    "HVC IgM"
+   ]
+  },
+  {
+   "codigo": "665956",
+   "determinacion": "HEPATITIS C, Carga viral (PCR)",
+   "abreviatura": "HVC cv",
+   "abreviaturas": [
+    "HVC cv"
+   ]
+  },
+  {
+   "codigo": "665965",
+   "determinacion": "HEPATITIS C, Genotipificación (PCR)",
+   "abreviatura": "HVC genotip.",
+   "abreviaturas": [
+    "HVC genotip."
+   ]
+  },
+  {
+   "codigo": "665973",
+   "determinacion": "HEPATITIS C, LIA",
+   "abreviatura": "HVC LIA",
+   "abreviaturas": [
+    "HVC LIA"
+   ]
+  },
+  {
+   "codigo": "665982",
+   "determinacion": "HEPATITIS C, RNA Cualitativo - PCR",
+   "abreviatura": "HVC PCR",
+   "abreviaturas": [
+    "HVC PCR"
+   ]
+  },
+  {
+   "codigo": "665990",
+   "determinacion": "HEPATITIS DELTA, Ac. IgG ó Totales Anti-",
+   "abreviatura": "HVD IgG",
+   "abreviaturas": [
+    "HVD IgG"
+   ]
+  },
+  {
+   "codigo": "665993",
+   "determinacion": "HEPATITIS DELTA, Ac. IgM Anti-",
+   "abreviatura": "HVD IgM",
+   "abreviaturas": [
+    "HVD IgM"
+   ]
+  },
+  {
+   "codigo": "666008",
+   "determinacion": "HEPATITIS E, Ac. IgG Anti-",
+   "abreviatura": "HVE IgG",
+   "abreviaturas": [
+    "HVE IgG"
+   ]
+  },
+  {
+   "codigo": "666028",
+   "determinacion": "HER 2 / neu - ErbB2",
+   "abreviatura": "ErbB2",
+   "abreviaturas": [
+    "ErbB2"
+   ]
+  },
+  {
+   "codigo": "666034",
+   "determinacion": "HERPES SIMPLEX, 1 / 2 - Antic. Totales (IFI)",
+   "abreviatura": "VHS 1/2 IFI",
+   "abreviaturas": [
+    "VHS 1",
+    "2 IFI"
+   ]
+  },
+  {
+   "codigo": "666037",
+   "determinacion": "HERPES SIMPLEX, 1 / 2 - PCR",
+   "abreviatura": "VHS 1/2 PCR",
+   "abreviaturas": [
+    "VHS 1",
+    "2 PCR"
+   ]
+  },
+  {
+   "codigo": "666040",
+   "determinacion": "HERPES SIMPLEX 1, Ac. IgA Anti-",
+   "abreviatura": "VHS 1 IgA",
+   "abreviaturas": [
+    "VHS 1 IgA"
+   ]
+  },
+  {
+   "codigo": "666042",
+   "determinacion": "HERPES SIMPLEX 1, Ac. IgG ó Totales Anti-",
+   "abreviatura": "VHS 1 IgG",
+   "abreviaturas": [
+    "VHS 1 IgG"
+   ]
+  },
+  {
+   "codigo": "666050",
+   "determinacion": "HERPES SIMPLEX 1, Ac. IgM Anti-",
+   "abreviatura": "VHS 1 IgM",
+   "abreviaturas": [
+    "VHS 1 IgM"
+   ]
+  },
+  {
+   "codigo": "666059",
+   "determinacion": "HERPES SIMPLEX 2, Ac. IgA Anti-",
+   "abreviatura": "VHS 2 IgA",
+   "abreviaturas": [
+    "VHS 2 IgA"
+   ]
+  },
+  {
+   "codigo": "666067",
+   "determinacion": "HERPES SIMPLEX 2, Ac. IgG ó Totales Anti-",
+   "abreviatura": "VHS 2 IgG",
+   "abreviaturas": [
+    "VHS 2 IgG"
+   ]
+  },
+  {
+   "codigo": "666076",
+   "determinacion": "HERPES SIMPLEX 2, Ac. IgM Anti-",
+   "abreviatura": "VHS 2 IgM",
+   "abreviaturas": [
+    "VHS 2 IgM"
+   ]
+  },
+  {
+   "codigo": "666084",
+   "determinacion": "HERPES SIMPLEX, Ag.",
+   "abreviatura": "VHS Ag",
+   "abreviaturas": [
+    "VHS Ag"
+   ]
+  },
+  {
+   "codigo": "666093",
+   "determinacion": "HERPES VIRUS 6 HUMAN, Ac. IgG (HHV6-IgG) Anti-",
+   "abreviatura": "HHV6-IgG",
+   "abreviaturas": [
+    "HHV6-IgG"
+   ]
+  },
+  {
+   "codigo": "666096",
+   "determinacion": "HERPES VIRUS 6 HUMAN, Ac. IgM (HHV6-IgM) Anti-",
+   "abreviatura": "HHV6-IgM",
+   "abreviaturas": [
+    "HHV6-IgM"
+   ]
+  },
+  {
+   "codigo": "666110",
+   "determinacion": "HERPES VIRUS 7, Ac. IgG Anti- HHV",
+   "abreviatura": "VHS 7 IgG",
+   "abreviaturas": [
+    "VHS 7 IgG"
+   ]
+  },
+  {
+   "codigo": "666113",
+   "determinacion": "HERPES VIRUS 7, Ac. IgM Anti- HHV",
+   "abreviatura": "VHS 7 IgM",
+   "abreviaturas": [
+    "VHS 7 IgM"
+   ]
+  },
+  {
+   "codigo": "666209",
+   "determinacion": "HIERRO, Médula Osea (MO) - TINCIÓN DE PERLS.",
+   "abreviatura": "Fe MO",
+   "abreviaturas": [
+    "Fe MO"
+   ]
+  },
+  {
+   "codigo": "666213",
+   "determinacion": "HIERRO - Urinario",
+   "abreviatura": "Fe u",
+   "abreviaturas": [
+    "Fe u"
+   ]
+  },
+  {
+   "codigo": "666289",
+   "determinacion": "HIV, WESTERN- BLOT",
+   "abreviatura": "HIV WB",
+   "abreviaturas": [
+    "HIV WB"
+   ]
+  },
+  {
+   "codigo": "666554",
+   "determinacion": "Hu (ANNA-1) Ac. Anti-",
+   "abreviatura": "ANNA-1",
+   "abreviaturas": [
+    "ANNA-1"
+   ]
+  },
+  {
+   "codigo": "666708",
+   "determinacion": "INDICE de INSULINO RESISTENCIA",
+   "abreviatura": "HOMA-IR",
+   "abreviaturas": [
+    "HOMA-IR"
+   ]
+  },
+  {
+   "codigo": "666711",
+   "determinacion": "INDICE de FUNCIÓN RENAL",
+   "abreviatura": "IFR - MDRD-4",
+   "abreviaturas": [
+    "IFR",
+    "MDRD-4"
+   ]
+  },
+  {
+   "codigo": "666713",
+   "determinacion": "INDICE de LESIÓN RENAL (ABUMINA / CREATININA) - urinario",
+   "abreviatura": "RAC",
+   "abreviaturas": [
+    "RAC"
+   ]
+  },
+  {
+   "codigo": "666732",
+   "determinacion": "INFLUENZA A, ANTIGENOS (Ags.) Suptipo H1N1 - Material: hisopado nasal / faríngeo / aspirados - PCR",
+   "abreviatura": "H1N1",
+   "abreviaturas": [
+    "H1N1"
+   ]
+  },
+  {
+   "codigo": "666819",
+   "determinacion": "INMUNOCOMPLEJOS CIRCULANTES (CIC)",
+   "abreviatura": "CIC",
+   "abreviaturas": [
+    "CIC"
+   ]
+  },
+  {
+   "codigo": "666833",
+   "determinacion": "LEUCEMIA AGUDA B, T, MIELOIDE O SÍNDROME MIELODISPLÁSICO, INMUNOFENOTIPO (sangre- médula ósea-biopsia-líquido de punción) – Citometría de Flujo",
+   "abreviatura": "SMD",
+   "abreviaturas": [
+    "SMD"
+   ]
+  },
+  {
+   "codigo": "666836",
+   "determinacion": "ENFERMEDAD ONCOHEMATOLÓGICA, INMUNOFENOTIPO (LCR)- Citometría de Flujo",
+   "abreviatura": "SLPC",
+   "abreviaturas": [
+    "SLPC"
+   ]
+  },
+  {
+   "codigo": "666862",
+   "determinacion": "INSULINA, Ac. Anti- (Ac. Anti- IAA)",
+   "abreviatura": "IAA",
+   "abreviaturas": [
+    "IAA"
+   ]
+  },
+  {
+   "codigo": "666905",
+   "determinacion": "ISLOTE LANGERHANS PANCREÁTICOS, Ac. Anti- (ICA)",
+   "abreviatura": "ICA",
+   "abreviaturas": [
+    "ICA"
+   ]
+  },
+  {
+   "codigo": "666922",
+   "determinacion": "Ki 67, MARCADOR TUMORAL PROTEICO",
+   "abreviatura": "Ki 67 / MKi67",
+   "abreviaturas": [
+    "Ki 67",
+    "MKi67"
+   ]
+  },
+  {
+   "codigo": "666930",
+   "determinacion": "LA, Ac. Anti- (LA/SSB)",
+   "abreviatura": "LA / SSB",
+   "abreviaturas": [
+    "LA",
+    "SSB"
+   ]
+  },
+  {
+   "codigo": "666947",
+   "determinacion": "LC-1, Ac. Anti-",
+   "abreviatura": "LC1",
+   "abreviaturas": [
+    "LC1"
+   ]
+  },
+  {
+   "codigo": "667017",
+   "determinacion": "LEUCEMIA LINFOBLÁSTICA AGUDA, detección de variantes puntuales en",
+   "abreviatura": "LLA",
+   "abreviaturas": [
+    "LLA"
+   ]
+  },
+  {
+   "codigo": "667021",
+   "determinacion": "LEUCEMIA LINFOBLÁSTICA AGUDA, variante en número de copias de genes",
+   "abreviatura": "MLPA",
+   "abreviaturas": [
+    "MLPA"
+   ]
+  },
+  {
+   "codigo": "667022",
+   "determinacion": "LEUCEMIA MIELOBLÁSTICA AGUDA, detección de variantes puntuales en",
+   "abreviatura": "LMA",
+   "abreviaturas": [
+    "LMA"
+   ]
+  },
+  {
+   "codigo": "667187",
+   "determinacion": "LIPOPROTEINA a - Lp(a)",
+   "abreviatura": "LP a",
+   "abreviaturas": [
+    "LP a"
+   ]
+  },
+  {
+   "codigo": "667338",
+   "determinacion": "MANGANESO - pelo",
+   "abreviatura": "Mn pelo",
+   "abreviaturas": [
+    "Mn pelo"
+   ]
+  },
+  {
+   "codigo": "667341",
+   "determinacion": "MANGANESO - sérico",
+   "abreviatura": "Mn",
+   "abreviaturas": [
+    "Mn"
+   ]
+  },
+  {
+   "codigo": "667343",
+   "determinacion": "MANGANESO - urinario",
+   "abreviatura": "Mn u",
+   "abreviaturas": [
+    "Mn u"
+   ]
+  },
+  {
+   "codigo": "667375",
+   "determinacion": "MERCURIO - pelo (Hg-pelo)",
+   "abreviatura": "Hg pelo",
+   "abreviaturas": [
+    "Hg pelo"
+   ]
+  },
+  {
+   "codigo": "667439",
+   "determinacion": "METAPNEUMOVIRUS HUMANO, Ag. (hMPV)",
+   "abreviatura": "hMPV",
+   "abreviaturas": [
+    "hMPV"
+   ]
+  },
+  {
+   "codigo": "667440",
+   "determinacion": "METAPNEUMOVIRUS HUMANO, Ag. (hMPV) - PCR",
+   "abreviatura": "hMPV - PCR",
+   "abreviaturas": [
+    "hMPV",
+    "PCR"
+   ]
+  },
+  {
+   "codigo": "667460",
+   "determinacion": "METILENTETRAHIDROFOLATO REDUCTASA (MTHFR) - PCR",
+   "abreviatura": "MTHFR",
+   "abreviaturas": [
+    "MTHFR"
+   ]
+  },
+  {
+   "codigo": "667523",
+   "determinacion": "MIELINA OLIGODENDROCITO GLICOPROTEÍNA, Ac. Anti- (MOG - Ac, Anti-)",
+   "abreviatura": "MOG - Ac, Anti-",
+   "abreviaturas": [
+    "MOG",
+    "Ac, Anti-"
+   ]
+  },
+  {
+   "codigo": "667527",
+   "determinacion": "MIELOPEROXIDASA, Ac. Ant- (Inmunológica)",
+   "abreviatura": "AAMPO / Ac. Anti - MPO",
+   "abreviaturas": [
+    "AAMPO",
+    "Ac. Anti",
+    "MPO"
+   ]
+  },
+  {
+   "codigo": "667571",
+   "determinacion": "MITOCONDRIAL M2, Ac. Anti- (AMA M2)",
+   "abreviatura": "AMA M2",
+   "abreviaturas": [
+    "AMA M2"
+   ]
+  },
+  {
+   "codigo": "667751",
+   "determinacion": "NEONATAL, 17-HIDROXIPROGESTERONA (17-HO-Pg-Neo)",
+   "abreviatura": "17-HO-Pg-Neo",
+   "abreviaturas": [
+    "17-HO-Pg-Neo"
+   ]
+  },
+  {
+   "codigo": "667773",
+   "determinacion": "NEONATAL, LEUCINA",
+   "abreviatura": "Leu-Neo",
+   "abreviaturas": [
+    "Leu-Neo"
+   ]
+  },
+  {
+   "codigo": "667777",
+   "determinacion": "NEONATAL, T.I.R. (TRIPSINA INMUNOREATIVA)",
+   "abreviatura": "TIR - IRT - Neo",
+   "abreviaturas": [
+    "TIR",
+    "IRT",
+    "Neo"
+   ]
+  },
+  {
+   "codigo": "667785",
+   "determinacion": "NEONATAL, T.S.H.",
+   "abreviatura": "TSH-neo",
+   "abreviaturas": [
+    "TSH-neo"
+   ]
+  },
+  {
+   "codigo": "667862",
+   "determinacion": "N TELOPÉPTIDOS - COLÁGENO TIPO I (NTX)",
+   "abreviatura": "NTX",
+   "abreviaturas": [
+    "NTX"
+   ]
+  },
+  {
+   "codigo": "667905",
+   "determinacion": "ORTO CRESOL (2-metilfenol)",
+   "abreviatura": "o-cresol",
+   "abreviaturas": [
+    "o-cresol"
+   ]
+  },
+  {
+   "codigo": "667913",
+   "determinacion": "ORTO METIL BUFOTENINA",
+   "abreviatura": "o-metilbufotenina",
+   "abreviaturas": [
+    "o-metilbufotenina"
+   ]
+  },
+  {
+   "codigo": "667919",
+   "determinacion": "ORTO,O,O - TIETILFOSFOROTOATO",
+   "abreviatura": "o,o,o-trietilfosforotoato",
+   "abreviaturas": [
+    "o,o,o-trietilfosforotoato"
+   ]
+  },
+  {
+   "codigo": "668161",
+   "determinacion": "PARATHORMONA (PTH) (MOLECULA MEDIA)",
+   "abreviatura": "PTH mm / PTH m",
+   "abreviaturas": [
+    "PTH mm",
+    "PTH m"
+   ]
+  },
+  {
+   "codigo": "668286",
+   "determinacion": "PEPTIDO INTESTINAL VASOACTIVO (VIP)",
+   "abreviatura": "VIP",
+   "abreviaturas": [
+    "VIP"
+   ]
+  },
+  {
+   "codigo": "668366",
+   "determinacion": "PLAQUETARIA AGREGACION en PRP (con 5 inductores)",
+   "abreviatura": "AP - RIPA",
+   "abreviaturas": [
+    "AP",
+    "RIPA"
+   ]
+  },
+  {
+   "codigo": "668369",
+   "determinacion": "PLAQUETARIA AGREGACION RÁPIDA para ASPIRINA (Método Óptico POC)",
+   "abreviatura": "AP Rapida para P2Y13",
+   "abreviaturas": [
+    "AP Rapida para P2Y13"
+   ]
+  },
+  {
+   "codigo": "668379",
+   "determinacion": "PLASMA RICO EN PLAQUETAS, PREPARACIÓN DE (PRP)",
+   "abreviatura": "PRP",
+   "abreviaturas": [
+    "PRP"
+   ]
+  },
+  {
+   "codigo": "668385",
+   "determinacion": "PLASMINÓGENO, ACTIVADOR TISULAR de (Biológico-Inmunológico)",
+   "abreviatura": "t - PA",
+   "abreviaturas": [
+    "t",
+    "PA"
+   ]
+  },
+  {
+   "codigo": "668387",
+   "determinacion": "PLASMINÓGENO, INHIBIDOR del ACTIVADOR TISULAR del (PAI - AIP) (Molecular)",
+   "abreviatura": "PAI - AIP",
+   "abreviaturas": [
+    "PAI",
+    "AIP"
+   ]
+  },
+  {
+   "codigo": "668397",
+   "determinacion": "PLATA (Ag) - sérica",
+   "abreviatura": "Ag",
+   "abreviaturas": [
+    "Ag"
+   ]
+  },
+  {
+   "codigo": "668400",
+   "determinacion": "PLATA (Ag) - urinaria",
+   "abreviatura": "Ag u",
+   "abreviaturas": [
+    "Ag u"
+   ]
+  },
+  {
+   "codigo": "668409",
+   "determinacion": "PLOMO (Pb) - pelo",
+   "abreviatura": "Pb pelo",
+   "abreviaturas": [
+    "Pb pelo"
+   ]
+  },
+  {
+   "codigo": "668435",
+   "determinacion": "PODER BACTERICIDA DEL SUERO (PBS)",
+   "abreviatura": "PBS",
+   "abreviaturas": [
+    "PBS"
+   ]
+  },
+  {
+   "codigo": "668440",
+   "determinacion": "PODER INHIBITORIO DEL SUERO (P.I.S.)",
+   "abreviatura": "PIS",
+   "abreviaturas": [
+    "PIS"
+   ]
+  },
+  {
+   "codigo": "668463",
+   "determinacion": "POLIOMAVIRUS BK, Carga viral - sangre u orina",
+   "abreviatura": "BKV o VBK (cv)",
+   "abreviaturas": [
+    "BKV o VBK (cv)"
+   ]
+  },
+  {
+   "codigo": "668464",
+   "determinacion": "POLIOMAVIRUS BK, PCR - sangre u orina",
+   "abreviatura": "BKV o VBK (PCR) - BK VIRUS (Genoma)",
+   "abreviaturas": [
+    "BKV o VBK (PCR)",
+    "BK VIRUS (Genoma)"
+   ]
+  },
+  {
+   "codigo": "668466",
+   "determinacion": "POLIOMAVIRUS JC, Carga viral - sangre u orina",
+   "abreviatura": "VJC o VJC (cv) - JC VIRUS, (Carga viral)",
+   "abreviaturas": [
+    "VJC o VJC (cv)",
+    "JC VIRUS, (Carga viral)"
+   ]
+  },
+  {
+   "codigo": "668467",
+   "determinacion": "POLIOMAVIRUS JC, PCR - LCR",
+   "abreviatura": "VJC o VJC (PCR) - JC VIRUS, LCR (PCR)",
+   "abreviaturas": [
+    "VJC o VJC (PCR)",
+    "JC VIRUS, LCR (PCR)"
+   ]
+  },
+  {
+   "codigo": "668537",
+   "determinacion": "POTASIO - eritrocitario",
+   "abreviatura": "K eritrocitario",
+   "abreviaturas": [
+    "K eritrocitario"
+   ]
+  },
+  {
+   "codigo": "668554",
+   "determinacion": "Pro BNP - proHORMONA PEPTIDO NATRIURÉTICO CEREBRAL N- Terminal (NT-ProBNP)",
+   "abreviatura": "NT-ProBNP",
+   "abreviaturas": [
+    "NT-ProBNP"
+   ]
+  },
+  {
+   "codigo": "668563",
+   "determinacion": "PROCALCITONINA",
+   "abreviatura": "PCT",
+   "abreviaturas": [
+    "PCT"
+   ]
+  },
+  {
+   "codigo": "668580",
+   "determinacion": "PROGESTERONA 17-HIDROXI (17-OH-Pg)",
+   "abreviatura": "17 - OH - Pg",
+   "abreviaturas": [
+    "17",
+    "OH",
+    "Pg"
+   ]
+  },
+  {
+   "codigo": "668614",
+   "determinacion": "PROTEÍNA C FUNCIONAL (Cromogénico)",
+   "abreviatura": "PC",
+   "abreviaturas": [
+    "PC"
+   ]
+  },
+  {
+   "codigo": "668623",
+   "determinacion": "PROTEÍNA C REACTIVA - ULTRASENSIBLE (PCRus)",
+   "abreviatura": "PCRus",
+   "abreviaturas": [
+    "PCRus"
+   ]
+  },
+  {
+   "codigo": "668627",
+   "determinacion": "PROTEÍNA del EPIDÍDIMO HUMANO 4 (HE4)",
+   "abreviatura": "HE4",
+   "abreviaturas": [
+    "HE4"
+   ]
+  },
+  {
+   "codigo": "668631",
+   "determinacion": "PROTEÍNA S Libre (Inmunoturbidimétrio)",
+   "abreviatura": "PS Libre",
+   "abreviaturas": [
+    "PS Libre"
+   ]
+  },
+  {
+   "codigo": "668648",
+   "determinacion": "PROTEÍNA S Funcional (Coagulométrico)",
+   "abreviatura": "PS",
+   "abreviaturas": [
+    "PS"
+   ]
+  },
+  {
+   "codigo": "668656",
+   "determinacion": "PROTEINASA 3 (PR3), Ac. Anti-",
+   "abreviatura": "PR3",
+   "abreviaturas": [
+    "PR3"
+   ]
+  },
+  {
+   "codigo": "668682",
+   "determinacion": "PROTOPORFIRINA ERITROCITARIA LIBRE (FEP), ZINC PROTOPORFIRINA (ZPP o ZP)",
+   "abreviatura": "FEP, ZPP o ZP",
+   "abreviaturas": [
+    "FEP, ZPP o ZP"
+   ]
+  },
+  {
+   "codigo": "668687",
+   "determinacion": "PROTROMBINA, AC. ANTI-",
+   "abreviatura": "aPSPT",
+   "abreviaturas": [
+    "aPSPT"
+   ]
+  },
+  {
+   "codigo": "668691",
+   "determinacion": "PROTROMBINA 20.210",
+   "abreviatura": "G20210A",
+   "abreviaturas": [
+    "G20210A"
+   ]
+  },
+  {
+   "codigo": "668780",
+   "determinacion": "REARREGLO DEL IGH/FGFR3, Estudio para (FISH)",
+   "abreviatura": "IGH/FGFR3",
+   "abreviaturas": [
+    "IGH",
+    "FGFR3"
+   ]
+  },
+  {
+   "codigo": "668800",
+   "determinacion": "RECEPTOR de FSH, Ac. Anti- (RFSH)",
+   "abreviatura": "RFSH",
+   "abreviaturas": [
+    "RFSH"
+   ]
+  },
+  {
+   "codigo": "668802",
+   "determinacion": "RECEPTOR de TSH, Ac. Anti- (TRAB's o TRAB o TBII)",
+   "abreviatura": "TRAB's o TRAB o TBII",
+   "abreviaturas": [
+    "TRAB's o TRAB o TBII"
+   ]
+  },
+  {
+   "codigo": "668816",
+   "determinacion": "RECEPTOR SOLUBLE DE TRANSFERRINA (sTRF)",
+   "abreviatura": "sTRF",
+   "abreviaturas": [
+    "sTRF"
+   ]
+  },
+  {
+   "codigo": "668823",
+   "determinacion": "REPTILASA, TIEMPO DE",
+   "abreviatura": "TR",
+   "abreviaturas": [
+    "TR"
+   ]
+  },
+  {
+   "codigo": "668828",
+   "determinacion": "RESISTENCIA a la PROTEÍNA C ACTIVADA",
+   "abreviatura": "APC - R",
+   "abreviaturas": [
+    "APC",
+    "R"
+   ]
+  },
+  {
+   "codigo": "668836",
+   "determinacion": "RETICULINA, Ac. Anti- (ARA)",
+   "abreviatura": "ARA",
+   "abreviaturas": [
+    "ARA"
+   ]
+  },
+  {
+   "codigo": "668853",
+   "determinacion": "Ri (ANNA-2), Ac. Anti- (NEURONAL NUCLEAR-2)",
+   "abreviatura": "ANNA-2",
+   "abreviaturas": [
+    "ANNA-2"
+   ]
+  },
+  {
+   "codigo": "668860",
+   "determinacion": "RIBOSOMAL, Ac. Anti- Proteina P (Anti-Riv P)",
+   "abreviatura": "Anti-Riv P",
+   "abreviaturas": [
+    "Anti-Riv P"
+   ]
+  },
+  {
+   "codigo": "668888",
+   "determinacion": "RNA, Ac. Anti-",
+   "abreviatura": "RNA",
+   "abreviaturas": [
+    "RNA"
+   ]
+  },
+  {
+   "codigo": "668896",
+   "determinacion": "RNP, Ac. Anti- (RIBONUCLEOPROTEINAS)",
+   "abreviatura": "RNP",
+   "abreviaturas": [
+    "RNP"
+   ]
+  },
+  {
+   "codigo": "668905",
+   "determinacion": "Ro, Ac. Anti- (Ro/SSA)",
+   "abreviatura": "Ro / SSA",
+   "abreviaturas": [
+    "Ro",
+    "SSA"
+   ]
+  },
+  {
+   "codigo": "668954",
+   "determinacion": "SACCHAROMYSES CEREVISIAE, Ac. Anti- IgA (ASCA)",
+   "abreviatura": "ASCA IgA",
+   "abreviaturas": [
+    "ASCA IgA"
+   ]
+  },
+  {
+   "codigo": "668956",
+   "determinacion": "SACCHAROMYSES CEREVISIAE, Ac. Anti- IgG (ASCA)",
+   "abreviatura": "ASCA IgG",
+   "abreviaturas": [
+    "ASCA IgG"
+   ]
+  },
+  {
+   "codigo": "669016",
+   "determinacion": "SELENIO (AA) - sérico",
+   "abreviatura": "Se",
+   "abreviaturas": [
+    "Se"
+   ]
+  },
+  {
+   "codigo": "669019",
+   "determinacion": "SELENIO - urinario",
+   "abreviatura": "Se u",
+   "abreviaturas": [
+    "Se u"
+   ]
+  },
+  {
+   "codigo": "669058",
+   "determinacion": "SILICIO - esputo",
+   "abreviatura": "Si esputo",
+   "abreviaturas": [
+    "Si esputo"
+   ]
+  },
+  {
+   "codigo": "669076",
+   "determinacion": "SINCICIAL RESPIRATORIO, Ac. IgG Anti-",
+   "abreviatura": "VSR - PCR",
+   "abreviaturas": [
+    "VSR",
+    "PCR"
+   ]
+  },
+  {
+   "codigo": "669084",
+   "determinacion": "SINCICIAL RESPIRATORIO, Ac. IgM Anti-",
+   "abreviatura": "VSR IgM",
+   "abreviaturas": [
+    "VSR IgM"
+   ]
+  },
+  {
+   "codigo": "669093",
+   "determinacion": "SINCICIAL RESPIRATORIO, ANTIGENO (Ag.)",
+   "abreviatura": "VSR Ag",
+   "abreviaturas": [
+    "VSR Ag"
+   ]
+  },
+  {
+   "codigo": "669102",
+   "determinacion": "SÍNDROMES MIELOPROLIFERATIVOS - FENOTIPIFICACIÓN.- Jak 2 (JANUS QUINASA 2)",
+   "abreviatura": "Jak 2",
+   "abreviaturas": [
+    "Jak 2"
+   ]
+  },
+  {
+   "codigo": "669118",
+   "determinacion": "SOMATOMEDINA C- IGFB1",
+   "abreviatura": "IGFB-1 / IGF-1",
+   "abreviaturas": [
+    "IGFB-1",
+    "IGF-1"
+   ]
+  },
+  {
+   "codigo": "669120",
+   "determinacion": "SOMATOMEDINA, PROTEINA TRANSPORTADORA 3 de",
+   "abreviatura": "(IGFBP-3)",
+   "abreviaturas": [
+    "(IGFBP-3)"
+   ]
+  },
+  {
+   "codigo": "669255",
+   "determinacion": "SUPERÓXIDO DISMUTASA (S.O.D.) - sérica",
+   "abreviatura": "SOD",
+   "abreviaturas": [
+    "SOD"
+   ]
+  },
+  {
+   "codigo": "669265",
+   "determinacion": "SUSTANCIA INTERCELULAR Ac Anti",
+   "abreviatura": "AC ICS",
+   "abreviaturas": [
+    "AC ICS"
+   ]
+  },
+  {
+   "codigo": "669332",
+   "determinacion": "TEST de NITRO BLUE TETRAZOLIUM con Estimulación (Test - NBTS)",
+   "abreviatura": "NBTS",
+   "abreviaturas": [
+    "NBTS"
+   ]
+  },
+  {
+   "codigo": "669349",
+   "determinacion": "TEST DE NITRO BLUE TETRAZOLIUM (Test - NBT)",
+   "abreviatura": "NBT",
+   "abreviaturas": [
+    "NBT"
+   ]
+  },
+  {
+   "codigo": "669366",
+   "determinacion": "TESTOSTERONA DEHIDRO (DHT)",
+   "abreviatura": "DHT",
+   "abreviaturas": [
+    "DHT"
+   ]
+  },
+  {
+   "codigo": "669375",
+   "determinacion": "TESTOSTERONA LIBRE (To-L)",
+   "abreviatura": "To-L - Fto",
+   "abreviaturas": [
+    "To-L",
+    "Fto"
+   ]
+  },
+  {
+   "codigo": "669383",
+   "determinacion": "TESTOSTERONA - urinaria",
+   "abreviatura": "To-uri",
+   "abreviaturas": [
+    "To-uri"
+   ]
+  },
+  {
+   "codigo": "669443",
+   "determinacion": "TIROGLOBULINA (TGs)",
+   "abreviatura": "TGs",
+   "abreviaturas": [
+    "TGs"
+   ]
+  },
+  {
+   "codigo": "669464",
+   "determinacion": "TIROGLOBULINA - líquido de punción (TG LP)",
+   "abreviatura": "TG LP",
+   "abreviaturas": [
+    "TG LP"
+   ]
+  },
+  {
+   "codigo": "669637",
+   "determinacion": "TRANSLOCACIÓN, varias - cualitativa (c/u)",
+   "abreviatura": "RT - BCR/ABL",
+   "abreviaturas": [
+    "RT",
+    "BCR",
+    "ABL"
+   ]
+  },
+  {
+   "codigo": "669642",
+   "determinacion": "TRANSLOCACIÓN, varios - cuantitativa (c/u)",
+   "abreviatura": "QRT - BCR/ABL",
+   "abreviaturas": [
+    "QRT",
+    "BCR",
+    "ABL"
+   ]
+  },
+  {
+   "codigo": "669661",
+   "determinacion": "TRIIODOTIRONINA Libre (T3L)",
+   "abreviatura": "T3-L",
+   "abreviaturas": [
+    "T3-L"
+   ]
+  },
+  {
+   "codigo": "669693",
+   "determinacion": "TROMBINA, TEST DE GENERACIÓN DE (EN TROMBOSIS)",
+   "abreviatura": "TGT-T",
+   "abreviaturas": [
+    "TGT-T"
+   ]
+  },
+  {
+   "codigo": "669694",
+   "determinacion": "TROMBINA, TEST DE GENERACIÓN DE (EN SANGRADO)",
+   "abreviatura": "TGT-S",
+   "abreviaturas": [
+    "TGT-S"
+   ]
+  },
+  {
+   "codigo": "669697",
+   "determinacion": "TROMBOELASTOMETRÍA APTEM (foco FIBRINOLISIS)",
+   "abreviatura": "Trombo APTEM",
+   "abreviaturas": [
+    "Trombo APTEM"
+   ]
+  },
+  {
+   "codigo": "669699",
+   "determinacion": "TROMBOELASTOMETRÍA EXTEM (Vía Extrínseca)",
+   "abreviatura": "Trombo EXTEM",
+   "abreviaturas": [
+    "Trombo EXTEM"
+   ]
+  },
+  {
+   "codigo": "669701",
+   "determinacion": "TROMBOELASTOMETRÍA FIBTEM (Fibrinógeno)",
+   "abreviatura": "Trombo FIBTEM",
+   "abreviaturas": [
+    "Trombo FIBTEM"
+   ]
+  },
+  {
+   "codigo": "669702",
+   "determinacion": "TROMBOELASTOMETRÍA HEPTEM (Foco Heparina)",
+   "abreviatura": "Trombo HEPTEM",
+   "abreviaturas": [
+    "Trombo HEPTEM"
+   ]
+  },
+  {
+   "codigo": "669705",
+   "determinacion": "TROMBOELASTOMETRÍA INTEM (Vía Intrínseca)",
+   "abreviatura": "Trombo INTEM",
+   "abreviaturas": [
+    "Trombo INTEM"
+   ]
+  },
+  {
+   "codigo": "669707",
+   "determinacion": "TROMBOELASTOMETRÍA NATEM (Mínima activación)",
+   "abreviatura": "Trombo NATEM",
+   "abreviaturas": [
+    "Trombo NATEM"
+   ]
+  },
+  {
+   "codigo": "669747",
+   "determinacion": "TUMOR, Necrosis Factor (TNFalfa)",
+   "abreviatura": "TNFalfa",
+   "abreviaturas": [
+    "TNFalfa"
+   ]
+  },
+  {
+   "codigo": "669810",
+   "determinacion": "VARICELA ZOSTER, Ac. IgM Anti-",
+   "abreviatura": "VZ IgM",
+   "abreviaturas": [
+    "VZ IgM"
+   ]
+  },
+  {
+   "codigo": "669819",
+   "determinacion": "VARICELA ZOSTER, Ac. IgG Anti-",
+   "abreviatura": "VZ IgG",
+   "abreviaturas": [
+    "VZ IgG"
+   ]
+  },
+  {
+   "codigo": "669828",
+   "determinacion": "VARICELA ZOSTER, Ag.",
+   "abreviatura": "VZ Ag",
+   "abreviaturas": [
+    "VZ Ag"
+   ]
+  },
+  {
+   "codigo": "669834",
+   "determinacion": "VARICELA ZOSTER - DNA (PCR)",
+   "abreviatura": "VZ PCR",
+   "abreviaturas": [
+    "VZ PCR"
+   ]
+  },
+  {
+   "codigo": "669853",
+   "determinacion": "VIRUS-JUNIN, Ac. Anti- IgG (FHA)",
+   "abreviatura": "FHA IgG",
+   "abreviaturas": [
+    "FHA IgG"
+   ]
+  },
+  {
+   "codigo": "669858",
+   "determinacion": "VIRUS-JUNIN, Ac. Anti- IgM (FHA)",
+   "abreviatura": "FHA IgM",
+   "abreviaturas": [
+    "FHA IgM"
+   ]
+  },
+  {
+   "codigo": "669879",
+   "determinacion": "VITAMINA B1 (TIAMINA)",
+   "abreviatura": "Vit B1",
+   "abreviaturas": [
+    "Vit B1"
+   ]
+  },
+  {
+   "codigo": "669887",
+   "determinacion": "VITAMINA B6 (PIRIDOXINA)",
+   "abreviatura": "Vit B6",
+   "abreviaturas": [
+    "Vit B6"
+   ]
+  },
+  {
+   "codigo": "669896",
+   "determinacion": "VITAMINA C (líquido seminal)",
+   "abreviatura": "Vit C",
+   "abreviaturas": [
+    "Vit C"
+   ]
+  },
+  {
+   "codigo": "669905",
+   "determinacion": "VITAMINA D (1,25-DIHIDROXICOLECALCIFEROL",
+   "abreviatura": "1,25-VIT.D",
+   "abreviaturas": [
+    "1,25-VIT.D"
+   ]
+  },
+  {
+   "codigo": "669913",
+   "determinacion": "VITAMINA D3 (25-HIDROXICALCIFEROL O COLECALCIFEROL)",
+   "abreviatura": "Vit D3",
+   "abreviaturas": [
+    "Vit D3"
+   ]
+  },
+  {
+   "codigo": "669960",
+   "determinacion": "Yo (PCA-1), Ac. Anti-",
+   "abreviatura": "PCA-1",
+   "abreviaturas": [
+    "PCA-1"
+   ]
+  },
+  {
+   "codigo": "669973",
+   "determinacion": "ZAP 70,CD49 d,CD38",
+   "abreviatura": "Zap 70",
+   "abreviaturas": [
+    "Zap 70"
+   ]
+  },
+  {
+   "codigo": "669984",
+   "determinacion": "ZINC - pelo (Zn-pelo)",
+   "abreviatura": "Zn pelo",
+   "abreviaturas": [
+    "Zn pelo"
+   ]
+  },
+  {
+   "codigo": "669987",
+   "determinacion": "ZINC - semen (Zn-semen)",
+   "abreviatura": "Zn semen",
+   "abreviaturas": [
+    "Zn semen"
+   ]
+  },
+  {
+   "codigo": "669990",
+   "determinacion": "ZINC - urinario (Zn-urinario)",
+   "abreviatura": "Zn urinario",
+   "abreviaturas": [
+    "Zn urinario"
+   ]
+  }
+ ],
+ "normativa": [
+  {
+   "tipo": "Ley",
+   "numero": "N° 15465",
+   "titulo": "Ley de las enfermedades de notificación obligatoria.",
+   "sancionada": "29/09/1960",
+   "promulgada": "28/10/1960",
+   "texto": "Es obligatoria, en todo el territorio de la Nación, la notificación de los casos de enfermedades incluidas en la presente ley, conforme con lo determinado en la misma. Es igualmente obligatoria la notificación de los portadores de gérmenes de las enfermedades transmisibles a que se refiere el artículo 2, grupos A y B, cuando se hubieren identificado como tales."
+  },
+  {
+   "tipo": "Ley",
+   "numero": "N° 22990",
+   "titulo": "Ley de Sangre",
+   "sancionada": "20/11/1983",
+   "promulgada": "20/11/1983",
+   "texto": "Las actividades relacionadas con la sangre humana, sus componentes y derivados, que en el texto de esta ley se determinan, se declaran de interés nacional y se regirán por sus disposiciones, siendo sus normas de orden público y de aplicación en todo el territorio de la República Argentina."
+  },
+  {
+   "tipo": "Ley",
+   "numero": "N° 23798",
+   "titulo": "Ley de Sida",
+   "sancionada": "16/08/1990",
+   "promulgada": "14/09/1990",
+   "texto": "Declárase de interés nacional a la lucha contra el síndrome de inmunodeficiencia adquirida, entendiéndose por tal la detección e investigación de sus agentes causales, el diagnóstico y tratamiento de la enfermedad, su prevención, asistencia y rehabilitación, incluyendo la de sus patologías derivadas, como así también las medidas tendientes a evitar su propagación, en primer lugar la educación de la población."
+  },
+  {
+   "tipo": "Ley",
+   "numero": "N° 25326",
+   "titulo": "Ley de Protección de Datos Personales",
+   "sancionada": "04/10/2000",
+   "promulgada": "30/10/2000",
+   "texto": "La presente ley tiene por objeto la protección integral de los datos personales asentados en archivos, registros, bancos de datos, u otros medios técnicos de tratamiento de datos, sean éstos públicos, o privados destinados a dar informes, para garantizar el derecho al honor y a la intimidad de las personas, así como también el acceso a la información que sobre las mismas se registre, de conformidad a lo establecido en el artículo 43, párrafo tercero de la Constitución Nacional. Las disposiciones de la presente ley también serán aplicables, en cuanto resulte pertinente, a los datos relativos a personas de existencia ideal. En ningún caso se podrán afectar la base de datos ni las fuentes de información periodísticas."
+  },
+  {
+   "tipo": "Ley",
+   "numero": "N° 25.543",
+   "titulo": "Ley de test diagnóstico del virus de inmunodefi-",
+   "sancionada": "27/11/2001",
+   "promulgada": "07/01/2002",
+   "texto": "ciencia humana a toda mujer embarazada Establécese la obligatoriedad de ofrecimiento del test diagnóstico del virus de inmunodeficiencia humana, a toda mujer embarazada como parte del cuidado prenatal normal."
+  },
+  {
+   "tipo": "Ley",
+   "numero": "N° 26279",
+   "titulo": "Ley de Pesquisa Neonatal",
+   "sancionada": "08/08/2007",
+   "promulgada": "04/09/2007",
+   "texto": "A todo niño/a al nacer en la República Argentina se le practicarán las determinaciones para la detección y posterior tratamiento de fenilcetonuria, hipotiroidismo neonatal, fibrosis quística, galactosemia, hiperplasia suprarrenal congénita, deficiencia de biotinidasa, retinopatía del prematuro, chagas y sífilis; siendo obligatoria su realización y seguimiento en todos los establecimientos públicos de gestión estatal o de la seguridad social y privados de la República en los que se atiendan partos y/o a recién nacidos/as. Toda persona diagnosticada con anterioridad a la vigencia de la presente ley queda incluida automáticamente dentro de la población sujeta a tratamiento y seguimiento."
+  },
+  {
+   "tipo": "Ley",
+   "numero": "N° 26281",
+   "titulo": "Ley de Prevención y Control del Chagas",
+   "sancionada": "08/08/2007",
+   "promulgada": "04/09/2007",
+   "texto": "Declárase de interés nacional y asígnase carácter prioritario, dentro de la política nacional de salud del Ministerio de Salud, y en el marco de la estrategia de Atención Primaria de la Salud, a la prevención y control de todas las formas de transmisión de la enfermedad de Chagas, hasta su definitiva erradicación de todo el territorio nacional."
+  },
+  {
+   "tipo": "Ley",
+   "numero": "N° 26.369",
+   "titulo": "Ley de test de detección de estreptococo Grupo B",
+   "sancionada": "16/04/2008",
+   "promulgada": "06/05/2008",
+   "texto": "Agalactiae, a embarazadas Incorpórase con carácter obligatorio como práctica rutinaria de control y prevención la realización del examen de detección del estreptococo Grupo B Agalactiae, a todas las embarazadas con eda gestacional entre las semanas 35 y 37, presenten o no condiciones de riesgo."
+  },
+  {
+   "tipo": "Ley",
+   "numero": "N° 26529",
+   "titulo": "Ley de Derechos del Paciente",
+   "sancionada": "21/10/2009",
+   "promulgada": "19/11/2009",
+   "texto": "El ejercicio de los derechos del paciente, en cuanto a la autonomía de la voluntad, la información y la documentación clínica, se rige por la presente ley."
+  },
+  {
+   "tipo": "Ley",
+   "numero": "N° 26588",
+   "titulo": "Ley de Celiaquía",
+   "sancionada": "02/12/2009",
+   "promulgada": "29/12/2009",
+   "texto": "Declárase de interés nacional la atención médica, la investigación clínica y epidemiológica, la capacitación profesional en la detección temprana, diagnóstico y tratamiento de la enfermedad celíaca, su difusión y el acceso a los alimentos libres de gluten."
+  },
+  {
+   "tipo": "Ley",
+   "numero": "N° 26862",
+   "titulo": "Ley de Fertilización Asistida",
+   "sancionada": "05/06/2013",
+   "promulgada": "25/06/2013",
+   "texto": "La presente ley es de orden público y tiene por objeto regular la utilización y el acceso de las personas a las Técnicas de Reproducción Humana Asistida."
+  },
+  {
+   "tipo": "Ley",
+   "numero": "N° 27232",
+   "titulo": "Ley NBU",
+   "sancionada": "26/11/2015",
+   "promulgada": "30/12/2015",
+   "texto": "Establécese el Nomenclador Bioquímico Único, integrado por las prácticas bioquímicas que se enumeran en el Anexo que forma parte de la presente ley, el que será de aplicación obligatoria en todo el territorio nacional para el sector público, privado y de la seguridad social."
+  },
+  {
+   "tipo": "Resolución",
+   "numero": "N° 201/2002",
+   "titulo": "Plan Médico obligatorio de emergencia.",
+   "sancionada": "09/04/2002",
+   "promulgada": null,
+   "texto": "Apruebase el Programa Médico Obligatorio de Emergencia (PMOE) integrado por el conjunto de prestaciones básicas esenciales garantizadas por los agentes del seguro de salud comprendidos en el articulo 1° de la ley N° 23660."
+  },
+  {
+   "tipo": "Resolución",
+   "numero": "N° 102/2011",
+   "titulo": "Enfermedad Celiaca",
+   "sancionada": "02/02/2011",
+   "promulgada": null,
+   "texto": "Apruébase e incorpórase al Programa Médico Oblicagorio la pesquisa a través del marcador sérico IgA para la detección de la enfermedad celíaca. Nomenclador Bioquímico Único Versión 2012Actualización 2026"
+  }
+ ]
+}

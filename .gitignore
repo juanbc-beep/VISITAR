@@ -35,3 +35,8 @@ Thumbs.db
 # npm install las trae — no hace falta versionarlas)
 node_modules/
 package-lock.json
+
+# La copia que deja scripts/aplicar_nbu2026.py antes de escribir. Es la base
+# entera otra vez (11 MB) y no hace falta versionarla: el pipeline del NBU 2026
+# se reconstruye desde los parsers (HANDOFF 4.13) y es idempotente.
+data/nbu_db.json.bak

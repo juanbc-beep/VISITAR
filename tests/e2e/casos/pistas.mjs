@@ -9,7 +9,7 @@ import { chromium } from 'playwright';
 import { crearDB, altaUsuario, instalarSimulador } from '../simulador.mjs';
 import { servirWeb, saltarOnboarding, esperarArranque, vigilarErrores, afirmar, correrCaso, nuevoContexto } from '../arranque.mjs';
 
-const PUERTO = 8641;
+const PUERTO = 8681;   // un puerto por caso: 8641 ya lo usa casos/codigos_nuevos.mjs
 
 // Con una sesión guardada, la app muestra el login un instante mientras la
 // recupera y después entra sola. Mirar si el formulario está visible era una
