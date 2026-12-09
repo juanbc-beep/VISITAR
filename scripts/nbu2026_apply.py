@@ -495,7 +495,7 @@ def estado_unico_y_auditorias(records, OV, leyes):
     U = OV["unico"]
     LEY = _leyes_por_codigo(records, leyes)
 
-    u26_n = u26_al = 0
+    u26_n = u26_al = u26_ac = 0
     for r in records.values():
         if r.get("unico_tipo") != "lab":
             continue
@@ -518,6 +518,11 @@ def estado_unico_y_auditorias(records, OV, leyes):
         if d.get("alerta"):
             r["alerta_cruce_2026"] = d["alerta"]
             u26_al += 1
+        elif d.get("cruce_aceptado"):
+            r["cruce_aceptado_2026"] = d["cruce_aceptado"]
+            u26_ac += 1
+        else:
+            r.pop("cruce_aceptado_2026", None)
 
     # El acto bioquímico también se factura una vez por prescripción en el Único: hay
     # que decirlo con el código del Único, no con el del NBU, que es el que se tipea.
@@ -557,6 +562,16 @@ def estado_unico_y_auditorias(records, OV, leyes):
                            if al.get("candidato") else "")
                         + " Hasta confirmarlo se liquida con %s U.B." % al.get("ub_conservada"))
             aut.insert(0, "REVISAR EL CRUCE antes de autorizar: " + al["motivo"])
+        elif r.get("cruce_aceptado_2026"):
+            # Sin marca de alerta, pero la observación queda escrita: el nombre y la
+            # determinación siguen sin coincidir, y quien lo audite mañana tiene que
+            # ver la advertencia y la respuesta juntas, no la advertencia borrada.
+            ac = r["cruce_aceptado_2026"]
+            fact.insert(0, "CRUCE REVISADO Y ACEPTADO (%s): %s Se liquida con %s U.B."
+                        % (ac.get("fecha", ""), ac["motivo"], ac.get("ub_conservada")))
+            aut.insert(0, "CRUCE REVISADO Y ACEPTADO (%s): %s La equivalencia quedó "
+                          "confirmada; no hace falta volver a verificarla." 
+                       % (ac.get("fecha", ""), ac["motivo"]))
         # `auditoria` es el campo que la app ya muestra y deja editar, y su rótulo
         # dice «Normas de auditoría / facturación»: ahí va la de facturación, sin
         # un campo paralelo que duplique el texto en el .bin. La de autorizaciones
@@ -570,5 +585,6 @@ def estado_unico_y_auditorias(records, OV, leyes):
         if aut:
             r["auditoria_autorizacion"] = aut
             aa += 1
-    print(f"NBU 2026: estado en {u26_n} códigos del Único ({u26_al} con alerta de cruce) · "
+    print(f"NBU 2026: estado en {u26_n} códigos del Único ({u26_al} con alerta de cruce, "
+          f"{u26_ac} revisados y aceptados) · "
           f"auditoría de facturación {af} · de autorizaciones {aa}", file=sys.stderr)

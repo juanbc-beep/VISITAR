@@ -10,8 +10,9 @@
 > · En la base: **1.379 actualizadas · 237 nuevas · 66 renumeradas · 584 U.B. movidas ·
 > 436 fuera de la edición** (se conservan rotuladas, no se borran: siguen apareciendo en
 > facturación vieja).
-> · En el Único: **224 equivalencias reapuntadas · 440 U.B. actualizadas · 13 cruces con
-> alerta** (`alerta_cruce_2026`, filtro «⚑ Cruce a revisar» en la app).
+> · En el Único: **224 equivalencias reapuntadas · 440 U.B. actualizadas · 1 cruce con
+> alerta** (`alerta_cruce_2026`, filtro «⚑ Cruce a revisar» en la app) **+ 12 revisados y
+> aceptados** por el usuario (`cruce_aceptado_2026`: sin marca, con la observación escrita).
 > · Nuevo en la ficha: sección **«Estado en el NBU 2026»** y **«Auditoría de
 > autorizaciones»** (`auditoria_autorizacion`), separada de la de facturación.
 > ⚠️ **El cruce entre nomencladores NO es por número**: el 2026 renumeró y hay códigos que
@@ -2624,7 +2625,7 @@ y uno de los dos coincide casi palabra por palabra con su nombre) y **sin raíz 
 Compara **raíces**, no palabras: tira el `ANTI-`/`PARA-` del principio y el `-EMIA`/`-URIA`
 del final, y deja fuera las palabras de material y método (`plasmático`, `citometría de
 flujo`, `panel`…), que aparecen en cientos de prácticas y hacen parecer parecido a cualquier
-par. Quedan **13** y ninguna cambia de valor sola: la U.B. que aprobó el usuario se respeta y
+par. Quedan **13** (12 ya aceptadas, ver abajo) y ninguna cambia de valor sola: la U.B. que aprobó el usuario se respeta y
 la alerta viaja hasta la ficha y la auditoría. **No se revierte en silencio una decisión suya.**
 
 **Segunda tanda de decisiones: el libro de resultado corregido.** El usuario revisó
@@ -2644,8 +2645,28 @@ y de las alertas):
 
 ⚠️ **Sólo se leen las filas que él editó.** En la primera lectura metí `64664230` «Cross match
 familiar» porque estaba al lado; el diff mostraba que no lo había tocado y volvió a
-`pendientes`. Las otras 12 alertas las miró y las dejó como estaban — eso **no** es aceptarlas:
-siguen marcadas hasta que lo diga.
+`pendientes`.
+
+**Los 12 cruces aceptados** (`ALERTAS_ACEPTADAS` en `unico_ub_2026.py`). Las otras 12 alertas
+las miró y las dio por aceptadas explícitamente en un segundo mensaje. No se preguntó por qué:
+él dijo que las acepta, y el diccionario **no lleva justificación técnica inventada**, sólo el
+destino que aceptó. Tres cosas que importan:
+
+1. **La aceptación se ancla al destino, no al código**: el valor del diccionario es el código
+   NBU 2026 que aceptó (`"64667879": "661050"`). Si mañana la equivalencia se mueve a otro
+   número, ese ya no es el cruce que él miró y **la alerta vuelve sola**.
+2. **Saca la marca, no la historia.** La alerta no se borra: pasa a `cruce_aceptado_2026` y la
+   ficha sigue diciendo qué se había observado, en verde (`.e26-ok`) y con fecha, más una línea
+   «CRUCE REVISADO Y ACEPTADO» en las dos auditorías. Que un cruce raro haya sido aceptado **es
+   un dato de auditoría**: el facturista que lo vea el año que viene merece la misma advertencia
+   que tuvo él, con la respuesta al lado, no la advertencia desaparecida. A diferencia del aviso
+   de alerta, la constancia **no fuerza la apertura** de la sección plegada.
+3. La alerta que **sigue viva** es `U64667170` «Linfocitos T totales» → `667170 LIPASA -
+   urinaria`, y no se tocó porque ese código está en `pendientes` por decisión suya en la
+   hoja 7. Aceptar en masa no puede pisar un pendiente explícito.
+
+El libro de resultado tiene ahora la hoja **«✓ Cruces aceptados»** (12 hojas), aparte de
+«⚑ Cruces a revisar», que quedó con uno.
 
 ⚠️ **Al cambiar la equivalencia hay que refrescar *todo* lo que viene del equivalente**, no
 sólo la U.B.: `repropagar_unico_lab()` copia `nbu_valor`, `flags`, `norma`, `frecuencia`,
@@ -2698,7 +2719,7 @@ irían separando en la primera corrección.
 |---|---|
 | Base | **6.478 → 6.715** códigos |
 | NBU | 1.379 actualizadas · **237 nuevas** · **66 renumeradas** · 584 U.B. movidas · **436 fuera de la edición 2026** |
-| Único (lab) | **224** equivalencias reapuntadas · **440** U.B. actualizadas · **13** alertas de cruce · 4 pendientes |
+| Único (lab) | **224** equivalencias reapuntadas · **440** U.B. actualizadas · **1** alerta de cruce · **12** cruces aceptados · 4 pendientes |
 | Auditorías | 3.771 fichas con auditoría de facturación y de autorizaciones |
 
 **Los cinco estados 2026** (campo `nbu2026.estado`, se muestran en la ficha):

@@ -302,7 +302,7 @@
   },
   "60660109": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660109",
    "nbu2026_det": "BICARBONATO.",
    "nbu2026_ub": 0.0,
@@ -365,7 +365,7 @@
   },
   "60660139": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660139",
    "nbu2026_det": "CARBONICO, ANDHIDRICO - (PCO2)",
    "nbu2026_ub": 0.0,
@@ -392,7 +392,7 @@
   },
   "60660150": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660150",
    "nbu2026_det": "CEREBROSIDOS (Cromatográfico).",
    "nbu2026_ub": null,
@@ -464,7 +464,7 @@
   },
   "60660170": {
    "ub": 6,
-   "ub_app": 6.0,
+   "ub_app": 6,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -662,7 +662,7 @@
   },
   "60660269": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660269",
    "nbu2026_det": "DISACARIDASAS.",
    "nbu2026_ub": null,
@@ -779,7 +779,7 @@
   },
   "60660336": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660336",
    "nbu2026_det": "FACTOR DE MIGRACION LINFOCITARIA - MIF.",
    "nbu2026_ub": null,
@@ -986,7 +986,7 @@
   },
   "60660411": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660411",
    "nbu2026_det": "GLUCAGON.",
    "nbu2026_ub": null,
@@ -1013,7 +1013,7 @@
   },
   "60660416": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660416",
    "nbu2026_det": "GLUCOPROTEINOGRAMA.",
    "nbu2026_ub": null,
@@ -1202,7 +1202,7 @@
   },
   "60660489": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660489",
    "nbu2026_det": "HIPERHEPARINEMIA.",
    "nbu2026_ub": null,
@@ -1310,7 +1310,7 @@
   },
   "60660548": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660548",
    "nbu2026_det": "ISOCITRICO DEHIDROGENASA.",
    "nbu2026_ub": null,
@@ -1319,7 +1319,7 @@
   },
   "60660591": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660591",
    "nbu2026_det": "LACTAMINICO, ÁCIDO.",
    "nbu2026_ub": null,
@@ -1607,7 +1607,7 @@
   },
   "60660716": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660716",
    "nbu2026_det": "OXIGENO, PO2 - sangre arterial.",
    "nbu2026_ub": 0.0,
@@ -1670,7 +1670,7 @@
   },
   "60660742": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660742",
    "nbu2026_det": "PH - sanguíneo",
    "nbu2026_ub": 0.0,
@@ -1679,7 +1679,7 @@
   },
   "60660743": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660743",
    "nbu2026_det": "PIRUVATO- QUINASA",
    "nbu2026_ub": null,
@@ -1688,7 +1688,7 @@
   },
   "60660744": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660744",
    "nbu2026_det": "PIRUVICO, ÁCIDO ENZIMATICO",
    "nbu2026_ub": null,
@@ -1742,7 +1742,7 @@
   },
   "60660753": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660753",
    "nbu2026_det": "POTASEMIA",
    "nbu2026_ub": 0.0,
@@ -1751,7 +1751,7 @@
   },
   "60660754": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660754",
    "nbu2026_det": "POTASURIA",
    "nbu2026_ub": 0.0,
@@ -1868,7 +1868,7 @@
   },
   "60660813": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660813",
    "nbu2026_det": "Rho FACTOR - GRUPO SANGUINEO.",
    "nbu2026_ub": 0.0,
@@ -1967,7 +1967,7 @@
   },
   "60660839": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660839",
    "nbu2026_det": "SODIO - sérico o urinario.",
    "nbu2026_ub": 0.0,
@@ -2003,7 +2003,7 @@
   },
   "60660864": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660864",
    "nbu2026_det": "THORN, PRUEBA DE",
    "nbu2026_ub": null,
@@ -2102,7 +2102,7 @@
   },
   "60660879": {
    "ub": 3,
-   "ub_app": 3.0,
+   "ub_app": 3,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -2183,7 +2183,7 @@
   },
   "60660935": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660935",
    "nbu2026_det": "VARIANTE BACTERIANA.",
    "nbu2026_ub": null,
@@ -2192,7 +2192,7 @@
   },
   "60660936": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660936",
    "nbu2026_det": "VERONAL, PRUEBA DEL",
    "nbu2026_ub": null,
@@ -2201,7 +2201,7 @@
   },
   "60660940": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "660940",
    "nbu2026_det": "VOLEMIA RADIOQUÍMICO.",
    "nbu2026_ub": null,
@@ -2921,7 +2921,7 @@
   },
   "61661110": {
    "ub": 100,
-   "ub_app": 100.0,
+   "ub_app": 100,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -3308,7 +3308,7 @@
   },
   "62663651": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "663651",
    "nbu2026_det": "CHLAMYDIA TRACHOMATIS - LCR",
    "nbu2026_ub": null,
@@ -3335,7 +3335,7 @@
   },
   "62664008": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -3380,7 +3380,7 @@
   },
   "62665230": {
    "ub": 15,
-   "ub_app": 15.0,
+   "ub_app": 15,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -3515,7 +3515,7 @@
   },
   "62667546": {
    "ub": 13,
-   "ub_app": 13.0,
+   "ub_app": 13,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -3587,7 +3587,7 @@
   },
   "62667810": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667810",
    "nbu2026_det": "NEUTRÓFILOS, ACTIVIDAD FAGOCITARIA",
    "nbu2026_ub": null,
@@ -3605,7 +3605,7 @@
   },
   "62668315": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -4514,7 +4514,7 @@
   },
   "63665576": {
    "ub": 24,
-   "ub_app": 24.0,
+   "ub_app": 24,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -4523,7 +4523,7 @@
   },
   "63665583": {
    "ub": 24,
-   "ub_app": 24.0,
+   "ub_app": 24,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -4829,7 +4829,7 @@
   },
   "63666657": {
    "ub": 875,
-   "ub_app": 875.0,
+   "ub_app": 875,
    "nbu2026": "666657",
    "nbu2026_det": "IgG - INMUNOGLOBULINA G, Subclases (Modulo 4 Subclases)",
    "nbu2026_ub": null,
@@ -5252,7 +5252,7 @@
   },
   "63668383": {
    "ub": 38,
-   "ub_app": 38.0,
+   "ub_app": 38,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5369,7 +5369,7 @@
   },
   "63669127": {
    "ub": 18,
-   "ub_app": 18.0,
+   "ub_app": 18,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5378,7 +5378,7 @@
   },
   "63669223": {
    "ub": 50,
-   "ub_app": 50.0,
+   "ub_app": 50,
    "nbu2026": "669223",
    "nbu2026_det": "SUDOR, TEST, confirmatorio.",
    "nbu2026_ub": null,
@@ -5414,7 +5414,7 @@
   },
   "63669622": {
    "ub": 23,
-   "ub_app": 23.0,
+   "ub_app": 23,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5423,7 +5423,7 @@
   },
   "63669631": {
    "ub": 23,
-   "ub_app": 23.0,
+   "ub_app": 23,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5432,7 +5432,7 @@
   },
   "63669691": {
    "ub": 18,
-   "ub_app": 18.0,
+   "ub_app": 18,
    "nbu2026": "669691",
    "nbu2026_det": "TRIPTOFANO",
    "nbu2026_ub": null,
@@ -5513,7 +5513,7 @@
   },
   "64660013": {
    "ub": 3,
-   "ub_app": 3.0,
+   "ub_app": 3,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5522,7 +5522,7 @@
   },
   "64660032": {
    "ub": 15,
-   "ub_app": 15.0,
+   "ub_app": 15,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5531,7 +5531,7 @@
   },
   "64660034": {
    "ub": 2,
-   "ub_app": 2.0,
+   "ub_app": 2,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5540,7 +5540,7 @@
   },
   "64660043": {
    "ub": 3,
-   "ub_app": 3.0,
+   "ub_app": 3,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5558,7 +5558,7 @@
   },
   "64660050": {
    "ub": 3,
-   "ub_app": 3.0,
+   "ub_app": 3,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5567,7 +5567,7 @@
   },
   "64660052": {
    "ub": 3,
-   "ub_app": 3.0,
+   "ub_app": 3,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5576,7 +5576,7 @@
   },
   "64660054": {
    "ub": 4,
-   "ub_app": 4.0,
+   "ub_app": 4,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5585,7 +5585,7 @@
   },
   "64660061": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5594,7 +5594,7 @@
   },
   "64660064": {
    "ub": 11,
-   "ub_app": 11.0,
+   "ub_app": 11,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5630,7 +5630,7 @@
   },
   "64660135": {
    "ub": 2,
-   "ub_app": 2.0,
+   "ub_app": 2,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5639,7 +5639,7 @@
   },
   "64660143": {
    "ub": 25,
-   "ub_app": 25.0,
+   "ub_app": 25,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5648,7 +5648,7 @@
   },
   "64660157": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5657,7 +5657,7 @@
   },
   "64660158": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5666,7 +5666,7 @@
   },
   "64660159": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5675,7 +5675,7 @@
   },
   "64660160": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5684,7 +5684,7 @@
   },
   "64660161": {
    "ub": 10,
-   "ub_app": 10.0,
+   "ub_app": 10,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5693,7 +5693,7 @@
   },
   "64660163": {
    "ub": 6,
-   "ub_app": 6.0,
+   "ub_app": 6,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5702,7 +5702,7 @@
   },
   "64660166": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5711,7 +5711,7 @@
   },
   "64660180": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5720,7 +5720,7 @@
   },
   "64660182": {
    "ub": 1,
-   "ub_app": 1.0,
+   "ub_app": 1,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5738,7 +5738,7 @@
   },
   "64660196": {
    "ub": 2,
-   "ub_app": 2.0,
+   "ub_app": 2,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5747,7 +5747,7 @@
   },
   "64660261": {
    "ub": 3,
-   "ub_app": 3.0,
+   "ub_app": 3,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5774,7 +5774,7 @@
   },
   "64660266": {
    "ub": 1,
-   "ub_app": 1.0,
+   "ub_app": 1,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5783,7 +5783,7 @@
   },
   "64660296": {
    "ub": 1,
-   "ub_app": 1.0,
+   "ub_app": 1,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5792,7 +5792,7 @@
   },
   "64660304": {
    "ub": 1,
-   "ub_app": 1.0,
+   "ub_app": 1,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5801,7 +5801,7 @@
   },
   "64660358": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5810,7 +5810,7 @@
   },
   "64660359": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5828,7 +5828,7 @@
   },
   "64660365": {
    "ub": 1,
-   "ub_app": 1.0,
+   "ub_app": 1,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5837,7 +5837,7 @@
   },
   "64660367": {
    "ub": 2,
-   "ub_app": 2.0,
+   "ub_app": 2,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5846,7 +5846,7 @@
   },
   "64660368": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5864,7 +5864,7 @@
   },
   "64660401": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5873,7 +5873,7 @@
   },
   "64660403": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5882,7 +5882,7 @@
   },
   "64660415": {
    "ub": 4,
-   "ub_app": 4.0,
+   "ub_app": 4,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5891,7 +5891,7 @@
   },
   "64660419": {
    "ub": 3,
-   "ub_app": 3.0,
+   "ub_app": 3,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5909,7 +5909,7 @@
   },
   "64660428": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5927,7 +5927,7 @@
   },
   "64660467": {
    "ub": 4,
-   "ub_app": 4.0,
+   "ub_app": 4,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5936,7 +5936,7 @@
   },
   "64660474": {
    "ub": 1,
-   "ub_app": 1.0,
+   "ub_app": 1,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5945,7 +5945,7 @@
   },
   "64660476": {
    "ub": 2,
-   "ub_app": 2.0,
+   "ub_app": 2,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5954,7 +5954,7 @@
   },
   "64660477": {
    "ub": 2,
-   "ub_app": 2.0,
+   "ub_app": 2,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5963,7 +5963,7 @@
   },
   "64660478": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5972,7 +5972,7 @@
   },
   "64660485": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -5981,7 +5981,7 @@
   },
   "64660486": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6008,7 +6008,7 @@
   },
   "64660493": {
    "ub": 10,
-   "ub_app": 10.0,
+   "ub_app": 10,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6017,7 +6017,7 @@
   },
   "64660534": {
    "ub": 4,
-   "ub_app": 4.0,
+   "ub_app": 4,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6026,7 +6026,7 @@
   },
   "64660542": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6035,7 +6035,7 @@
   },
   "64660599": {
    "ub": 6,
-   "ub_app": 6.0,
+   "ub_app": 6,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6053,7 +6053,7 @@
   },
   "64660608": {
    "ub": 1,
-   "ub_app": 1.0,
+   "ub_app": 1,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6080,7 +6080,7 @@
   },
   "64660618": {
    "ub": 3,
-   "ub_app": 3.0,
+   "ub_app": 3,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6098,7 +6098,7 @@
   },
   "64660652": {
    "ub": 10,
-   "ub_app": 10.0,
+   "ub_app": 10,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6107,7 +6107,7 @@
   },
   "64660658": {
    "ub": 2,
-   "ub_app": 2.0,
+   "ub_app": 2,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6116,7 +6116,7 @@
   },
   "64660674": {
    "ub": 4,
-   "ub_app": 4.0,
+   "ub_app": 4,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6125,7 +6125,7 @@
   },
   "64660675": {
    "ub": 2,
-   "ub_app": 2.0,
+   "ub_app": 2,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6134,7 +6134,7 @@
   },
   "64660713": {
    "ub": 3,
-   "ub_app": 3.0,
+   "ub_app": 3,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6143,7 +6143,7 @@
   },
   "64660755": {
    "ub": 6,
-   "ub_app": 6.0,
+   "ub_app": 6,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6152,7 +6152,7 @@
   },
   "64660756": {
    "ub": 8,
-   "ub_app": 8.0,
+   "ub_app": 8,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6161,7 +6161,7 @@
   },
   "64660760": {
    "ub": 3,
-   "ub_app": 3.0,
+   "ub_app": 3,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6197,7 +6197,7 @@
   },
   "64660845": {
    "ub": 3,
-   "ub_app": 3.0,
+   "ub_app": 3,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6215,7 +6215,7 @@
   },
   "64660868": {
    "ub": 4,
-   "ub_app": 4.0,
+   "ub_app": 4,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6224,7 +6224,7 @@
   },
   "64660869": {
    "ub": 4,
-   "ub_app": 4.0,
+   "ub_app": 4,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6233,7 +6233,7 @@
   },
   "64660872": {
    "ub": 6,
-   "ub_app": 6.0,
+   "ub_app": 6,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6242,7 +6242,7 @@
   },
   "64660877": {
    "ub": 9,
-   "ub_app": 9.0,
+   "ub_app": 9,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6251,7 +6251,7 @@
   },
   "64660934": {
    "ub": 2,
-   "ub_app": 2.0,
+   "ub_app": 2,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6278,7 +6278,7 @@
   },
   "64660971": {
    "ub": 6,
-   "ub_app": 6.0,
+   "ub_app": 6,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6314,7 +6314,7 @@
   },
   "64661134": {
    "ub": 1,
-   "ub_app": 1.0,
+   "ub_app": 1,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6350,7 +6350,7 @@
   },
   "64661190": {
    "ub": 9,
-   "ub_app": 9.0,
+   "ub_app": 9,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6359,7 +6359,7 @@
   },
   "64661195": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6395,7 +6395,7 @@
   },
   "64662042": {
    "ub": 8,
-   "ub_app": 8.0,
+   "ub_app": 8,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6521,7 +6521,7 @@
   },
   "64662184": {
    "ub": 110,
-   "ub_app": 110.0,
+   "ub_app": 110,
    "nbu2026": "662184",
    "nbu2026_det": "ÁCIDO GUANIDINACÉTICO.",
    "nbu2026_ub": null,
@@ -6530,7 +6530,7 @@
   },
   "64662196": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6638,7 +6638,7 @@
   },
   "64662307": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "662307",
    "nbu2026_det": "ÁCIDO PERCLÓRICO",
    "nbu2026_ub": null,
@@ -6755,7 +6755,7 @@
   },
   "64662405": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "662405",
    "nbu2026_det": "ACTINA AC (AAC) - IFI",
    "nbu2026_ub": null,
@@ -6764,7 +6764,7 @@
   },
   "64662410": {
    "ub": 100,
-   "ub_app": 100.0,
+   "ub_app": 100,
    "nbu2026": "662405",
    "nbu2026_det": "ACTINA AC (AAC) - IFI",
    "nbu2026_ub": null,
@@ -6791,7 +6791,7 @@
   },
   "64662452": {
    "ub": 65,
-   "ub_app": 65.0,
+   "ub_app": 65,
    "nbu2026": "662452",
    "nbu2026_det": "ADRENAL, Ac. Totales Anti-",
    "nbu2026_ub": null,
@@ -6854,7 +6854,7 @@
   },
   "64662508": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "662508",
    "nbu2026_det": "Alfa 1 GLUCOPROTEINA ACIDA (OROSOMUCOIDE)",
    "nbu2026_ub": null,
@@ -6863,7 +6863,7 @@
   },
   "64662512": {
    "ub": 10,
-   "ub_app": 10.0,
+   "ub_app": 10,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6899,7 +6899,7 @@
   },
   "64662546": {
    "ub": 25,
-   "ub_app": 25.0,
+   "ub_app": 25,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -6935,7 +6935,7 @@
   },
   "64662561": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "662561",
    "nbu2026_det": "Alfa MANOSIDASA",
    "nbu2026_ub": null,
@@ -7070,7 +7070,7 @@
   },
   "64662632": {
    "ub": 100,
-   "ub_app": 100.0,
+   "ub_app": 100,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7079,7 +7079,7 @@
   },
   "64662640": {
    "ub": 100,
-   "ub_app": 100.0,
+   "ub_app": 100,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7097,7 +7097,7 @@
   },
   "64662683": {
    "ub": 44,
-   "ub_app": 44.0,
+   "ub_app": 44,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7169,7 +7169,7 @@
   },
   "64662726": {
    "ub": 25,
-   "ub_app": 25.0,
+   "ub_app": 25,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7193,11 +7193,10 @@
    "nbu2026_ub": 150.0,
    "nbu2026_estado": "vigente",
    "origen": "Equivalencia ya curada en la app",
-   "alerta": {
+   "cruce_aceptado": {
     "motivo": "El nombre del Único y la determinación 2026 662743 «ANTIGENOS VIRALES - PANEL de DIARREICOS - PCR» no comparten ningún término: el cruce es por número, no por práctica.",
-    "candidato": "662769 ANTIMICOGRAMA LEVADURAS, screening (U.B. 40.0)",
     "ub_conservada": 150.0,
-    "ub_anterior": 150.0
+    "fecha": "9/12/2026"
    }
   },
   "64662749": {
@@ -7220,7 +7219,7 @@
   },
   "64662760": {
    "ub": 64,
-   "ub_app": 64.0,
+   "ub_app": 64,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7274,7 +7273,7 @@
   },
   "64662790": {
    "ub": 75,
-   "ub_app": 75.0,
+   "ub_app": 75,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7283,7 +7282,7 @@
   },
   "64662794": {
    "ub": 24,
-   "ub_app": 24.0,
+   "ub_app": 24,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7373,7 +7372,7 @@
   },
   "64662870": {
    "ub": 1,
-   "ub_app": 1.0,
+   "ub_app": 1,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7382,7 +7381,7 @@
   },
   "64662871": {
    "ub": 52,
-   "ub_app": 52.0,
+   "ub_app": 52,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7391,7 +7390,7 @@
   },
   "64662880": {
    "ub": 52,
-   "ub_app": 52.0,
+   "ub_app": 52,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7454,7 +7453,7 @@
   },
   "64662918": {
    "ub": 1,
-   "ub_app": 1.0,
+   "ub_app": 1,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7463,7 +7462,7 @@
   },
   "64662922": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7472,7 +7471,7 @@
   },
   "64662925": {
    "ub": 300,
-   "ub_app": 300.0,
+   "ub_app": 300,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7517,7 +7516,7 @@
   },
   "64662948": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7652,7 +7651,7 @@
   },
   "64663059": {
    "ub": 220,
-   "ub_app": 220.0,
+   "ub_app": 220,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7661,7 +7660,7 @@
   },
   "64663062": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "663062",
    "nbu2026_det": "Beta MANOSIDASA",
    "nbu2026_ub": null,
@@ -7670,7 +7669,7 @@
   },
   "64663076": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "663076",
    "nbu2026_det": "BLADER TEST ANTÍGENO - NMP22 (B.T.A.)",
    "nbu2026_ub": null,
@@ -7751,7 +7750,7 @@
   },
   "64663204": {
    "ub": 70,
-   "ub_app": 70.0,
+   "ub_app": 70,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7832,7 +7831,7 @@
   },
   "64663273": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "663273",
    "nbu2026_det": "CALCIDIOIDEMICOSIS - Inmunodif.",
    "nbu2026_ub": null,
@@ -7895,7 +7894,7 @@
   },
   "64663316": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "663316",
    "nbu2026_det": "CAMPYLOBACTER SPP, Cultivo",
    "nbu2026_ub": null,
@@ -7922,7 +7921,7 @@
   },
   "64663333": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "663333",
    "nbu2026_det": "CANDIDA, ELECTROFORESIS DE CAMP",
    "nbu2026_ub": null,
@@ -7949,7 +7948,7 @@
   },
   "64663358": {
    "ub": 15,
-   "ub_app": 15.0,
+   "ub_app": 15,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7967,7 +7966,7 @@
   },
   "64663367": {
    "ub": 18,
-   "ub_app": 18.0,
+   "ub_app": 18,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -7994,7 +7993,7 @@
   },
   "64663410": {
    "ub": 44,
-   "ub_app": 44.0,
+   "ub_app": 44,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -8129,7 +8128,7 @@
   },
   "64663495": {
    "ub": 35,
-   "ub_app": 35.0,
+   "ub_app": 35,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -8228,7 +8227,7 @@
   },
   "64663615": {
    "ub": 128,
-   "ub_app": 128.0,
+   "ub_app": 128,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -8246,7 +8245,7 @@
   },
   "64663657": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "663657",
    "nbu2026_det": "CHOLERAE VIBRIO, CULTIVO",
    "nbu2026_ub": null,
@@ -8282,7 +8281,7 @@
   },
   "64663709": {
    "ub": 70,
-   "ub_app": 70.0,
+   "ub_app": 70,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -8318,7 +8317,7 @@
   },
   "64663726": {
    "ub": 40,
-   "ub_app": 40.0,
+   "ub_app": 40,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -8327,7 +8326,7 @@
   },
   "64663743": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -8372,7 +8371,7 @@
   },
   "64663768": {
    "ub": 60,
-   "ub_app": 60.0,
+   "ub_app": 60,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -8462,7 +8461,7 @@
   },
   "64663837": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "663837",
    "nbu2026_det": "COCCIDIOIDES IMMITIS, Ac. Anti- BANDA F",
    "nbu2026_ub": null,
@@ -8471,7 +8470,7 @@
   },
   "64663845": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "663845",
    "nbu2026_det": "COCCIDIOIDES IMMITIS, Ac. Anti- BANDA TP",
    "nbu2026_ub": null,
@@ -8480,7 +8479,7 @@
   },
   "64663854": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "663854",
    "nbu2026_det": "COCCIDIOIDES IMMITIS, Ac. Anti- CIE",
    "nbu2026_ub": null,
@@ -8543,7 +8542,7 @@
   },
   "64663914": {
    "ub": 23,
-   "ub_app": 23.0,
+   "ub_app": 23,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -8552,7 +8551,7 @@
   },
   "64663926": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "663926",
    "nbu2026_det": "COMPLEMENTO C2",
    "nbu2026_ub": null,
@@ -8570,7 +8569,7 @@
   },
   "64663931": {
    "ub": 17,
-   "ub_app": 17.0,
+   "ub_app": 17,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -8678,7 +8677,7 @@
   },
   "64663999": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -8912,7 +8911,7 @@
   },
   "64664179": {
    "ub": 200,
-   "ub_app": 200.0,
+   "ub_app": 200,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9191,7 +9190,7 @@
   },
   "64664388": {
    "ub": 60,
-   "ub_app": 60.0,
+   "ub_app": 60,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9200,7 +9199,7 @@
   },
   "64664392": {
    "ub": 60,
-   "ub_app": 60.0,
+   "ub_app": 60,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9227,7 +9226,7 @@
   },
   "64664427": {
    "ub": 19,
-   "ub_app": 19.0,
+   "ub_app": 19,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9281,7 +9280,7 @@
   },
   "64664486": {
    "ub": 4,
-   "ub_app": 4.0,
+   "ub_app": 4,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9308,7 +9307,7 @@
   },
   "64664529": {
    "ub": 150,
-   "ub_app": 150.0,
+   "ub_app": 150,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9416,7 +9415,7 @@
   },
   "64664597": {
    "ub": 32,
-   "ub_app": 32.0,
+   "ub_app": 32,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9443,7 +9442,7 @@
   },
   "64664615": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "664615",
    "nbu2026_det": "EMBRIOTOXICIDAD, BIOENSAYO.",
    "nbu2026_ub": null,
@@ -9488,7 +9487,7 @@
   },
   "64664666": {
    "ub": 60,
-   "ub_app": 60.0,
+   "ub_app": 60,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9497,7 +9496,7 @@
   },
   "64664668": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9578,7 +9577,7 @@
   },
   "64664743": {
    "ub": 3,
-   "ub_app": 3.0,
+   "ub_app": 3,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9587,7 +9586,7 @@
   },
   "64664751": {
    "ub": 14,
-   "ub_app": 14.0,
+   "ub_app": 14,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9605,7 +9604,7 @@
   },
   "64664768": {
    "ub": 28,
-   "ub_app": 28.0,
+   "ub_app": 28,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9632,7 +9631,7 @@
   },
   "64664794": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9641,7 +9640,7 @@
   },
   "64664803": {
    "ub": 25,
-   "ub_app": 25.0,
+   "ub_app": 25,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9659,7 +9658,7 @@
   },
   "64664820": {
    "ub": 7,
-   "ub_app": 7.0,
+   "ub_app": 7,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9668,7 +9667,7 @@
   },
   "64664828": {
    "ub": 7,
-   "ub_app": 7.0,
+   "ub_app": 7,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9677,7 +9676,7 @@
   },
   "64664837": {
    "ub": 25,
-   "ub_app": 25.0,
+   "ub_app": 25,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9704,7 +9703,7 @@
   },
   "64664862": {
    "ub": 9,
-   "ub_app": 9.0,
+   "ub_app": 9,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9713,7 +9712,7 @@
   },
   "64664871": {
    "ub": 19,
-   "ub_app": 19.0,
+   "ub_app": 19,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9722,7 +9721,7 @@
   },
   "64664879": {
    "ub": 26,
-   "ub_app": 26.0,
+   "ub_app": 26,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9731,7 +9730,7 @@
   },
   "64664888": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9749,7 +9748,7 @@
   },
   "64664905": {
    "ub": 36,
-   "ub_app": 36.0,
+   "ub_app": 36,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9758,7 +9757,7 @@
   },
   "64664914": {
    "ub": 8,
-   "ub_app": 8.0,
+   "ub_app": 8,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9776,7 +9775,7 @@
   },
   "64664931": {
    "ub": 40,
-   "ub_app": 40.0,
+   "ub_app": 40,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9803,7 +9802,7 @@
   },
   "64664948": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9812,7 +9811,7 @@
   },
   "64664956": {
    "ub": 60,
-   "ub_app": 60.0,
+   "ub_app": 60,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9839,7 +9838,7 @@
   },
   "64664973": {
    "ub": 8,
-   "ub_app": 8.0,
+   "ub_app": 8,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9848,7 +9847,7 @@
   },
   "64664982": {
    "ub": 8,
-   "ub_app": 8.0,
+   "ub_app": 8,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9857,7 +9856,7 @@
   },
   "64664991": {
    "ub": 26,
-   "ub_app": 26.0,
+   "ub_app": 26,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -9902,7 +9901,7 @@
   },
   "64665042": {
    "ub": 272,
-   "ub_app": 272.0,
+   "ub_app": 272,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10016,16 +10015,15 @@
    "nbu2026_ub": 60.0,
    "nbu2026_estado": "vigente",
    "origen": "Equivalencia ya curada en la app",
-   "alerta": {
+   "cruce_aceptado": {
     "motivo": "El nombre del Único y la determinación 2026 665127 «FAMPHUR (FAMFUR)» no comparten ningún término: el cruce es por número, no por práctica.",
-    "candidato": null,
     "ub_conservada": 60.0,
-    "ub_anterior": 60.0
+    "fecha": "9/12/2026"
    }
   },
   "64665132": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "665132",
    "nbu2026_det": "FELBAMATO",
    "nbu2026_ub": null,
@@ -10061,7 +10059,7 @@
   },
   "64665170": {
    "ub": 19,
-   "ub_app": 19.0,
+   "ub_app": 19,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10070,7 +10068,7 @@
   },
   "64665179": {
    "ub": 24,
-   "ub_app": 24.0,
+   "ub_app": 24,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10079,7 +10077,7 @@
   },
   "64665187": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10088,7 +10086,7 @@
   },
   "64665196": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10106,7 +10104,7 @@
   },
   "64665221": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10142,7 +10140,7 @@
   },
   "64665264": {
    "ub": 88,
-   "ub_app": 88.0,
+   "ub_app": 88,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10232,7 +10230,7 @@
   },
   "64665341": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10295,7 +10293,7 @@
   },
   "64665401": {
    "ub": 25,
-   "ub_app": 25.0,
+   "ub_app": 25,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10358,7 +10356,7 @@
   },
   "64665435": {
    "ub": 25,
-   "ub_app": 25.0,
+   "ub_app": 25,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10367,7 +10365,7 @@
   },
   "64665443": {
    "ub": 6,
-   "ub_app": 6.0,
+   "ub_app": 6,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10394,7 +10392,7 @@
   },
   "64665486": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "665486",
    "nbu2026_det": "FSH, Urinaria (HORMONA FOLÍCULO ESTIMULANTE - Urinaria)",
    "nbu2026_ub": null,
@@ -10403,7 +10401,7 @@
   },
   "64665494": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "665494",
    "nbu2026_det": "GABAPENTINA",
    "nbu2026_ub": null,
@@ -10466,7 +10464,7 @@
   },
   "64665537": {
    "ub": 150,
-   "ub_app": 150.0,
+   "ub_app": 150,
    "nbu2026": "665529",
    "nbu2026_det": "GANGLIOSIDO ASIALO GM1, Ac. Anti-",
    "nbu2026_ub": 0.0,
@@ -10484,7 +10482,7 @@
   },
   "64665546": {
    "ub": 900,
-   "ub_app": 900.0,
+   "ub_app": 900,
    "nbu2026": "665546",
    "nbu2026_det": "GANGLIOSIDOS PANEL, Ac. (IgG + IgM) GM1 Asialo, GM2, GD1A, GD1b, GQ1b",
    "nbu2026_ub": null,
@@ -10529,7 +10527,7 @@
   },
   "64665589": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "665589",
    "nbu2026_det": "GLICEROL, sérico.",
    "nbu2026_ub": null,
@@ -10538,7 +10536,7 @@
   },
   "64665597": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "665597",
    "nbu2026_det": "GLICINA (HPLC)",
    "nbu2026_ub": null,
@@ -10574,7 +10572,7 @@
   },
   "64665640": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "665640",
    "nbu2026_det": "GLOBULINA LIGADORA DE CORTICOIDES (CBG)",
    "nbu2026_ub": null,
@@ -10589,26 +10587,24 @@
    "nbu2026_ub": 140.0,
    "nbu2026_estado": "vigente",
    "origen": "Equivalencia ya curada en la app",
-   "alerta": {
+   "cruce_aceptado": {
     "motivo": "El nombre del Único y la determinación 2026 665649 «GLUCOCEREBROSIDASA» no comparten ningún término: el cruce es por número, no por práctica.",
-    "candidato": null,
     "ub_conservada": 140.0,
-    "ub_anterior": 140.0
+    "fecha": "9/12/2026"
    }
   },
   "64665657": {
    "ub": 50,
-   "ub_app": 50.0,
+   "ub_app": 50,
    "nbu2026": "665657",
    "nbu2026_det": "GLUTAMATO, Ac. IgG RECEPTOR (NMDA Ac. IgG)",
    "nbu2026_ub": null,
    "nbu2026_estado": "por presupuesto",
    "origen": "Equivalencia ya curada en la app",
-   "alerta": {
+   "cruce_aceptado": {
     "motivo": "El nombre del Único y la determinación 2026 665657 «GLUTAMATO, Ac. IgG RECEPTOR (NMDA Ac. IgG)» no comparten ningún término: el cruce es por número, no por práctica.",
-    "candidato": "660411 GLUCAGON. (U.B. None)",
     "ub_conservada": 50,
-    "ub_anterior": 50.0
+    "fecha": "9/12/2026"
    }
   },
   "64665666": {
@@ -10622,7 +10618,7 @@
   },
   "64665674": {
    "ub": 164,
-   "ub_app": 164.0,
+   "ub_app": 164,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10730,7 +10726,7 @@
   },
   "64665734": {
    "ub": 7,
-   "ub_app": 7.0,
+   "ub_app": 7,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -10739,7 +10735,7 @@
   },
   "64665768": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "665768",
    "nbu2026_det": "HELICOBACTER PYLORI, Aire expirado",
    "nbu2026_ub": null,
@@ -10802,7 +10798,7 @@
   },
   "64665845": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "665845",
    "nbu2026_det": "HEMOPEXINA",
    "nbu2026_ub": 0.0,
@@ -10847,7 +10843,7 @@
   },
   "64665879": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11126,7 +11122,7 @@
   },
   "64666196": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "666196",
    "nbu2026_det": "HIDROLASAS ÁCIDAS EN LEUCOCITOS",
    "nbu2026_ub": null,
@@ -11171,7 +11167,7 @@
   },
   "64666221": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11180,7 +11176,7 @@
   },
   "64666222": {
    "ub": 38,
-   "ub_app": 38.0,
+   "ub_app": 38,
    "nbu2026": "666222",
    "nbu2026_det": "HISTAMINA - Plasmática",
    "nbu2026_ub": null,
@@ -11189,7 +11185,7 @@
   },
   "64666225": {
    "ub": 38,
-   "ub_app": 38.0,
+   "ub_app": 38,
    "nbu2026": "666225",
    "nbu2026_det": "HISTAMINA - Urinaria",
    "nbu2026_ub": null,
@@ -11198,7 +11194,7 @@
   },
   "64666230": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": "666225",
    "nbu2026_det": "HISTAMINA - Urinaria",
    "nbu2026_ub": null,
@@ -11216,7 +11212,7 @@
   },
   "64666290": {
    "ub": 150,
-   "ub_app": 150.0,
+   "ub_app": 150,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11225,7 +11221,7 @@
   },
   "64666298": {
    "ub": 180,
-   "ub_app": 180.0,
+   "ub_app": 180,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11261,7 +11257,7 @@
   },
   "64666315": {
    "ub": 80,
-   "ub_app": 80.0,
+   "ub_app": 80,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11270,7 +11266,7 @@
   },
   "64666324": {
    "ub": 80,
-   "ub_app": 80.0,
+   "ub_app": 80,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11315,7 +11311,7 @@
   },
   "64666358": {
    "ub": 80,
-   "ub_app": 80.0,
+   "ub_app": 80,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11324,7 +11320,7 @@
   },
   "64666366": {
    "ub": 80,
-   "ub_app": 80.0,
+   "ub_app": 80,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11333,7 +11329,7 @@
   },
   "64666375": {
    "ub": 80,
-   "ub_app": 80.0,
+   "ub_app": 80,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11342,7 +11338,7 @@
   },
   "64666384": {
    "ub": 80,
-   "ub_app": 80.0,
+   "ub_app": 80,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11351,7 +11347,7 @@
   },
   "64666392": {
    "ub": 80,
-   "ub_app": 80.0,
+   "ub_app": 80,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11378,7 +11374,7 @@
   },
   "64666418": {
    "ub": 80,
-   "ub_app": 80.0,
+   "ub_app": 80,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11396,7 +11392,7 @@
   },
   "64666435": {
    "ub": 80,
-   "ub_app": 80.0,
+   "ub_app": 80,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11477,7 +11473,7 @@
   },
   "64666512": {
    "ub": 19,
-   "ub_app": 19.0,
+   "ub_app": 19,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11522,7 +11518,7 @@
   },
   "64666546": {
    "ub": 30,
-   "ub_app": 30.0,
+   "ub_app": 30,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11612,7 +11608,7 @@
   },
   "64666623": {
    "ub": 40,
-   "ub_app": 40.0,
+   "ub_app": 40,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11621,7 +11617,7 @@
   },
   "64666631": {
    "ub": 25,
-   "ub_app": 25.0,
+   "ub_app": 25,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11684,7 +11680,7 @@
   },
   "64666683": {
    "ub": 24,
-   "ub_app": 24.0,
+   "ub_app": 24,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11792,7 +11788,7 @@
   },
   "64666794": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11810,7 +11806,7 @@
   },
   "64666811": {
    "ub": 65,
-   "ub_app": 65.0,
+   "ub_app": 65,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11882,7 +11878,7 @@
   },
   "64666854": {
    "ub": 22,
-   "ub_app": 22.0,
+   "ub_app": 22,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11891,7 +11887,7 @@
   },
   "64666856": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "666856",
    "nbu2026_det": "INMUNOMARCACIÓN EN SANGRE PERIFÉRICA.",
    "nbu2026_ub": 0.0,
@@ -11927,7 +11923,7 @@
   },
   "64666913": {
    "ub": 55,
-   "ub_app": 55.0,
+   "ub_app": 55,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11981,7 +11977,7 @@
   },
   "64666965": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -11990,7 +11986,7 @@
   },
   "64666970": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "666970",
    "nbu2026_det": "LEGIONELLA PNEUMOPHILA, Ag.",
    "nbu2026_ub": null,
@@ -11999,7 +11995,7 @@
   },
   "64666973": {
    "ub": 24,
-   "ub_app": 24.0,
+   "ub_app": 24,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12017,7 +12013,7 @@
   },
   "64667016": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12035,7 +12031,7 @@
   },
   "64667025": {
    "ub": 256,
-   "ub_app": 256.0,
+   "ub_app": 256,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12044,7 +12040,7 @@
   },
   "64667027": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667027",
    "nbu2026_det": "LEUCINA - sérica (AA) (incluida en el perfil de AA en diferentes matrices - Cromatografía de AA)",
    "nbu2026_ub": null,
@@ -12062,7 +12058,7 @@
   },
   "64667033": {
    "ub": 19,
-   "ub_app": 19.0,
+   "ub_app": 19,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12080,7 +12076,7 @@
   },
   "64667050": {
    "ub": 2,
-   "ub_app": 2.0,
+   "ub_app": 2,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12089,7 +12085,7 @@
   },
   "64667059": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667059",
    "nbu2026_det": "LEVADURAS SENSIBILIDAD - screening",
    "nbu2026_ub": null,
@@ -12116,7 +12112,7 @@
   },
   "64667070": {
    "ub": 1,
-   "ub_app": 1.0,
+   "ub_app": 1,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12152,7 +12148,7 @@
   },
   "64667093": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667093",
    "nbu2026_det": "LEVULOSA - semen",
    "nbu2026_ub": null,
@@ -12161,7 +12157,7 @@
   },
   "64667096": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667096",
    "nbu2026_det": "LEVULOSA - sérica",
    "nbu2026_ub": null,
@@ -12170,7 +12166,7 @@
   },
   "64667099": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667099",
    "nbu2026_det": "LEVULOSA - urinaria",
    "nbu2026_ub": null,
@@ -12179,7 +12175,7 @@
   },
   "64667101": {
    "ub": 8,
-   "ub_app": 8.0,
+   "ub_app": 8,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12188,7 +12184,7 @@
   },
   "64667110": {
    "ub": 8,
-   "ub_app": 8.0,
+   "ub_app": 8,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12206,7 +12202,7 @@
   },
   "64667127": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667127",
    "nbu2026_det": "LINFOCITARIO, CULTIVO MIXTO",
    "nbu2026_ub": null,
@@ -12233,7 +12229,7 @@
   },
   "64667153": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667153",
    "nbu2026_det": "LINFOCITOS PERIFÉRICOS \"SRY\"",
    "nbu2026_ub": null,
@@ -12266,7 +12262,7 @@
   },
   "64667178": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12302,7 +12298,7 @@
   },
   "64667213": {
    "ub": 5,
-   "ub_app": 5.0,
+   "ub_app": 5,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12491,7 +12487,7 @@
   },
   "64667349": {
    "ub": 60,
-   "ub_app": 60.0,
+   "ub_app": 60,
    "nbu2026": "667349",
    "nbu2026_det": "MAO plaquetario",
    "nbu2026_ub": null,
@@ -12644,7 +12640,7 @@
   },
   "64667469": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667469",
    "nbu2026_det": "METILNICOTINAMIDA",
    "nbu2026_ub": null,
@@ -12662,7 +12658,7 @@
   },
   "64667495": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667495",
    "nbu2026_det": "MICROAGREGADO PLAQUETARIOS",
    "nbu2026_ub": null,
@@ -12671,7 +12667,7 @@
   },
   "64667512": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12767,11 +12763,10 @@
    "nbu2026_ub": 19.0,
    "nbu2026_estado": "vigente",
    "origen": "Equivalencia ya curada en la app",
-   "alerta": {
+   "cruce_aceptado": {
     "motivo": "El código 2026 667614 «MUCOSA GÁSTRICA, Ac. Anti- (IFI)» ya es el equivalente de U64667623 «MUCOSA GÁSTRICA, Ac. Anti». Esta práctica quedaría facturada con la determinación de la otra.",
-    "candidato": null,
     "ub_conservada": 19.0,
-    "ub_anterior": 19.0
+    "fecha": "9/12/2026"
    }
   },
   "64667621": {
@@ -12794,17 +12789,16 @@
   },
   "64667626": {
    "ub": 26,
-   "ub_app": 26.0,
+   "ub_app": 26,
    "nbu2026": "667626",
    "nbu2026_det": "MUSCULATURA ESPINOBULBAR, ATROFIA DE (SBMA)",
    "nbu2026_ub": null,
    "nbu2026_estado": "por presupuesto",
    "origen": "Equivalencia ya curada en la app",
-   "alerta": {
+   "cruce_aceptado": {
     "motivo": "El nombre del Único y la determinación 2026 667626 «MUSCULATURA ESPINOBULBAR, ATROFIA DE (SBMA)» no comparten ningún término: el cruce es por número, no por práctica.",
-    "candidato": "660684 MULTIRRESISTENCIA, VIGILANCIA DE BACTERIAS RESISTENTES (U.B. 26.0)",
     "ub_conservada": 26,
-    "ub_anterior": 26.0
+    "fecha": "9/12/2026"
    }
   },
   "64667636": {
@@ -12836,7 +12830,7 @@
   },
   "64667648": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667648",
    "nbu2026_det": "MYCOAVIUM COMPLEX - PCR",
    "nbu2026_ub": null,
@@ -12845,7 +12839,7 @@
   },
   "64667665": {
    "ub": 70,
-   "ub_app": 70.0,
+   "ub_app": 70,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12863,7 +12857,7 @@
   },
   "64667674": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667674",
    "nbu2026_det": "MYCOBACTERIUM TUBERCULOSIS, en LCR",
    "nbu2026_ub": null,
@@ -12872,7 +12866,7 @@
   },
   "64667683": {
    "ub": 70,
-   "ub_app": 70.0,
+   "ub_app": 70,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12890,7 +12884,7 @@
   },
   "64667734": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667734",
    "nbu2026_det": "MYCOPLASMA PNEUMONIAE, cultivo",
    "nbu2026_ub": null,
@@ -12935,7 +12929,7 @@
   },
   "64667819": {
    "ub": 19,
-   "ub_app": 19.0,
+   "ub_app": 19,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -12986,11 +12980,10 @@
    "nbu2026_ub": 15.0,
    "nbu2026_estado": "vigente",
    "origen": "Excel · hoja «Cambios aplicados»",
-   "alerta": {
+   "cruce_aceptado": {
     "motivo": "El código 2026 661050 «DROGAS de ABUSO screening (x cada analito - ver Norma)» ya es el equivalente de U61661050 «Drogas de abuso screening». Esta práctica quedaría facturada con la determinación de la otra.",
-    "candidato": "667882 OPIACEOS, confirmatorio. (U.B. 120.0)",
     "ub_conservada": 15.0,
-    "ub_anterior": 14.4
+    "fecha": "9/12/2026"
    }
   },
   "64667882": {
@@ -13004,7 +12997,7 @@
   },
   "64667888": {
    "ub": 44,
-   "ub_app": 44.0,
+   "ub_app": 44,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -13058,7 +13051,7 @@
   },
   "64667930": {
    "ub": 19,
-   "ub_app": 19.0,
+   "ub_app": 19,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -13073,11 +13066,10 @@
    "nbu2026_ub": 15.0,
    "nbu2026_estado": "vigente",
    "origen": "Excel · hoja «Cambios aplicados»",
-   "alerta": {
+   "cruce_aceptado": {
     "motivo": "El código 2026 663375 «CARBOXIHEMOGLOBINA» ya es el equivalente de U64663375 «CARBOXIHEMOGLOBINA». Esta práctica quedaría facturada con la determinación de la otra.",
-    "candidato": null,
     "ub_conservada": 15.0,
-    "ub_anterior": 5.0
+    "fecha": "9/12/2026"
    }
   },
   "64667965": {
@@ -13091,7 +13083,7 @@
   },
   "64667973": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667973",
    "nbu2026_det": "p53 Ac.",
    "nbu2026_ub": null,
@@ -13100,7 +13092,7 @@
   },
   "64667982": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "667982",
    "nbu2026_det": "p53 mutante",
    "nbu2026_ub": null,
@@ -13370,7 +13362,7 @@
   },
   "64668204": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "668204",
    "nbu2026_det": "PAROTIDITIS, Ac. solubles",
    "nbu2026_ub": null,
@@ -13379,7 +13371,7 @@
   },
   "64668212": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "668212",
    "nbu2026_det": "PAROTIDITIS, Ag.",
    "nbu2026_ub": null,
@@ -13388,7 +13380,7 @@
   },
   "64668221": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "668221",
    "nbu2026_det": "PAROTIDITIS, Ag. en LCR",
    "nbu2026_ub": null,
@@ -13406,7 +13398,7 @@
   },
   "64668255": {
    "ub": 700,
-   "ub_app": 700.0,
+   "ub_app": 700,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -13457,11 +13449,10 @@
    "nbu2026_ub": 200.0,
    "nbu2026_estado": "vigente",
    "origen": "Equivalencia ya curada en la app",
-   "alerta": {
+   "cruce_aceptado": {
     "motivo": "El nombre del Único y la determinación 2026 668306 «PERFIL MINERAL - en orina» no comparten ningún término: el cruce es por número, no por práctica.",
-    "candidato": null,
     "ub_conservada": 200.0,
-    "ub_anterior": 200.0
+    "fecha": "9/12/2026"
    }
   },
   "64668323": {
@@ -13520,7 +13511,7 @@
   },
   "64668358": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -13619,7 +13610,7 @@
   },
   "64668418": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "668418",
    "nbu2026_det": "PM-1, Ac. Anti-",
    "nbu2026_ub": null,
@@ -13664,7 +13655,7 @@
   },
   "64668452": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -13691,7 +13682,7 @@
   },
   "64668469": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "668469",
    "nbu2026_det": "POLIQUISTOSIS RENAL - PCR",
    "nbu2026_ub": null,
@@ -13763,7 +13754,7 @@
   },
   "64668537": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "668537",
    "nbu2026_det": "POTASIO - eritrocitario",
    "nbu2026_ub": null,
@@ -13790,7 +13781,7 @@
   },
   "64668571": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "668571",
    "nbu2026_det": "PROINSULINA - plasmática",
    "nbu2026_ub": null,
@@ -13871,7 +13862,7 @@
   },
   "64668657": {
    "ub": 24,
-   "ub_app": 24.0,
+   "ub_app": 24,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -13889,7 +13880,7 @@
   },
   "64668674": {
    "ub": 32,
-   "ub_app": 32.0,
+   "ub_app": 32,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -13979,7 +13970,7 @@
   },
   "64668759": {
    "ub": 13,
-   "ub_app": 13.0,
+   "ub_app": 13,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -13997,7 +13988,7 @@
   },
   "64668776": {
    "ub": 8,
-   "ub_app": 8.0,
+   "ub_app": 8,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14042,7 +14033,7 @@
   },
   "64668811": {
    "ub": 48,
-   "ub_app": 48.0,
+   "ub_app": 48,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14087,7 +14078,7 @@
   },
   "64668845": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "668845",
    "nbu2026_det": "RETINA, Ac. Anti-",
    "nbu2026_ub": null,
@@ -14159,7 +14150,7 @@
   },
   "64668888": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "668888",
    "nbu2026_det": "RNA, Ac. Anti-",
    "nbu2026_ub": null,
@@ -14186,7 +14177,7 @@
   },
   "64668922": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14240,7 +14231,7 @@
   },
   "64668964": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "668964",
    "nbu2026_det": "SALIVA, Ex. Físico-Químico",
    "nbu2026_ub": null,
@@ -14357,7 +14348,7 @@
   },
   "64669054": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669054",
    "nbu2026_det": "SIFILIS (ELISA)",
    "nbu2026_ub": null,
@@ -14366,7 +14357,7 @@
   },
   "64669055": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669055",
    "nbu2026_det": "SIFILIS (ELISA RECOMBINANTE)",
    "nbu2026_ub": null,
@@ -14420,7 +14411,7 @@
   },
   "64669105": {
    "ub": 70,
-   "ub_app": 70.0,
+   "ub_app": 70,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14507,16 +14498,15 @@
    "nbu2026_ub": 90.0,
    "nbu2026_estado": "vigente",
    "origen": "Equivalencia ya curada en la app",
-   "alerta": {
+   "cruce_aceptado": {
     "motivo": "El nombre del Único y la determinación 2026 669170 «STREPTOCOCCUS PNEUMONIAE - PCR» no comparten ningún término: el cruce es por número, no por práctica.",
-    "candidato": null,
     "ub_conservada": 90.0,
-    "ub_anterior": 90.0
+    "fecha": "9/12/2026"
    }
   },
   "64669178": {
    "ub": 108,
-   "ub_app": 108.0,
+   "ub_app": 108,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14534,7 +14524,7 @@
   },
   "64669187": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669187",
    "nbu2026_det": "SUBUNIDAD Alfa HIPOFISIARIA",
    "nbu2026_ub": null,
@@ -14543,7 +14533,7 @@
   },
   "64669195": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669195",
    "nbu2026_det": "SUCCINIL ACETONA - urinaria",
    "nbu2026_ub": null,
@@ -14570,7 +14560,7 @@
   },
   "64669221": {
    "ub": 2,
-   "ub_app": 2.0,
+   "ub_app": 2,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14579,7 +14569,7 @@
   },
   "64669229": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669229",
    "nbu2026_det": "SULFAHEMOGLOBINA POR COOXIMETRIA",
    "nbu2026_ub": null,
@@ -14615,7 +14605,7 @@
   },
   "64669264": {
    "ub": 10,
-   "ub_app": 10.0,
+   "ub_app": 10,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14633,7 +14623,7 @@
   },
   "64669281": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669281",
    "nbu2026_det": "TALASEMIAS, Beta-Mutaciones",
    "nbu2026_ub": null,
@@ -14642,7 +14632,7 @@
   },
   "64669289": {
    "ub": 15,
-   "ub_app": 15.0,
+   "ub_app": 15,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14651,7 +14641,7 @@
   },
   "64669293": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669293",
    "nbu2026_det": "TALIO - pelo",
    "nbu2026_ub": null,
@@ -14705,7 +14695,7 @@
   },
   "64669315": {
    "ub": 24,
-   "ub_app": 24.0,
+   "ub_app": 24,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14777,7 +14767,7 @@
   },
   "64669400": {
    "ub": 12,
-   "ub_app": 12.0,
+   "ub_app": 12,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14840,7 +14830,7 @@
   },
   "64669486": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669486",
    "nbu2026_det": "TITULACIÓN de ANTICUERPO VIII (Met..Biol.)",
    "nbu2026_ub": 0.0,
@@ -14858,7 +14848,7 @@
   },
   "64669494": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669494",
    "nbu2026_det": "TOXINA BOTULÍNICA, Ac.",
    "nbu2026_ub": null,
@@ -14903,7 +14893,7 @@
   },
   "64669537": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14921,7 +14911,7 @@
   },
   "64669546": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14930,7 +14920,7 @@
   },
   "64669554": {
    "ub": 20,
-   "ub_app": 20.0,
+   "ub_app": 20,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14948,7 +14938,7 @@
   },
   "64669563": {
    "ub": 60,
-   "ub_app": 60.0,
+   "ub_app": 60,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -14957,7 +14947,7 @@
   },
   "64669565": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669565",
    "nbu2026_det": "TOXOPLASMA GONDII, Ac. IgA ISAGA Anti-",
    "nbu2026_ub": null,
@@ -14984,7 +14974,7 @@
   },
   "64669597": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669597",
    "nbu2026_det": "t-PA INMUNOLÓGICO",
    "nbu2026_ub": null,
@@ -15002,7 +14992,7 @@
   },
   "64669614": {
    "ub": 122,
-   "ub_app": 122.0,
+   "ub_app": 122,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -15062,11 +15052,10 @@
    "nbu2026_ub": 262.0,
    "nbu2026_estado": "vigente",
    "origen": "Excel · hoja «Cambios aplicados»",
-   "alerta": {
+   "cruce_aceptado": {
     "motivo": "El código 2026 669637 «TRANSLOCACIÓN, varias - cualitativa (c/u)» ya es el equivalente de U64669605 «TRANSLOCACIÓN 14;18». Esta práctica quedaría facturada con la determinación de la otra.",
-    "candidato": null,
     "ub_conservada": 262.0,
-    "ub_anterior": null
+    "fecha": "9/12/2026"
    }
   },
   "64669639": {
@@ -15077,11 +15066,10 @@
    "nbu2026_ub": 262.0,
    "nbu2026_estado": "vigente",
    "origen": "Excel · hoja «Cambios aplicados»",
-   "alerta": {
+   "cruce_aceptado": {
     "motivo": "El código 2026 669637 «TRANSLOCACIÓN, varias - cualitativa (c/u)» ya es el equivalente de U64669605 «TRANSLOCACIÓN 14;18». Esta práctica quedaría facturada con la determinación de la otra.",
-    "candidato": null,
     "ub_conservada": 262.0,
-    "ub_anterior": null
+    "fecha": "9/12/2026"
    }
   },
   "64669640": {
@@ -15149,7 +15137,7 @@
   },
   "64669653": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669653",
    "nbu2026_det": "TRICHOMONAS, Cultivo para-",
    "nbu2026_ub": null,
@@ -15185,7 +15173,7 @@
   },
   "64669682": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669682",
    "nbu2026_det": "TRIPSINA, Ac. Anti-",
    "nbu2026_ub": null,
@@ -15284,7 +15272,7 @@
   },
   "64669780": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669780",
    "nbu2026_det": "VACUNA LINFOCITARIA",
    "nbu2026_ub": null,
@@ -15293,7 +15281,7 @@
   },
   "64669785": {
    "ub": 48,
-   "ub_app": 48.0,
+   "ub_app": 48,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -15302,7 +15290,7 @@
   },
   "64669787": {
    "ub": 6,
-   "ub_app": 6.0,
+   "ub_app": 6,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -15311,7 +15299,7 @@
   },
   "64669802": {
    "ub": 90,
-   "ub_app": 90.0,
+   "ub_app": 90,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -15338,7 +15326,7 @@
   },
   "64669845": {
    "ub": 10,
-   "ub_app": 10.0,
+   "ub_app": 10,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -15383,7 +15371,7 @@
   },
   "64669863": {
    "ub": 30,
-   "ub_app": 30.0,
+   "ub_app": 30,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -15392,7 +15380,7 @@
   },
   "64669870": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669870",
    "nbu2026_det": "VISCOSIDAD PLASMÁTICA",
    "nbu2026_ub": null,
@@ -15473,7 +15461,7 @@
   },
   "64669947": {
    "ub": 0,
-   "ub_app": 0.0,
+   "ub_app": 0,
    "nbu2026": "669947",
    "nbu2026_det": "YERSINIA ENTEROCOLITICA, CULTIVO",
    "nbu2026_ub": null,
@@ -15482,7 +15470,7 @@
   },
   "64669956": {
    "ub": 35,
-   "ub_app": 35.0,
+   "ub_app": 35,
    "nbu2026": null,
    "nbu2026_det": null,
    "nbu2026_ub": null,
@@ -20465,94 +20453,6 @@
  ],
  "alertas_de_cruce": [
   {
-   "unico": "64667879",
-   "practica": "OPIACEOS",
-   "nbu2026": "661050",
-   "det": "DROGAS de ABUSO screening (x cada analito - ver Norma)",
-   "de": 14.4,
-   "a": 15.0,
-   "motivo": "El código 2026 661050 «DROGAS de ABUSO screening (x cada analito - ver Norma)» ya es el equivalente de U61661050 «Drogas de abuso screening». Esta práctica quedaría facturada con la determinación de la otra.",
-   "candidato": "667882 OPIACEOS, confirmatorio. (U.B. 120.0)",
-   "mueve_valor": true
-  },
-  {
-   "unico": "64667956",
-   "practica": "OXIHEMOGLOBINA",
-   "nbu2026": "663375",
-   "det": "CARBOXIHEMOGLOBINA",
-   "de": 5.0,
-   "a": 15.0,
-   "motivo": "El código 2026 663375 «CARBOXIHEMOGLOBINA» ya es el equivalente de U64663375 «CARBOXIHEMOGLOBINA». Esta práctica quedaría facturada con la determinación de la otra.",
-   "candidato": null,
-   "mueve_valor": true
-  },
-  {
-   "unico": "64669638",
-   "practica": "TRASLOCACION t (8;21) - AML 1/ETO",
-   "nbu2026": "669637",
-   "det": "TRANSLOCACIÓN, varias - cualitativa (c/u)",
-   "de": null,
-   "a": 262.0,
-   "motivo": "El código 2026 669637 «TRANSLOCACIÓN, varias - cualitativa (c/u)» ya es el equivalente de U64669605 «TRANSLOCACIÓN 14;18». Esta práctica quedaría facturada con la determinación de la otra.",
-   "candidato": null,
-   "mueve_valor": true
-  },
-  {
-   "unico": "64669639",
-   "practica": "TRASLOCACION TEL /AML t(12;21)",
-   "nbu2026": "669637",
-   "det": "TRANSLOCACIÓN, varias - cualitativa (c/u)",
-   "de": null,
-   "a": 262.0,
-   "motivo": "El código 2026 669637 «TRANSLOCACIÓN, varias - cualitativa (c/u)» ya es el equivalente de U64669605 «TRANSLOCACIÓN 14;18». Esta práctica quedaría facturada con la determinación de la otra.",
-   "candidato": null,
-   "mueve_valor": true
-  },
-  {
-   "unico": "64662743",
-   "practica": "ANTIMICOGRAMA LEVADURAS, CIM 1 droga",
-   "nbu2026": "662743",
-   "det": "ANTIGENOS VIRALES - PANEL de DIARREICOS - PCR",
-   "de": 150.0,
-   "a": 150.0,
-   "motivo": "El nombre del Único y la determinación 2026 662743 «ANTIGENOS VIRALES - PANEL de DIARREICOS - PCR» no comparten ningún término: el cruce es por número, no por práctica.",
-   "candidato": "662769 ANTIMICOGRAMA LEVADURAS, screening (U.B. 40.0)",
-   "mueve_valor": false
-  },
-  {
-   "unico": "64665127",
-   "practica": "FAMGUR",
-   "nbu2026": "665127",
-   "det": "FAMPHUR (FAMFUR)",
-   "de": 60.0,
-   "a": 60.0,
-   "motivo": "El nombre del Único y la determinación 2026 665127 «FAMPHUR (FAMFUR)» no comparten ningún término: el cruce es por número, no por práctica.",
-   "candidato": null,
-   "mueve_valor": false
-  },
-  {
-   "unico": "64665649",
-   "practica": "GLOMÉRULO, Ac. Ant",
-   "nbu2026": "665649",
-   "det": "GLUCOCEREBROSIDASA",
-   "de": 140.0,
-   "a": 140.0,
-   "motivo": "El nombre del Único y la determinación 2026 665649 «GLUCOCEREBROSIDASA» no comparten ningún término: el cruce es por número, no por práctica.",
-   "candidato": null,
-   "mueve_valor": false
-  },
-  {
-   "unico": "64665657",
-   "practica": "GLUCAGÓN, Plasmático",
-   "nbu2026": "665657",
-   "det": "GLUTAMATO, Ac. IgG RECEPTOR (NMDA Ac. IgG)",
-   "de": 50.0,
-   "a": 50,
-   "motivo": "El nombre del Único y la determinación 2026 665657 «GLUTAMATO, Ac. IgG RECEPTOR (NMDA Ac. IgG)» no comparten ningún término: el cruce es por número, no por práctica.",
-   "candidato": "660411 GLUCAGON. (U.B. None)",
-   "mueve_valor": false
-  },
-  {
    "unico": "64667170",
    "practica": "LINFOCITOST totales",
    "nbu2026": "667170",
@@ -20562,50 +20462,116 @@
    "motivo": "El nombre del Único y la determinación 2026 667170 «LIPASA - urinaria (Lipasuria)» no comparten ningún término: el cruce es por número, no por práctica.",
    "candidato": null,
    "mueve_valor": false
+  }
+ ],
+ "cruces_aceptados": [
+  {
+   "unico": "64662743",
+   "practica": "ANTIMICOGRAMA LEVADURAS, CIM 1 droga",
+   "nbu2026": "662743",
+   "det": "ANTIGENOS VIRALES - PANEL de DIARREICOS - PCR",
+   "ub": 150.0,
+   "motivo": "El nombre del Único y la determinación 2026 662743 «ANTIGENOS VIRALES - PANEL de DIARREICOS - PCR» no comparten ningún término: el cruce es por número, no por práctica.",
+   "fecha": "9/12/2026"
+  },
+  {
+   "unico": "64665127",
+   "practica": "FAMGUR",
+   "nbu2026": "665127",
+   "det": "FAMPHUR (FAMFUR)",
+   "ub": 60.0,
+   "motivo": "El nombre del Único y la determinación 2026 665127 «FAMPHUR (FAMFUR)» no comparten ningún término: el cruce es por número, no por práctica.",
+   "fecha": "9/12/2026"
+  },
+  {
+   "unico": "64665649",
+   "practica": "GLOMÉRULO, Ac. Ant",
+   "nbu2026": "665649",
+   "det": "GLUCOCEREBROSIDASA",
+   "ub": 140.0,
+   "motivo": "El nombre del Único y la determinación 2026 665649 «GLUCOCEREBROSIDASA» no comparten ningún término: el cruce es por número, no por práctica.",
+   "fecha": "9/12/2026"
+  },
+  {
+   "unico": "64665657",
+   "practica": "GLUCAGÓN, Plasmático",
+   "nbu2026": "665657",
+   "det": "GLUTAMATO, Ac. IgG RECEPTOR (NMDA Ac. IgG)",
+   "ub": 50,
+   "motivo": "El nombre del Único y la determinación 2026 665657 «GLUTAMATO, Ac. IgG RECEPTOR (NMDA Ac. IgG)» no comparten ningún término: el cruce es por número, no por práctica.",
+   "fecha": "9/12/2026"
   },
   {
    "unico": "64667614",
    "practica": "MPO, Citometría Flujo",
    "nbu2026": "667614",
    "det": "MUCOSA GÁSTRICA, Ac. Anti- (IFI)",
-   "de": 19.0,
-   "a": 19.0,
+   "ub": 19.0,
    "motivo": "El código 2026 667614 «MUCOSA GÁSTRICA, Ac. Anti- (IFI)» ya es el equivalente de U64667623 «MUCOSA GÁSTRICA, Ac. Anti». Esta práctica quedaría facturada con la determinación de la otra.",
-   "candidato": null,
-   "mueve_valor": false
+   "fecha": "9/12/2026"
   },
   {
    "unico": "64667626",
    "practica": "MULTIRRESISTENCIA, VIGILANCIA DE BACTERIAS RESIST",
    "nbu2026": "667626",
    "det": "MUSCULATURA ESPINOBULBAR, ATROFIA DE (SBMA)",
-   "de": 26.0,
-   "a": 26,
+   "ub": 26,
    "motivo": "El nombre del Único y la determinación 2026 667626 «MUSCULATURA ESPINOBULBAR, ATROFIA DE (SBMA)» no comparten ningún término: el cruce es por número, no por práctica.",
-   "candidato": "660684 MULTIRRESISTENCIA, VIGILANCIA DE BACTERIAS RESISTENTES (U.B. 26.0)",
-   "mueve_valor": false
+   "fecha": "9/12/2026"
+  },
+  {
+   "unico": "64667879",
+   "practica": "OPIACEOS",
+   "nbu2026": "661050",
+   "det": "DROGAS de ABUSO screening (x cada analito - ver Norma)",
+   "ub": 15.0,
+   "motivo": "El código 2026 661050 «DROGAS de ABUSO screening (x cada analito - ver Norma)» ya es el equivalente de U61661050 «Drogas de abuso screening». Esta práctica quedaría facturada con la determinación de la otra.",
+   "fecha": "9/12/2026"
+  },
+  {
+   "unico": "64667956",
+   "practica": "OXIHEMOGLOBINA",
+   "nbu2026": "663375",
+   "det": "CARBOXIHEMOGLOBINA",
+   "ub": 15.0,
+   "motivo": "El código 2026 663375 «CARBOXIHEMOGLOBINA» ya es el equivalente de U64663375 «CARBOXIHEMOGLOBINA». Esta práctica quedaría facturada con la determinación de la otra.",
+   "fecha": "9/12/2026"
   },
   {
    "unico": "64668306",
    "practica": "PERFIL METABÓLICO MÍNIMO EN ORINA",
    "nbu2026": "668306",
    "det": "PERFIL MINERAL - en orina",
-   "de": 200.0,
-   "a": 200.0,
+   "ub": 200.0,
    "motivo": "El nombre del Único y la determinación 2026 668306 «PERFIL MINERAL - en orina» no comparten ningún término: el cruce es por número, no por práctica.",
-   "candidato": null,
-   "mueve_valor": false
+   "fecha": "9/12/2026"
   },
   {
    "unico": "64669170",
    "practica": "STRESS OXIDATIVO PERFIL BÁSICO",
    "nbu2026": "669170",
    "det": "STREPTOCOCCUS PNEUMONIAE - PCR",
-   "de": 90.0,
-   "a": 90.0,
+   "ub": 90.0,
    "motivo": "El nombre del Único y la determinación 2026 669170 «STREPTOCOCCUS PNEUMONIAE - PCR» no comparten ningún término: el cruce es por número, no por práctica.",
-   "candidato": null,
-   "mueve_valor": false
+   "fecha": "9/12/2026"
+  },
+  {
+   "unico": "64669638",
+   "practica": "TRASLOCACION t (8;21) - AML 1/ETO",
+   "nbu2026": "669637",
+   "det": "TRANSLOCACIÓN, varias - cualitativa (c/u)",
+   "ub": 262.0,
+   "motivo": "El código 2026 669637 «TRANSLOCACIÓN, varias - cualitativa (c/u)» ya es el equivalente de U64669605 «TRANSLOCACIÓN 14;18». Esta práctica quedaría facturada con la determinación de la otra.",
+   "fecha": "9/12/2026"
+  },
+  {
+   "unico": "64669639",
+   "practica": "TRASLOCACION TEL /AML t(12;21)",
+   "nbu2026": "669637",
+   "det": "TRANSLOCACIÓN, varias - cualitativa (c/u)",
+   "ub": 262.0,
+   "motivo": "El código 2026 669637 «TRANSLOCACIÓN, varias - cualitativa (c/u)» ya es el equivalente de U64669605 «TRANSLOCACIÓN 14;18». Esta práctica quedaría facturada con la determinación de la otra.",
+   "fecha": "9/12/2026"
   }
  ]
 }

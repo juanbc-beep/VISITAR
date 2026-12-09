@@ -185,6 +185,31 @@ def _misma(a, b):
     return False
 
 
+# Los cruces que el usuario revisó en el libro de resultado y dio por aceptados
+# (9/12/2026). Se anota el destino que aceptó, no sólo el código: si mañana la
+# equivalencia se mueve a otro número, el cruce ya no es el que él miró y la alerta
+# tiene que volver. La aceptación saca la marca, no la historia: la ficha sigue
+# diciendo que el nombre del Único y la determinación 2026 no coinciden y que eso
+# quedó revisado, porque el facturista que lo vea mañana merece la misma
+# advertencia que tuvo él, con la respuesta al lado.
+#
+# ⚠️ No lleva justificación técnica inventada: él dijo que las acepta, no por qué.
+ALERTAS_ACEPTADAS = {
+    "64662743": "662743",   # Antimicograma levaduras CIM 1 droga
+    "64665127": "665127",   # Famgur
+    "64665649": "665649",   # Glomérulo, Ac. Anti-
+    "64665657": "665657",   # Glucagón plasmático
+    "64667614": "667614",   # MPO, citometría de flujo
+    "64667626": "667626",   # Multirresistencia, vigilancia de bacterias
+    "64667879": "661050",   # Opiáceos
+    "64667956": "663375",   # Oxihemoglobina
+    "64668306": "668306",   # Perfil metabólico mínimo en orina
+    "64669170": "669170",   # Stress oxidativo perfil básico
+    "64669638": "669637",   # Traslocación t(8;21) AML1/ETO
+    "64669639": "669637",   # Traslocación TEL/AML t(12;21)
+}
+
+
 def marcar_alertas(codigos, nombres, practicas):
     """Anota «alerta» en los códigos cuyo cruce con el 2026 no se sostiene."""
     por_destino = {}
@@ -234,6 +259,11 @@ def marcar_alertas(codigos, nombres, practicas):
         pt, kk, qq = max(((_puntaje(q), k, q) for k, q in practicas.items()),
                          key=lambda t: (t[0], -abs(int(t[1]) - int(nb))))
         cand = "%s %s (U.B. %s)" % (kk, qq["determinacion"], qq["ub"]) if pt else None
+        if ALERTAS_ACEPTADAS.get(c) == nb:
+            # Revisado y aceptado: sin marca, pero la observación queda escrita.
+            v["cruce_aceptado"] = {"motivo": motivo, "ub_conservada": v["ub"],
+                                   "fecha": "9/12/2026"}
+            continue
         v["alerta"] = {"motivo": motivo, "candidato": cand,
                        "ub_conservada": v["ub"], "ub_anterior": v["ub_app"]}
         alertas.append({"unico": c, "practica": nombres.get(c), "nbu2026": nb,
@@ -358,6 +388,11 @@ def main():
 
     nombres = {c: (rec.get("nombre") or "") for c, rec in unico.items()}
     alertas = marcar_alertas(codigos, nombres, pdf)
+    aceptados = [{"unico": c, "practica": nombres.get(c), "nbu2026": v["nbu2026"],
+                  "det": (pdf.get(v["nbu2026"]) or {}).get("determinacion"),
+                  "ub": v["ub"], "motivo": v["cruce_aceptado"]["motivo"],
+                  "fecha": v["cruce_aceptado"]["fecha"]}
+                 for c, v in sorted(codigos.items()) if v.get("cruce_aceptado")]
 
     json.dump({"rotulo": "U.B. 2026 del Nomenclador Único de laboratorio",
                "fuente": "NBU — Versión 2012 · Actualización 2026 (CUBRA), cruzado con el "
@@ -369,11 +404,13 @@ def main():
                "cambios_de_valor": cambios_valor,
                "cambios_de_equivalencia": cambios_codigo,
                "pendientes": pendientes,
-               "alertas_de_cruce": alertas},
+               "alertas_de_cruce": alertas,
+               "cruces_aceptados": aceptados},
               open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{OUT}: {len(codigos)} códigos · {len(cambios_valor)} cambian de U.B. · "
           f"{len(cambios_codigo)} cambian de equivalencia · {len(pendientes)} pendientes · "
-          f"{len(alertas)} alertas de cruce ({sum(1 for a in alertas if a['mueve_valor'])} mueven valor)",
+          f"{len(alertas)} alertas de cruce ({sum(1 for a in alertas if a['mueve_valor'])} mueven valor) · "
+          f"{len(aceptados)} cruces revisados y aceptados",
           file=sys.stderr)
 
 

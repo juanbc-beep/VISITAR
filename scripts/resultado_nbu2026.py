@@ -93,6 +93,8 @@ f = bloque(f, "  NOMENCLADOR ÚNICO (laboratorio)", [
     ("Equivalencias reapuntadas", res["unico_cambian_equivalencia"],
      "ahora apuntan al código 2026 que corresponde, no al número heredado"),
     ("⚑ Cruces a revisar", res["unico_alertas"], "hoja «Cruces a revisar» — necesitan tu decisión"),
+    ("✓ Cruces revisados y aceptados", res.get("unico_cruces_aceptados", 0),
+     "los diste por buenos: sin marca, pero la observación queda escrita en la ficha"),
     ("Pendientes de criterio", res["unico_pendientes"], "sin tocar: conservan su U.B. y su equivalencia"),
 ])
 bloque(f, "  LA REGLA DE VALOR QUE SE APLICÓ", [
@@ -164,6 +166,27 @@ for i in range(len(filas)):
         ws.cell(row=hr + 1 + i, column=col).alignment = Alignment(vertical='top', wrap_text=True)
     ws.row_dimensions[hr + 1 + i].height = 46
     ws.cell(row=hr + 1 + i, column=10).fill = F(SOFT)
+
+# ===================== 5b. Cruces revisados y aceptados =====================
+# No se borran de la vista: que un cruce raro haya sido aceptado es un dato de
+# auditoría, y el que lo revise el año que viene tiene que poder ver cuál fue y
+# cuándo se decidió, sin volver a abrir la discusión.
+filas = [[x["unico"], x.get("practica"), x.get("nbu2026"), x.get("det"), f2(x.get("ub")),
+          x.get("fecha"), x.get("motivo")]
+         for x in OV.get("unico_cruces_aceptados", [])]
+if filas:
+    ws, hr = hoja(wb, "✓ Cruces aceptados",
+                  ["Código Único", "Práctica", "Apunta al NBU", "Que es…", "U.B.",
+                   "Aceptado el", "Lo que se había observado"], filas,
+                  "Los cruces que revisaste y diste por buenos",
+                  "%d de %d. Ya no llevan marca ⚑ ni salen en el filtro, pero la ficha sigue "
+                  "diciendo qué se había observado y que quedó confirmado." % (len(filas), len(U)),
+                  [13, 36, 13, 36, 10, 12, 78])
+    banda(ws, hr, len(filas), 7)
+    for i in range(len(filas)):
+        c = ws.cell(row=hr + 1 + i, column=7)
+        c.alignment = Alignment(vertical='top', wrap_text=True)
+        ws.row_dimensions[hr + 1 + i].height = 42
 
 # ===================== 6. Pendientes =====================
 filas = [[x["unico"], x.get("practica"), x.get("motivo") or x.get("nota") or "", ""]

@@ -112,6 +112,7 @@ def main():
         "unico_cambian_equivalencia": len(uni["cambios_de_equivalencia"]),
         "unico_pendientes": len(uni["pendientes"]),
         "unico_alertas": len(uni.get("alertas_de_cruce", [])),
+        "unico_cruces_aceptados": len(uni.get("cruces_aceptados", [])),
         "sinonimias": sum(len(v) for v in sin.values()),
         "abreviaturas": sum(len(v) for v in abrev.values()),
         "normativa": len(anexos["normativa"]),
@@ -128,6 +129,7 @@ def main():
                "unico_cambios_de_equivalencia": uni["cambios_de_equivalencia"],
                "unico_pendientes": uni["pendientes"],
                "unico_alertas": uni.get("alertas_de_cruce", []),
+               "unico_cruces_aceptados": uni.get("cruces_aceptados", []),
                "normativa": anexos["normativa"]},
               open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for k, v in resumen.items():

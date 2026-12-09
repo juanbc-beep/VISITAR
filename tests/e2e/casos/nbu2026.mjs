@@ -66,12 +66,25 @@ async function main() {
       o['Estado en el NBU 2026'] = false;
       localStorage.setItem('nbu-secs', JSON.stringify(o));
     });
-    await abrir('U64662743');
+    await abrir('U64667170');
     const aviso = page.locator('#drawer .e26-aviso');
     afirmar(await aviso.count() > 0, 'el cruce a revisar tiene que estar en la ficha');
     afirmar(await aviso.first().isVisible(),
       'un aviso de cruce abre la sección aunque esté plegada en las preferencias');
     afirmar(/Revisar el cruce/i.test((await aviso.first().textContent())), 'y decir que hay que revisar el cruce');
+
+    // Un cruce que el usuario ya aceptó: sin marca de alerta, pero la observación
+    // escrita. Borrarla dejaría la ficha afirmando una equivalencia rara sin decir
+    // nunca que se había dudado de ella.
+    await abrir('U64662743');
+    afirmar(await page.locator('#drawer .e26-aviso').count() === 0,
+      'un cruce aceptado no puede seguir mostrando el aviso de revisar');
+    const ok = page.locator('#drawer .e26-ok');
+    afirmar(await ok.count() > 0, 'el cruce aceptado tiene que dejar constancia en la ficha');
+    const okTxt = (await ok.first().textContent()).replace(/\s+/g, ' ');
+    afirmar(/revisado y aceptado/i.test(okTxt), `esperaba la constancia, vino: ${okTxt}`);
+    afirmar(/no comparten ningún término/i.test(okTxt),
+      `la constancia tiene que seguir diciendo qué se había observado, vino: ${okTxt}`);
 
     afirmar(csp.length === 0, 'sin violaciones de CSP: ' + csp.join(' | '));
     afirmar(errores.length === 0, 'sin errores de JS: ' + errores.join(' | '));
@@ -111,7 +124,7 @@ async function main() {
     for (const f of ['renum2026', 'nuevo2026']) {
       afirmar(await contar(f) > 0, `el filtro «${f}» no devolvió ninguna práctica en el NBU`);
     }
-    /* Las 13 alertas de cruce son del Único: el listado arranca en Laboratorio (NBU) y ahí
+    /* La alerta de cruce que queda es del Único: el listado arranca en Laboratorio (NBU) y ahí
        el filtro daría cero con razón. Se cambia de nomenclador, que es lo que haría quien
        las va a revisar. */
     await page.click('.modebtn[data-mode="UNICO"]');

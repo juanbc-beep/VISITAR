@@ -34,7 +34,7 @@
      alojamiento. -->
 <meta http-equiv="Content-Security-Policy" content="
   default-src 'self';
-  script-src 'self' 'sha256-MXq2q5t2rrJvd00GMwTNlFpKjlTqi7XRxh3rt8KhP2E=' 'sha256-BM86PXUZpwaeT/Anw+GFvkrNHO+QLxIddmHnjoGeEAs=' 'sha256-xpih3DSjfYEBoj48aDyXYauUPQ13AdlaJUAb2qwwkdA=';
+  script-src 'self' 'sha256-MXq2q5t2rrJvd00GMwTNlFpKjlTqi7XRxh3rt8KhP2E=' 'sha256-BM86PXUZpwaeT/Anw+GFvkrNHO+QLxIddmHnjoGeEAs=' 'sha256-xrTk5X5ny6Vg2KUjTysKrTbHtZaDQzhmT5Suj/bfXJU=';
   style-src 'self' 'unsafe-inline';
   img-src 'self' data: blob:;
   font-src 'self' data:;
@@ -1097,6 +1097,13 @@ aside{position:sticky;top:128px;display:flex;flex-direction:column;gap:16px;max-
 .e26-aviso{flex-basis:100%;font-size:13px;line-height:1.5;color:var(--ink-2);background:var(--urg-soft);
   border:1px solid color-mix(in srgb,var(--urg) 32%,transparent);border-left:3px solid var(--urg);border-radius:8px;padding:10px 13px}
 .e26-aviso b{color:var(--urg)}
+/* Un cruce que el usuario ya revisó no es una alerta, pero tampoco se borra: la
+   observación queda escrita en verde y sin fuerza para abrir la sección. Quien lo
+   audite mañana ve la advertencia y la respuesta juntas, no la advertencia tapada. */
+.e26-ok{flex-basis:100%;font-size:12.5px;line-height:1.5;color:var(--ink-2);background:var(--inc-soft);
+  border:1px solid color-mix(in srgb,var(--inc) 26%,transparent);border-left:3px solid var(--inc);
+  border-radius:8px;padding:9px 12px}
+.e26-ok b{color:var(--inc)}
 /* La auditoría de autorizaciones contesta otra pregunta que la de facturación
    —si corresponde hacerla, no cuánto se cobra— así que se lee aparte y en otro color. */
 .audit.aut li{background:var(--norma-soft);border-left-color:var(--norma)}
@@ -2836,6 +2843,12 @@ function bloque2026(c){
     avisos+='<div class="e26-aviso"><b>Revisar el cruce.</b> '+linkCodes(esc(a.motivo))
       +(a.candidato?' Candidato del NBU 2026: <b>'+linkCodes(esc(a.candidato))+'</b>.':'')
       +' Hasta confirmarlo se liquida con <b>'+esc(String(a.ub_conservada))+'</b> U.B.</div>';
+  }
+  else if(c.cruce_aceptado_2026){
+    const k=c.cruce_aceptado_2026;
+    avisos+='<div class="e26-ok"><b>✓ Cruce revisado y aceptado'+(k.fecha?' ('+esc(k.fecha)+')':'')
+      +'.</b> '+linkCodes(esc(k.motivo))+' La equivalencia quedó confirmada: se liquida con <b>'
+      +esc(String(k.ub_conservada))+'</b> U.B. y no hace falta volver a verificarla.</div>';
   }
   return '<div class="sec"><div class="slabel">Estado en el NBU 2026</div>'
     +'<div class="e26 v-'+est+'"><span class="e26-chip">'+esc(EST26_CHIP[est]||est)+'</span>'
