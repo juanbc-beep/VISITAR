@@ -30,6 +30,12 @@ OUT = sys.argv[2] if len(sys.argv) > 2 else "data/nbu_2026.json"
 TRAMOS = [("P.M.O. Y PRÁCTICAS ESPECIALES", "  REFERENCIAS", "vigente"),
           ("  PRÁCTICAS EN DESUSO",         "  REFERENCIAS", "desuso")]
 
+# pdftotext devuelve las ligaduras tipográficas del PDF tal cual («notiﬁcación»,
+# «conﬁrmatorio»): un solo carácter que no es «fi» y que rompe cualquier
+# búsqueda en la app.
+LIGADURAS = str.maketrans({"\ufb00": "ff", "\ufb01": "fi", "\ufb02": "fl",
+                           "\ufb03": "ffi", "\ufb04": "ffl", "\ufb05": "st", "\ufb06": "st"})
+
 COD  = re.compile(r"^\s*(6[0-9]{5})\b")
 COLA = re.compile(r"\s(?P<flags>(?:[UN]\s+|\(#\)\s+|N\s*\d{4}\s+)*)"
                   r"(?P<ub>\d+(?:[.,]\d+)?|PP)\s+(?P<frec>PMO|PE|GA)\s*$")
@@ -93,14 +99,19 @@ def main():
                     _, l = bl[kk]
                     partes.append((COD.sub("", l[:t.start()], 1) if kk == k else l).strip())
                 ub = t.group("ub")
-                flags = t.group("flags").split()
+                crudo = t.group("flags")
+                # «N 8332» no es la marca N a secas: remite a la norma general
+                # 668332. Se guarda el número para que la ficha pueda enlazarla.
+                refs = [m.group(1) for m in re.finditer(r"N\s*(\d{4})", crudo)]
+                flags = re.sub(r"N\s*\d{4}", " ", crudo).split()
                 filas.append({
                     "codigo": COD.match(l_cod).group(1),
-                    "determinacion": re.sub(r"\s+", " ", " ".join(x for x in partes if x)).strip(),
+                    "determinacion": re.sub(r"\s+", " ", " ".join(x for x in partes if x)).strip().translate(LIGADURAS),
                     "ub": None if ub == "PP" else float(ub.replace(",", ".")),
                     "ub_texto": ub,
                     "urgencia": "U" in flags,
-                    "requiere_norma": any(f.startswith("N") for f in flags),
+                    "requiere_norma": ("N" in flags) or bool(refs),
+                    "ref_nums": refs,
                     "presupuesto": "(#)" in flags,
                     "frecuencia": t.group("frec"),
                     "seccion": sec,

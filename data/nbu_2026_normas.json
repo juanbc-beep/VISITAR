@@ -1,0 +1,2506 @@
+{
+ "rotulo": "NBU — Versión 2012 · Actualización 2026 · CUBRA",
+ "fuente": "Normas específicas e interpretaciones (P.M.O. y P.E., Gestión Administrativa y Prácticas en desuso)",
+ "normas": [
+  {
+   "codigo": "660001",
+   "practica": "ACTO BIOQUÍMICO",
+   "norma": "- Se aplica a todas las prescripciones médicas, y contempla los procedimientos o etapas pre- y post-analíticas. - Comprende la toma de muestra hasta la interpretación y entrega de los resultados con el asesoramiento posterior, en el caso que sea necesario. - Se incluye UN (1) Acto Bioquímico por prescripción médica independientemente de la cantidad de análisis, horarios o fechas indicadas en la misma. - Incluye un (1) material descartable para una sola toma de muestra y/o espécimen.",
+   "interpretacion": "Representa todo lo comprendido en etapas pre- y post analíticas, incorporando en su estructura: 1. Las condiciones y recomendaciones previas a la realización de las prácticas comprendidas en la prescripción médica para la preparación del paciente. 2. Toma y/o recepción de muestra incluyendo en cada caso que corresponda: Punción venosa y arterial o materiales obtenidos de las diferentes cavidades naturales del organismo, así como exudados, trasudados y tejidos superficiales. 3. No incluye el Material Descartable Complementario (Cód. 660264). 4. La Actualización Científica y Capacitación permanente del profesional bioquímico.",
+   "seccion": "PMO/PE",
+   "pagina": 69,
+   "incluye": [],
+   "no_incluye": [
+    "660264"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660005",
+   "practica": "ÁCIDO BASE, Estado Ácido Base (EAB).",
+   "norma": "- El Estado Ácido-Base (EAB), comprende la realización de EAB: C03H.; PC02; EB; PO2 y pH.",
+   "interpretacion": "Incluye códigos: 660109, 660139, 660404, 660716 y 660742.",
+   "seccion": "PMO/PE",
+   "pagina": 69,
+   "incluye": [
+    "660109",
+    "660139",
+    "660404",
+    "660716",
+    "660742"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660036",
+   "practica": "ANTIBIOGRAMA BACILO DE KOCH.",
+   "norma": "- Comprende prueba de siete antibióticos.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 69,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660058",
+   "practica": "ANTITROMBINA FUNCIONAL",
+   "norma": "- Comprende la realización por Método cromogénico.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 70,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660102",
+   "practica": "BACILOSCOPIA DIRECTA Y CULTIVO.",
+   "norma": "- Comprende Baciloscopia directa y cultivo para BAAR por muestra a analizar. - En prescripción médica con solicitud de seriado sin aclarar el número de muestras a analizar, correspondiendo tres (3) muestras de esputo y cinco (5) para orina.",
+   "interpretacion": "Incluye código: 660101 Con la solicitud de seriado en la prescripción médica: se facturará 660102x 3 en el caso de esputos y de 660102x5 cuando el material a analizar es orina.",
+   "seccion": "PMO/PE",
+   "pagina": 70,
+   "incluye": [
+    "660101"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660105",
+   "practica": "BACTERIOLÓGICO, DIRECTO-CULTIVO e IDENTIFICACIÓN del GERMEN.",
+   "norma": "- Comprende el estudio bacteriológico directo y cultivo del material a analizar con la correspondiente tipificación de gérmenes. - Comprende únicamente cultivo de aerobios.",
+   "interpretacion": "Incluye código: 660104. No incluye los códigos: 660035, 660176, 660532.Incluido en el código: 660187, 660468, 660903 y 660931.-",
+   "seccion": "PMO/PE",
+   "pagina": 70,
+   "incluye": [
+    "660104"
+   ],
+   "no_incluye": [
+    "660035",
+    "660176",
+    "660532"
+   ],
+   "incluido_en": [
+    "660187",
+    "660468",
+    "660903",
+    "660931"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660108",
+   "practica": "BENCE- JONES, PROTEINAS de (HPLC / IMF)",
+   "norma": "- Comprende la realización de la práctica por HPLC - Electroforético o IEF.",
+   "interpretacion": "No se contempla la realización de esta práctica con técnica por calentamiento.",
+   "seccion": "PMO/PE",
+   "pagina": 70,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660109",
+   "practica": "BICARBONATO.",
+   "norma": "",
+   "interpretacion": "Incluido en código: 660005.",
+   "seccion": "PMO/PE",
+   "pagina": 70,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660005"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660138",
+   "practica": "CALCULO - urinario.",
+   "norma": "- Comprende realizar Examen Físico (Aspecto, tamaño, peso total, color, forma, consistencia) y el Examen Químico (Oxalato, Fosfatos, Uratos, Carbonatos y Calcio). Por análisis cristalográfico.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 70,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660139",
+   "practica": "CARBÓNICO ANHÍDRIDO – (PCO2)",
+   "norma": "",
+   "interpretacion": "Incluido en código: 660005.",
+   "seccion": "PMO/PE",
+   "pagina": 70,
+   "repetida_en": [
+    130
+   ],
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660005"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660164",
+   "practica": "CITOLOGÍA EXFOLIATIVA - VAGINAL HORMONAL (POR CADA MUESTRA)",
+   "norma": "- Comprende la coloración específica y la observación y recuento porcentual de los diferentes tipos de células exfoliadas del epitelio vaginal, que permite determinar la relación entre estrógenos y progestágenos en el momento del ciclo estudiado.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 70,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660169",
+   "practica": "COAGULACIÓN, TIEMPO DE Y RETRACCIÓN DEL COÁGULO.",
+   "norma": "- Comprende la realización del tiempo de Coagulación y retracción del coágulo. - No incluye Tiempo de Sangría (Ivy)",
+   "interpretacion": "No incluye códigos: 668977.",
+   "seccion": "PMO/PE",
+   "pagina": 71,
+   "incluye": [],
+   "no_incluye": [
+    "668977"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660171",
+   "practica": "COAGULOGRAMA.",
+   "norma": "- Comprende realización de, Recuento de Plaquetas, Tiempo de Protrombina, y Tromboplastina Parcial activado. - No incluye Tiempo de Sangría por método de Ivy.",
+   "interpretacion": "Incluye códigos: 660746, 660771 y 660887. Su facturación anula al Cód. 660475 y los componentes 660409/410/466/470. No incluye código: 668977.",
+   "seccion": "PMO/PE",
+   "pagina": 71,
+   "incluye": [
+    "660746",
+    "660771",
+    "660887"
+   ],
+   "no_incluye": [
+    "668977"
+   ],
+   "incluido_en": [],
+   "anula": [
+    "660409",
+    "660410",
+    "660466",
+    "660470",
+    "660475"
+   ]
+  },
+  {
+   "codigo": "660176",
+   "practica": "COLONIAS, RECUENTO DE.",
+   "norma": "- Comprende Recuento de Colonias en todos los casos que se justifique la cuantificación (Cultivos de materiales provenientes de: orina, catéter - lavado bronqueoalveolar, micológico en materia fecal)",
+   "interpretacion": "Incluido en código: 660911.",
+   "seccion": "PMO/PE",
+   "pagina": 71,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660911"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660183",
+   "practica": "COOMBS DIRECTA MONOESPECÍFICA, PRUEBA DE",
+   "norma": "- Comprende la realización de la prueba con sueros anti-globulina humana monoespecífico.",
+   "interpretacion": "Puede ser usada en la caracterización de anemias hemolíticas autoinmunes y se aplicará el valor de cada suero utilizado.",
+   "seccion": "PMO/PE",
+   "pagina": 71,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660184",
+   "practica": "COOMBS DIRECTA POLIESPECÍFICA, PRUEBA DE",
+   "norma": "- Comprende la realización de la prueba con suero anti-globulina humana poliespecífico.",
+   "interpretacion": "No incluye el código: 660183",
+   "seccion": "PMO/PE",
+   "pagina": 71,
+   "incluye": [],
+   "no_incluye": [
+    "660183"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660186",
+   "practica": "COOMBS INDIRECTA. AGLUTININAS ANTI-Rh",
+   "norma": "- Comprende la Prueba de Coombs cuali y cuantitativa e incluye la detección de anticuerpos contra panel celular.",
+   "interpretacion": "Incluye código: 666898",
+   "seccion": "PMO/PE",
+   "pagina": 71,
+   "incluye": [
+    "666898"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660187",
+   "practica": "COPROCULTIVO.",
+   "norma": "- Comprende el estudio bacteriológico completo de Materia Fecal, (directo, cultivo y tipificación de germen). - No incluye identificación serológica del germen.",
+   "interpretacion": "Incluye los códigos: 660104, 660105. No incluye el código: 660035, 660532.",
+   "seccion": "PMO/PE",
+   "pagina": 71,
+   "incluye": [
+    "660104",
+    "660105"
+   ],
+   "no_incluye": [
+    "660035",
+    "660532"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660193",
+   "practica": "CREATININA, CLEARENCE DE DEPURACIÓN.",
+   "norma": "- Comprende la determinación de Creatinina en sangre y orina con diuresis de 24,00 hs",
+   "interpretacion": "Incluye el código: 660192.",
+   "seccion": "PMO/PE",
+   "pagina": 72,
+   "incluye": [
+    "660192"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660244",
+   "practica": "CHAGAS, PARASITEMIA.",
+   "norma": "- Comprende uno de los métodos de: gota gruesa, gota fresca, de Strout y de Micro hematocrito.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 72,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660245",
+   "practica": "CHAGAS, SEROLOGÍA - CONFIRMATORIO.",
+   "norma": "- Comprende la realización de serología por dos (2) métodos de acuerdo a la Ley 26281: CONFIRMATORIO por las técnicas de: HAI y ELISA ó HAI e IFI o HAI y QL.",
+   "interpretacion": "Se factura sólo código 660245. Incluye: 660242 y 660243.",
+   "seccion": "PMO/PE",
+   "pagina": 72,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660264",
+   "practica": "DESCARTABLE, MATERIAL COMPLEMENTARIO (DMC).",
+   "norma": "- Comprende el material descartable para cada toma de muestra que no esté contemplado en el: AB, ABI o en el ABC.",
+   "interpretacion": "Incluye un material descartable por cada muestra y/o espécimen no considerado en los códigos: 660001, 661001 o 662001.",
+   "seccion": "PMO/PE",
+   "pagina": 72,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660265",
+   "practica": "DESCARTABLE, MATERIAL de BIOSEGURIDAD (DMB).",
+   "norma": "- Aplicable a toda prescripción médica. Comprende descartables suplementarios a los demás códigos, compensando parcialmente costos de insumos complementarios que se debe utilizar ante situación de riesgo y evitar la propagación de agentes microbianos potencialmente peligrosos. Material no contemplado en: AB, ABI, ABC ni en DMC.",
+   "interpretacion": "Incluye material descartable por cada muestra y/o espécimen no considerado en los códigos: 660001, 661001, 662001 o 660264.",
+   "seccion": "PMO/PE",
+   "pagina": 72,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660273",
+   "practica": "DOMICILIO A MÁS DE DOS (2) Kms. - ADICIONAL por c/Km.",
+   "norma": "- Para asistir al domicilio que esté a más de dos (2) Kms de distancia del Laboratorio, se debe incorporar este código por cada Km recorrido que supere los estipulados en el 660272.",
+   "interpretacion": "No incluye el código 660272.",
+   "seccion": "PMO/PE",
+   "pagina": 72,
+   "incluye": [],
+   "no_incluye": [
+    "660272"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660298",
+   "practica": "ESPERMOGRAMA BÁSICO (EIVE)",
+   "norma": "- Comprende la realización de: Examen Macroscópico: aspecto, volumen, licuefacción, viscosidad y pH. Examen Microscópico: Recuento en cámara de espermatozoides y de células redondas. Motilidad espermática, Test de aglutinación, Test de eosina, Morfología de Kruger, Tinción de peroxidasa. No incluye Química Seminal (dosaje de: ácido cítrico, fosfatasa ácida prostática, fructosa).",
+   "interpretacion": "No incluye los códigos: 660167, 660355, 665478. Incluye los códigos: 664868, 664775, 660740 y 660741.",
+   "seccion": "PMO/PE",
+   "pagina": 73,
+   "incluye": [
+    "660740",
+    "660741",
+    "664775",
+    "664868"
+   ],
+   "no_incluye": [
+    "660167",
+    "660355",
+    "665478"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660309",
+   "practica": "EXUDADO NASOFARÍNGEO, CULTIVO.",
+   "norma": "- Comprende la realización de cultivo con identificación bioquímica del germen de fauces o exudado de fauces.",
+   "interpretacion": "Incluye el código: 660105.",
+   "seccion": "PMO/PE",
+   "pagina": 73,
+   "incluye": [
+    "660105"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660333",
+   "practica": "FACTOR DE COAGULACIÓN VIII",
+   "norma": "- Comprende la realización por método coagulométrico en una etapa.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 73,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660337",
+   "practica": "FENILALANINA CONFIRMATORIO (HPLC).",
+   "norma": "Para su procesamiento se requiere de la determinación Fenilalanina neonatal (PKU) positiva.",
+   "interpretacion": "No incluye el código: 660338",
+   "seccion": "PMO/PE",
+   "pagina": 73,
+   "incluye": [],
+   "no_incluye": [
+    "660338"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660338",
+   "practica": "FENILALANINA NEONATAL (PKU).",
+   "norma": "- Comprende la realización individual de la práctica.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 73,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660349",
+   "practica": "FÍSICO QUÍMICO, Examen de Exudados, Trasudados.",
+   "norma": "- Comprende Examen Físico-Químico: albúminas, glucosa, pH, aspecto post centrifugación (sobrenadante y sedimento),color, coagulación, proteínas. - Comprende Ex. Citológico: recuento y fórmula leucocitaria, con examen bacteriológico directo. - En caso de Líquido Pleural donde se debe realizar LDH se codifica por separado 660594.",
+   "interpretacion": "Incluye los códigos: 660015, 660104, 660354, 660409, 660412, 660741, 660763. No incluye los códigos: 660105, 660594.",
+   "seccion": "PMO/PE",
+   "pagina": 73,
+   "incluye": [
+    "660015",
+    "660104",
+    "660354",
+    "660409",
+    "660412",
+    "660741",
+    "660763"
+   ],
+   "no_incluye": [
+    "660105",
+    "660594"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660373",
+   "practica": "FUNCIONAL DE MATERIA FECAL - básico. Sinonimia: EXAMEN FÍSICO-QUÍMICO Y MICROSCÓPICO DE MATERIA FECAL.",
+   "norma": "- Comprende la realización de: EXAMEN FÍSICO: Cantidad de MF/24 hs. Color, Forma, Olor, Consistencia, Reacción, Ph. EXAMEN QUÍMICO: Mucus o Mucina, Albúminas, Pigmentos, Sustancias reductoras, Grasas (Esteatocrito), Sangre oculta EXAMEN MICROSCÓPICO: Células descamativas, Leucocitos, Hematíes, Cristales, Parásitos, Fibras musculares, Fibras vegetales, Gotas de grasa.",
+   "interpretacion": "Toda aquella determinación que no se incluye en el presente módulo será a expreso pedido médico y codificado por separado.",
+   "seccion": "PMO/PE",
+   "pagina": 74,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660402",
+   "practica": "GALACTOSEMIA.",
+   "norma": "- Comprende la realización individual de la práctica fuera del screening neonatal. La evaluación del costo de la práctica individual no está considerada como práctica del screening neonatal.",
+   "interpretacion": "No es considerara por homologación de la práctica de screening neonatal.",
+   "seccion": "PMO/PE",
+   "pagina": 74,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660413",
+   "practica": "GLUCOSA, PRUEBA DE SOBRECARGA.",
+   "norma": "- Comprende hasta dos (2) determinaciones de Glucosas (Basal y 120 minutos post-sobrecarga con 75 g. de Glucosa). - Se debe incluir un código 660412 por cada solicitud de dosaje de glucosa adicional a los especificados.",
+   "interpretacion": "Incluye la dosis oral de glucosa que corresponda administrar al paciente. No incluye dosajes de glucosa adicionales ni el material descartable extra a los señalados por norma.",
+   "seccion": "PMO/PE",
+   "pagina": 74,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660430",
+   "practica": "GRAHAM, TEST DE.",
+   "norma": "-Comprende la búsqueda e investigación de elementos parasitarios en muestra obtenida solamente de escobillado anal de siete (7) días continuados según especificaciones técnicas del profesional bioquímico.",
+   "interpretacion": "No incluido en el código: 660736.",
+   "seccion": "PMO/PE",
+   "pagina": 74,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660736"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660433",
+   "practica": "GRUPO SANGUÍNEO y FACTOR Rho",
+   "norma": "- Comprende: en los casos que corresponda, la detección de variedad Dµ con uso de antisuero que detecten la variedad VI de Tippett.",
+   "interpretacion": "Incluye el código: 660813.",
+   "seccion": "PMO/PE",
+   "pagina": 74,
+   "incluye": [
+    "660813"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660475",
+   "practica": "HEMOGRAMA.",
+   "norma": "- Comprende la realización de Hematocrito, recuento de glóbulos blancos y glóbulos rojos; dosaje de hemoglobina; fórmula leucocitaria; caracteres morfológicos e índices hematimétricos y recuento de plaquetas.",
+   "interpretacion": "Incluye los códigos: 660354, 660409, 660410, 660466, 660470 y 660746. Incompatible su facturación con Cód.171",
+   "seccion": "PMO/PE",
+   "pagina": 75,
+   "incluye": [
+    "660354",
+    "660409",
+    "660410",
+    "660466",
+    "660470",
+    "660746"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660481",
+   "practica": "HEPATOGRAMA.",
+   "norma": "- Comprende la determinación de: GOT, GPT, Fosfatasa Alcalina, Bilirrubina Total, Directa e Indirecta.",
+   "interpretacion": "Incluye los códigos: 660110, 660357, 660873 y 660874.",
+   "seccion": "PMO/PE",
+   "pagina": 75,
+   "incluye": [
+    "660110",
+    "660357",
+    "660873",
+    "660874"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660532",
+   "practica": "IDENTIFICACIÓN SEROLÓGICA DE GÉRMENES.",
+   "norma": "- Comprende las pruebas de antisueros contra cepas bacterianas aisladas en cultivos bacteriológicos.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 75,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660536",
+   "practica": "INMUNOELECTROFORESIS DE LÍQUIDOS BIOLÓGICOS.",
+   "norma": "- No comprende la realización de concentración de líquidos biológicos.",
+   "interpretacion": "No incluye el código: 660181.",
+   "seccion": "PMO/PE",
+   "pagina": 75,
+   "incluye": [],
+   "no_incluye": [
+    "660181"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660544",
+   "practica": "INSULINA, PRUEBA de SOBRECARGA",
+   "norma": "- Comprende hasta dos (2) determinaciones de Insulina (Basal y 120 minutos post-sobrecarga con 75 gr. de Glucosa). - Se debe incluir un código 660543 por cada solicitud de dosaje de Insulina adicional a los especificados.",
+   "interpretacion": "No incluye la dosis oral de glucosa que corresponde administrar al paciente. No incluye dosajes adicionales de Insulina ni el material descartable extra a los señalados por norma.",
+   "seccion": "PMO/PE",
+   "pagina": 75,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660546",
+   "practica": "IONOGRAMA - sérico.",
+   "norma": "- Comprende la determinación de Sodio y Potasio en sangre.",
+   "interpretacion": "Incluye los códigos: 660753 y 660839.",
+   "seccion": "PMO/PE",
+   "pagina": 75,
+   "incluye": [
+    "660753",
+    "660839"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660547",
+   "practica": "IONOGRAMA - urinario.",
+   "norma": "- Comprende la determinación de Sodio y Potasio en orina.",
+   "interpretacion": "Incluye los códigos: 660754 y 660839.",
+   "seccion": "PMO/PE",
+   "pagina": 75,
+   "incluye": [
+    "660754",
+    "660839"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660619",
+   "practica": "LÍQUIDO CEFALORRAQUÍDEO – LCR.",
+   "norma": "- Comprende la realización de: Recuento de glóbulos blancos con fórmula leucocitaria, glucosa, proteínas totales, albúminas y reacción de floculación.",
+   "interpretacion": "Incluye los códigos: 660015, 660354, 660409, 660412, 660763.",
+   "seccion": "PMO/PE",
+   "pagina": 75,
+   "incluye": [
+    "660015",
+    "660354",
+    "660409",
+    "660412",
+    "660763"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660620",
+   "practica": "LÍQUIDO DE PUNCIÓN.",
+   "norma": "- Comprende Examen Físico-Químico: albúminas, glucosa, pH, aspecto post centrifugación (sobrenadante y sedimento), color, coagulación, proteínas. - Comprende Ex. Citológico: recuento y fórmula leucocitaria. - En caso de Líquido Pleural donde se debe realizar LDH se codifica por separado 660594.",
+   "interpretacion": "Incluye los códigos: 660015, 660104, 660354, 660409, 660412, 660741, 660763.",
+   "seccion": "PMO/PE",
+   "pagina": 76,
+   "incluye": [
+    "660015",
+    "660104",
+    "660354",
+    "660409",
+    "660412",
+    "660741",
+    "660763"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660623",
+   "practica": "LITIO, (ISE - Ión selectivo - Fotometría de llama o fotometría de emisión).",
+   "norma": "- Debido a la baja sensibilidad del método se recomienda utilizar método de dopaje de Li por A.A.",
+   "interpretacion": "Se recomienda por metodología codificar y valorizar con el ítem: 660624.",
+   "seccion": "PMO/PE",
+   "pagina": 76,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660656",
+   "practica": "MANTOUX, INTRADERMO REACCIÓN DE (PPD).",
+   "norma": "- Comprende la dosis, administración, lectura e interpretación con de la intradermorreacción.",
+   "interpretacion": "No incluye el código: 660001. Incluye el suministro del descartable y de las 2UT de Tuberculina. Incluye lo comprendido en código: 662001.",
+   "seccion": "PMO/PE",
+   "pagina": 76,
+   "incluye": [],
+   "no_incluye": [
+    "660001"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660664",
+   "practica": "MICOLOGÍA (Directo y Coloración).",
+   "norma": "- Comprende examen directo para material proveniente de micosis superficiales (piel, pelos y uñas), líquidos, punciones, secreciones exudados o flujo vaginal y uretral.",
+   "interpretacion": "Incluido en los códigos: 660665, 660903, 660931.",
+   "seccion": "PMO/PE",
+   "pagina": 76,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660665",
+    "660903",
+    "660931"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660665",
+   "practica": "MICOLOGÍA (Cultivo e Identificación).",
+   "norma": "- Comprende examen directo y cultivo micológico para material proveniente de micosis superficiales (piel, pelos, uñas) y mucosas.",
+   "interpretacion": "Incluye el código: 660664. Incluido en los códigos: 660903 660931.",
+   "seccion": "PMO/PE",
+   "pagina": 76,
+   "incluye": [
+    "660664"
+   ],
+   "no_incluye": [],
+   "incluido_en": [
+    "660903",
+    "660931"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660684",
+   "practica": "MULTIRRESISTENCIA, VIGILANCIA DE BACTERIAS RESISTENTES",
+   "norma": "- Comprende la investigación de bacterias que presentan mecanismos de multirresistencia.",
+   "interpretacion": "No incluye el código: 660035, 660105, 660176 ni 660532.",
+   "seccion": "PMO/PE",
+   "pagina": 76,
+   "incluye": [],
+   "no_incluye": [
+    "660035",
+    "660105",
+    "660176",
+    "660532"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660711",
+   "practica": "MULTIRRESISTENCIA, VIGILANCIA DE BACTERIAS RESISTENTES",
+   "norma": "- Comprende Examen Físico, Examen Químico y Examen en fresco de sedimento urinario.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 76,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660716",
+   "practica": "OXÍGENO EN SANGRE, PO2",
+   "norma": "",
+   "interpretacion": "Incluido en el código: 660005.",
+   "seccion": "PMO/PE",
+   "pagina": 76,
+   "repetida_en": [
+    130
+   ],
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660005"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660736",
+   "practica": "PARASITOLÓGICO en MATERIA FECAL.",
+   "norma": "- Comprende la búsqueda e investigación de elementos parasitarios de muestras en fresco y/o seriados.",
+   "interpretacion": "No incluye el código: 660430.",
+   "seccion": "PMO/PE",
+   "pagina": 77,
+   "incluye": [],
+   "no_incluye": [
+    "660430"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660742",
+   "practica": "PH – sanguíneo",
+   "norma": "",
+   "interpretacion": "Incluido en el código: 660005.",
+   "seccion": "PMO/PE",
+   "pagina": 77,
+   "repetida_en": [
+    130
+   ],
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660005"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660748",
+   "practica": "PLASMINÓGENO",
+   "norma": "- Comprende la realización como lo indica la norma de trabajo: con sustrato cromogénico y calibración",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 77,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660753",
+   "practica": "POTASEMIA.",
+   "norma": "Corresponde a la determinación de potasio en suero.",
+   "interpretacion": "Incluido en el código: 660546.",
+   "seccion": "PMO/PE",
+   "pagina": 77,
+   "repetida_en": [
+    130
+   ],
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660546"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660754",
+   "practica": "POTASURIA.",
+   "norma": "Corresponde a la determinación de potasio en orina.",
+   "interpretacion": "Incluido en el código: 660547.",
+   "seccion": "PMO/PE",
+   "pagina": 77,
+   "repetida_en": [
+    130
+   ],
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660547"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660766",
+   "practica": "PROTEINOGRAMA - líquidos biológicos.",
+   "norma": "- Comprende determinaciones de Proteínas totales, Albúminas y Globulinas diferenciadas en el espécimen a estudiar.",
+   "interpretacion": "Incluye los códigos: 660015 y 660763. (Proteínas totales, Albúminas y Globulinas) a realizar en el espécimen correspondiente. Incluye: 660181.",
+   "seccion": "PMO/PE",
+   "pagina": 77,
+   "incluye": [
+    "660015",
+    "660763"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660767",
+   "practica": "PROTEINURIA.",
+   "norma": "- Comprende la cuantificación de Proteínas en orina.",
+   "interpretacion": "- Comprende la cuantificación de Proteínas en orina.",
+   "seccion": "PMO/PE",
+   "pagina": 77,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660770",
+   "practica": "PROTROMBINA, RIN",
+   "norma": "- Comprende la determinación del RIN para los casos de solicitud médica de Tiempo de Protrombina o Coagulograma en pacientes anticoagulados. Implica uso de reactivo ISI bajo, con determinadas tromboplastinas.",
+   "interpretacion": "En pacientes anticoagulados se factura: 660771+660770 o 660171+660770 según corresponda. No está incluido en los códigos: 660171 ni 660771.",
+   "seccion": "PMO/PE",
+   "pagina": 77,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660171",
+    "660771"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660771",
+   "practica": "PROTROMBINA, TIEMPO DE.",
+   "norma": "- Comprende la determinación del Tiempo de Protrombina.",
+   "interpretacion": "Incluido en el código: 660171.",
+   "seccion": "PMO/PE",
+   "pagina": 77,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660171"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660772",
+   "practica": "PSEUDO COLINESTERASA.",
+   "norma": "- Comprende determinación de Colinesterasa sanguínea.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 78,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660813",
+   "practica": "Rho FACTOR - GRUPO SANGUÍNEO.",
+   "norma": "- Comprende la determinación de los Sistemas ABO y de Rho.",
+   "interpretacion": "Incluido en el código: 660433. Incluido en la Serología para transfusiones.",
+   "seccion": "PMO/PE",
+   "pagina": 78,
+   "repetida_en": [
+    130
+   ],
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660433"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660833",
+   "practica": "SANGRE OCULTA - materia fecal (SOMF) – inmunológico",
+   "norma": "- Comprende investigación de sangre oculta en materia fecal por método específico (monoclonal) – inmunológico.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 78,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660837",
+   "practica": "SIDEROFILINA, CAPACIDAD DE SATURACIÓN.",
+   "norma": "- Comprende cálculos e informe de Capacidad de Saturación de Transferrina (TRF) o Siderofilina. - Incluye los dosajes de: Transferrina (TRF) y Ferremia (Fe).",
+   "interpretacion": "Incluye los códigos: 660343, 660875.",
+   "seccion": "PMO/PE",
+   "pagina": 78,
+   "incluye": [
+    "660343",
+    "660875"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660838",
+   "practica": "SIMS - HUHNER, TEST DE",
+   "norma": "- Comprende evaluación del moco cervical (volumen, PH, filancia, cristalización) y espermatozoides (recuento por campo y movilidad).",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 78,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660839",
+   "practica": "SODIO - sérico o urinario.",
+   "norma": "",
+   "interpretacion": "Incluido en el código: 660546 y 660547.",
+   "seccion": "PMO/PE",
+   "pagina": 78,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "660546",
+    "660547"
+   ],
+   "anula": []
+  },
+  {
+   "codigo": "660844",
+   "practica": "SREPTOCOCCUS BETA HEMOLÍTICO Grupo B - Prenatal (anal/vaginal)",
+   "norma": "- Comprende la realización de la Investigación de Streptococcus beta hemolíticos en ambas muestras: Vaginal y Anal, a realizarse en mujeres embarazadas a partir de las 35 semanas de gestación.",
+   "interpretacion": "VIENE DEL CÓDIGO 669127. Se incluye en PMO.",
+   "seccion": "PMO/PE",
+   "pagina": 78,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660847",
+   "practica": "SUDOR, TEST DE",
+   "norma": "- Comprende la determinación de Sodio y Cloro en sudor, previa Iontoforesis.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 78,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660865",
+   "practica": "TIROTROFINA – TSH",
+   "norma": "- Comprende la realización individual de la práctica fuera del screening neonatal. La evaluación del costo de la práctica individual no está considerada como práctica del screening neonatal.",
+   "interpretacion": "No es considerada por homologación de la práctica de screening neonatal.",
+   "seccion": "PMO/PE",
+   "pagina": 78,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660875",
+   "practica": "TRANSFERRINA.",
+   "norma": "- Comprende la realización de TRF por método de IDR o Turbidimetría - No Incluye dosaje de: Ferremia (Fe) ni Capacidad de Saturación de Siderofilina.",
+   "interpretacion": "No incluye los códigos: 660343, 660837.",
+   "seccion": "PMO/PE",
+   "pagina": 79,
+   "incluye": [],
+   "no_incluye": [
+    "660343",
+    "660837"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660903",
+   "practica": "URETRAL, EXUDADO (Directo y Cultivo).",
+   "norma": "- Comprende el de material de Exudado Uretral o flujo con: • Examen Directo en Fresco y previa Coloración: con Diferenciación morfológicas celulares, células guías o claves (clue cells), leucocitos, bacterias, hongos y parásitos. • Incluye Cultivo Micológico y Bacteriológico con la correspondiente tipificación del germen.",
+   "interpretacion": "Incluye los códigos: 660105, 660665. No incluye los códigos: 660035, 660532. No incluye tipificación serológica ni determinación de Antígenos.",
+   "seccion": "PMO/PE",
+   "pagina": 79,
+   "incluye": [
+    "660105",
+    "660665"
+   ],
+   "no_incluye": [
+    "660035",
+    "660532"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660907",
+   "practica": "UROCITOGRAMA (cada muestra)",
+   "norma": "- Comprende la coloración específica y la observación y recuento porcentual de los diferentes tipos de células exfoliadas del epitelio vesical, que permite determinar la relación entre estrógenos y progestágenos en el momento del ciclo estudiado.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 79,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660911",
+   "practica": "UROCULTIVO (Módulo)",
+   "norma": "- Comprende la realización de: Cultivo con identificación del germen. Recuento de Colonias, Antibiograma y el Examen Físico-Químico de Orina con la determinación de: pH, densidad, Proteínas Totales, Glucosa y Nitritos.",
+   "interpretacion": "Incluye los códigos: 660105, 660176, 660035 y 660711.En la valorización del presente módulo se compensa estadísticamente los casos donde deben realizarse o no el total de las prácticas incluidas.",
+   "seccion": "PMO/PE",
+   "pagina": 79,
+   "incluye": [
+    "660035",
+    "660105",
+    "660176",
+    "660711"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660923",
+   "practica": "UROPROTEINOGRAMA",
+   "norma": "- Comprende determinaciones de Proteínas totales, Albúminas y Globulinas diferenciadas, previa concentración de muestra de orina.",
+   "interpretacion": "Incluye código: 660181.",
+   "seccion": "PMO/PE",
+   "pagina": 79,
+   "incluye": [
+    "660181"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660927",
+   "practica": "VAGINAL, BALANCE DEL CONTENIDO (BACOVA)",
+   "norma": "- Comprende el estudio microscópico integral del contenido vaginal en fresco (400X), Gram (1000X) y Giemsa (400x y 1000X), con: Evaluación cuantitativa de morfotipos bacterianos y de la cantidad de leucocitos. Detección de la presencia de células epiteliales no habituales (Ca) en el contenido vaginal. Valor Numérico (VN), la Reacción Inflamatoria Vaginal (RIV).",
+   "interpretacion": "No incluye ninguno de los siguientes estudios: • cultivo micológico • cultivo bacteriológico con identificación del germen. • tipificación serológica. • ni determinación de antígenos. Viene del código 6609787, se incluye en PMO.",
+   "seccion": "PMO/PE",
+   "pagina": 79,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660931",
+   "practica": "VAGINAL, EXUDADO o FLUJO.",
+   "norma": "- Comprende el estudio de material de Exudado Vaginal de Fondo de Saco con: • Examen Físico aspecto, cantidad, olor, pH, test de Amina (fish- odor). • Examen Directo en Fresco y previa Coloración: con diferenciación morfológicas celulares, células guías o claves (clue cells), leucocitos, bacterias, hongos y parásitos. • Incluye Cultivo Micológico y Bacteriológico con la correspondiente identificación del germen.",
+   "interpretacion": "Incluye los códigos: 660665 y 660105. Cuando se indica cultivo endocervical, se debe adicionar el código: 660105. No incluye los códigos 660035, 660532. No incluye tipificación serológica ni determinación de Antígenos.",
+   "seccion": "PMO/PE",
+   "pagina": 80,
+   "incluye": [
+    "660105",
+    "660665"
+   ],
+   "no_incluye": [
+    "660035",
+    "660532"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "660933",
+   "practica": "V D R L / USR",
+   "norma": "- Comprende la determinación cualitativa y/o cuantitativa de VDRL o USR",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 80,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661001",
+   "practica": "ACTO BIOQUÍMICO DE INTERNACIÓN (ABI)",
+   "norma": "- Se aplica para todas las prescripciones médicas de pacientes internados y contempla los procedimientos o etapas pre- y post-analíticas por día de internación.",
+   "interpretacion": "Representa e incluye todo lo comprendido en la Norma e Interpretación del código 660001. - (1) UN ABI por día incluye a toda/s la/s prescripción/es médica/s, independientemente de la cantidad de prácticas de laboratorio y horarios indicadas en una o varias recetas.",
+   "seccion": "PMO/PE",
+   "pagina": 80,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661050",
+   "practica": "DROGAS DE ABUSO, SCREENING (por cada analito)",
+   "norma": "- Comprende la determinación en orina según prescripción médica por cada una de las siguientes sustancias: Anfetaminas - Anfetaminas/Metanfetaminas Barbitúricos - Benzodiacepinas - Cocaína - Marihuana - (Cannabinoides) – Morfina (MOP) Opiáceos.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 80,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661052",
+   "practica": "DROGAS de ABUSO SCREENING (por cada analito)",
+   "norma": "- Comprende la determinación en orina según prescripción médica por cada una de las siguientes sustancias: – Antidepresivos tricíclicos - Fenciclidina - Metadona – Metilendioximetanfetamina/Éxtasis (MDMA).",
+   "interpretacion": "Metilendioximetanfetamina agregar como sinonímia Éxtasis y abreviatura como MDMA.",
+   "seccion": "PMO/PE",
+   "pagina": 80,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661135",
+   "practica": "MONITOREO DE FÁRMACOS PARA ENFERMEDADES CRÓNICAS Y (Anticonvulsivantes I).",
+   "norma": "- Comprende la determinación según prescripción médica por cada una de las prácticas detalladas a continuación: Carbamazepina - Difenilhidantoína - Etosuximida - Fenitoína - Fenobarbital - Primidona - Valproato libre o Ácido Valproico. (c / u).",
+   "interpretacion": "Esta clasificación se debe a la diferencia en los costos con el resto de las prácticas presentes en las Normas de trabajo correspondientes a los Códigos: 661136, 661137.",
+   "seccion": "PMO/PE",
+   "pagina": 81,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661136",
+   "practica": "MONITOREO DE FÁRMACOS PARA ENFERMEDADES CRÓNICAS II (Anticonvulsivantes II).",
+   "norma": "- Comprende la determinación según prescripción médica por cada una de las prácticas detalladas a continuación: Amitriptilina (Nortriptilina) – Bromazepam - Cafeína –Clobazam (Desmetilclobazan) - Clomipramina - Clonazepan - Clozapina - Diazepan - Bufotenina (N-Dimetil, 5 Hidroxi-triptamina) (Código original es: 663213) - Epóxido de Carbamazepina (Código original es: 663213) - Flunitrazepam - Imipramina – Lacosamide - Lamotrigina – Levetiracetam - Lorazepan - Nitrazepam – Oxacarbazepina.",
+   "interpretacion": "Esta clasificación se debe a la diferencia en los costos con el resto de las prácticas presentes en las Normas de trabajo correspondientes a los Códigos: 661135, 661137.",
+   "seccion": "PMO/PE",
+   "pagina": 81,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661137",
+   "practica": "MONITOREO DE FÁRMACOS PARA ENFERMEDADES CRÓNICAS III (Anticonvulsivantes III).",
+   "norma": "- Comprende la determinación según prescripción médica por la práctica señalada como: Topiramato (Código original es: 669490).",
+   "interpretacion": "Esta clasificación se debe a la diferencia en los costos con el resto de las prácticas presentes en las Normas de trabajo correspondientes a los Códigos: 661135, 661136.",
+   "seccion": "PMO/PE",
+   "pagina": 81,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661142",
+   "practica": "PREPARACIÓN DE SANGRE A TRANSFUNDIR (Módulo Transfusional)",
+   "norma": "- Comprende la realización de: HEPATITIS B, Ac. Anti- IgG / Totales (HBc IgG/Totales) - HEPATITIS B, Antígeno de Superficie (Ag.HBs ) - HEPATITIS C, Ac. anti- IgG (HCV Ac IgG) – BRUCELOSIS (HUDDLESSON o ROSA DE BENGALA) - CHAGAS (HAI y ELISA o HAI e IFI) - ANTICUERPOS ANTI HIV (1 y 2) y p24 - HTLV-I / II – SÍFILIS – GRUPO SANGUÍNEO y FACTOR Rh - con detección de variedad Dµ (variante VI de Tippett). COOMBS INDIRECTA (entre dador y receptor) e IRREGULARES ANTICUERPOS (Cualitativo).",
+   "interpretacion": "Incluye determinaciones de los ítems: 661080, 661086, 661095, 660494, 660245 (660242+660243), 666275, 666537, 660933, 660433, 660813, 660186 y 666898.-",
+   "seccion": "PMO/PE",
+   "pagina": 81,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661160",
+   "practica": "TORCH",
+   "norma": "- Comprende la realización de serología con determinación de IgM para: Toxoplasmosis, Rubeola, Citomegalovirus y Herpes 1 y 2.",
+   "interpretacion": "Incluye los códigos: 669580 o 669588, 6601150, 661030, 666050 y 666076.-",
+   "seccion": "PMO/PE",
+   "pagina": 82,
+   "incluye": [
+    "661030",
+    "666050",
+    "666076",
+    "669580",
+    "669588"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661170",
+   "practica": "SUBUNIDAD BETA de GONADOTROFINA CORIONICA (cualitativa) HCG o β-HCG - Sub β",
+   "norma": "- Comprende la realización de la práctica para la detección de la hormona en el diagnóstico precoz de embarazo, sin la correspondiente cuantificación.",
+   "interpretacion": "No incluye código: 661175.",
+   "seccion": "PMO/PE",
+   "pagina": 82,
+   "incluye": [],
+   "no_incluye": [
+    "661175"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661180",
+   "practica": "TEST RÁPIDO de FAUCES para STREPTOCOCCUS β-HEMOLÍTICO Grupo “A”.",
+   "norma": "- Comprende la realización del test rápido cuando es realizado previo al cultivo de fauces o intratratamiento en el que se justifica hacer diagnóstico imposibilitando el cultivo.",
+   "interpretacion": "No incluye los códigos: 660309, 660532.",
+   "seccion": "PMO/PE",
+   "pagina": 82,
+   "incluye": [],
+   "no_incluye": [
+    "660309",
+    "660532"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661185",
+   "practica": "TTESTOSTERONA BIODISPONIBLE.",
+   "norma": "- Comprende la realización de: Testosterona (To), Testosterona Libre (To-L), Globulina ligadora de Andrógenos y Estrógenos (GLAE) y Albúmina sérica.",
+   "interpretacion": "Incluye los códigos: 660863, 669375, 665632 y 660015.",
+   "seccion": "PMO/PE",
+   "pagina": 82,
+   "incluye": [
+    "660015",
+    "660863",
+    "665632",
+    "669375"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661196",
+   "practica": "SCREENING NEONATAL x 6 (TSH, FENIL ALANINA y TIR - BIOTINIDASA, GALACTOSEMIA y 17-OH PROGESTERONA - Neonatales)",
+   "norma": "- Comprende la realización de prácticas en muestras de sangre entera de recién nacidos colectadas en papel de filtro, definidas como obligatorias por la Ley Nacional 26279 sancionada el 08/08/2007 para la detección de las siguientes enfermedades: Fenilcetonuria, Hipotiroidismo Congénito, Fibrosis Quística, Galactosemia, Hiperplasia Suprarrenal Congénita y Deficiencia de Biotinidasa.",
+   "interpretacion": "Incluye las pruebas de screening neonatal para detección precoz comprendidas en los códigos y que quedan incluidos: 660338, 667777, 667785, 667768, 667759 y 667751. No incluye los códigos: 660245 y 660933 que se deben realizar y adicionar a la misma prescripción según la correspondiente Ley. Según Ley 26279 - Pesquisa Neonatal. Fenilcetonuria, Hipotiroidismo congénito, Fibrosis quística o mucoviscidosis Déficit de biotinidasa, Galactosemia, Hiperplasia suprarrenal congénita o Síndrome adrenogenital.",
+   "seccion": "PMO/PE",
+   "pagina": 82,
+   "incluye": [],
+   "no_incluye": [
+    "660245",
+    "660933"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661200",
+   "practica": "URGENCIAS.",
+   "norma": "- Se considerará Urgencia a todas las prescripciones que se indique por pedido expreso del profesional médico y conste la conformidad del paciente o familiar (firma y Nº de Documento).",
+   "interpretacion": "- Se incluye un código 661200 a toda/s la/s prescripción/es médica/s de urgencia, independientemente del horario, día o cantidad de prácticas de laboratorio a realizar.",
+   "seccion": "PMO/PE",
+   "pagina": 82,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661530",
+   "practica": "KITS O EQUIPO DE PROTECCIÓN PERSONAL (EPP)",
+   "norma": "- Comprende el costo de Elementos de Protección Personal (EPP) incluido exclusivamente en la determinación de RT-PCR para SARS CoV-2. Los mismos, no están contemplados en: AB, ABI, ABC ni en DMC.",
+   "interpretacion": "Incluye material recomendado por Normas de Bioseguridad tipo II considerado en el código 663978, no incluye los códigos: 660001, 661001, 662001 o 660264.",
+   "seccion": "PMO/PE",
+   "pagina": 83,
+   "incluye": [],
+   "no_incluye": [
+    "660001",
+    "660264",
+    "661001",
+    "662001"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661725",
+   "practica": "PANEL ESCLERODERMIA – MIOSITIS",
+   "norma": "-INCLUYE Mi-2 beta - Ku Ac - PM-Scl 100 PM-Scl 175 - Jo-1 Ac - SRP- Ac PL-7 Ac - PL-12 Ac - EJ Ac - OJ Ac - Ro-52 Ac",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 83,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661727",
+   "practica": "PANEL SINDRÓMICO DE FIEBRE TROPICAL.",
+   "norma": "Detección de pátógenos: BACTERIAS: Leptospira spp. VIRUS: Chikungunya/Dengue (serotipos 1,2,3 y 4) PARÁSITOS: Plasmodium pp./Plasmodium falciparum/Plasmodium vivax/ovale",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 83,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661730",
+   "practica": "PANEL SINDRÓMICO DE GASTROENTERITIS",
+   "norma": "- Detección de patógenos que se puedan incluir en el mencionado panel que identifique los microorganismos de patotipos diarrogénicos en los que se sugieren incluir: E. coli/Shigella), parásitos y virus: Campylobacter (C. jejuni/C. coli/C. upsaliensis); Clostridium difficile (C. difficile) toxina A/B; Plesiomonas shigelloides; Salmonella; Vibrio (V. parahaemolyticus/V. vulnificus/V. cholerae), incluida la identificación específica de Vibrio cholerae; Yersinia enterocolitica; Escherichia coli enteroagregativa (EAEC) Escherichia coli Enteropatógena (EPEC); Escherichia coli enterotoxigénica lt/st; Escherichia coli productora de toxina tipo Shiga (STEC) stx1/stx2 (incluida la identificación específica del serogrupo O157 de E. coli dentro de STEC); Shigella/Escherichia coli enteroinvasiva (EIEC); Cryptosporidium; Cyclospora cayetanensis; Entamoeba histolytica; Giardia lamblia (también conocida como G. intestinalis y G. duodenalis); Adenovirus F 40/41; Astrovirus; Norovirus GI/GII; Rotavirus A; Sapovirus (Genogrupos I, II, IV, y V).",
+   "interpretacion": "La valorización y presupuesto quedará sujeto a la cantidad de microorganismos que se puedan identificar en la mencionada prestación.",
+   "seccion": "PMO/PE",
+   "pagina": 83,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661731",
+   "practica": "PANEL SINDRÓMICO DE INFECCIÓN ARTICULAR.",
+   "norma": "Detección de pátógenos:BACTERIAS GRAM-POSITIVAS: Anaerococcus prevotii/vaginalis/Clostridium perfringens/Cutibacterium/vidum/granulosum/Enterococcus faecalis/Enterococcus faecium/ Finegoldia magna/Parvimonas micra/Peptoniphilus/Peptostreptococcus anaerobius/Staphylococcus aureus /Staphylococcus lugdunensis/Streptococcus spp./Streptococcus agalactiae /Streptococcus pneumoniae/Streptococcus pyogenes BACTERIAS GRAM-NEGATIVAS: Bacteroides fragilis/Citrobacter/ Enterobacter cloacae complex/Escherichia coli /Haemophilus influenzae/Kingella kingae/Klebsiella aerogenes/Klebsiella pneumoniae group/Morganella morganii /Neisseria gonorrhoeae/Proteus spp. /Pseudomonas aeruginosa/Salmonella spp./Serratia marcescens LEVADURAS:Candida spp./Candida albicans GENES DE RESISTENCIA ANTIMICROBIANA: IMP/KPC/NDM/OXA-48-like/VIM/CTX-M/mecA/C and MREJ (MRSA)/vanA/B",
+   "interpretacion": "La valorización y presupuesto quedará sujeto a la cantidad de microorganismos que se puedan identificar en la mencionada prestación.",
+   "seccion": "PMO/PE",
+   "pagina": 84,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661733",
+   "practica": "PANEL SINDRÓMICO DE MENINGOENCEFALITIS",
+   "norma": "- Detección de patógenos que se puedan incluir en el mencionado panel que identifique los microorganismos de patotipos siguientes organismos: Bacterias: Escherichia coli K1; Haemophilus influenzae; Listeria monocytogenes, Neisseria meningitidis (encapsulada); Streptococcus agalactiae; Streptococcus pneumoniae; Virus: Cytomegalovirus (citomegalovirus); Enterovirus (enterovirus); Herpes simplex virus 1 (virus del herpes simple tipo 1); Herpes simplex virus 2 (virus del herpes simple tipo 1); Human herpesvirus 6 (herpesvirus humano 6);Human parechovirus (parechovirus humano); Varicella zoster virus (virus varicela-zóster) Levadura: Cryptococcus neoformans/gattii.",
+   "interpretacion": "La valorización y presupuesto quedará sujeto a la cantidad de microorganismos que se puedan identificar en la mencionada prestación.",
+   "seccion": "PMO/PE",
+   "pagina": 84,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661736",
+   "practica": "PANEL SINDRÓMICO DE NEUMONÍA",
+   "norma": "- Detección de menos 30 patógenos y principales mecanismos de resistencia.",
+   "interpretacion": "La valorización y presupuesto quedará sujeto a la cantidad de microorganismos que se puedan identificar en la mencionada prestación.",
+   "seccion": "PMO/PE",
+   "pagina": 84,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661739",
+   "practica": "PANEL SINDRÓMICO RESPIRATORIO",
+   "norma": "- Detección de menos 20 patógenos.",
+   "interpretacion": "La valorización y presupuesto quedará sujeto a la cantidad de microorganismos que se puedan identificar en la mencionada prestación.",
+   "seccion": "PMO/PE",
+   "pagina": 84,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "661742",
+   "practica": "PANEL SINDRÓMICO DE SEPSIS",
+   "norma": "- Detección de menos 30 patógenos y principales mecanismos de resistencia.",
+   "interpretacion": "La valorización y presupuesto quedará sujeto a la cantidad de microorganismos que se puedan identificar en la mencionada prestación.",
+   "seccion": "PMO/PE",
+   "pagina": 85,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662000",
+   "practica": "ACCESO A LA DIGITALIZACIÓN",
+   "norma": "- Comprende la digitalización de las prescripciones médicas en reemplazo de los pedidos u órdenes médicas, consentimientos y documentación respaldatoria para facturación, liquidación hasta el pago de las prácticas bioquímicas realizadas.",
+   "interpretacion": "Incluye la gestión documental según las normativas acordadas con cada financiador del sistema de salud, permitiendo la trazabilidad y seguimiento de las órdenes a través de la carga de datos necesarios para la digitalización de pedidos médicos físicos.",
+   "seccion": "PMO/PE",
+   "pagina": 85,
+   "repetida_en": [
+    96
+   ],
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662001",
+   "practica": "ABC ACTO BIOQUÍMICO COMPLEMENTARIO",
+   "norma": "- Se aplica a toda prescripción médica que indica pruebas de sobrecarga, de inhibición o de estímulo. La toma de muestra hasta la interpretación y entrega de los resultados con el asesoramiento posterior, en el caso que sea necesario. - Se incluye UN (1) A.B.C. (Acto Bioquímico Complementario) como adicional cuando se requieren las mencionadas pruebas (de freno o inhibición, estímulo, sobrecarga, etc.). - Incluye solo un (1) material descartable adicional para una sola toma de muestra y/o espécimen, no contemplado en el AB (Cód. 660001)",
+   "interpretacion": "Cuando el ensayo lo requiera, incluye el acto de administrar al paciente, inyectables o preparados por vía oral. No incluye el suministro de los mismos.",
+   "seccion": "PMO/PE",
+   "pagina": 85,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662002",
+   "practica": "ACTO BIOQUÍMICO ADMINISTRATIVO POR VALIDACIÓN DE AFILIACIÓN",
+   "norma": "- Incluye: Comprobación on-line por web o sistema que se adapte a la necesidad de validación o identificación de la persona en el padrón de afiliación a la Obra Social, Instituto, Mutual y/o Empresa de Medicina Prepaga.",
+   "interpretacion": "Comprende la elegibilidad de la persona a ser atendida en el servicio que se presta. No incluye la carga del contenido de la prescripción médica.",
+   "seccion": "PMO/PE",
+   "pagina": 85,
+   "repetida_en": [
+    96
+   ],
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662003",
+   "practica": "ACTO BIOQUÍMICO ADMINISTRATIVO POR VALIDACIÓN – PROCESO DE AUDITORÍA – AUTORIZACIÓN DEL PEDIDO MÉDICO",
+   "norma": "- Incluye: Comprobación on-line por web o sistema que se adapte a la necesidad de validación o identificación de la persona en el padrón de afiliación con solicitud y autorización previa auditoría de los estudios indicados en la prescripción médica y el seguimiento hasta la obtención de la autorización.",
+   "interpretacion": "Comprende la elegibilidad de la persona a ser atendida en el servicio que se presta con la carga de información de la prescripción médica: códigos y fecha de los estudios solicitados, diagnóstico, identificación de quien prescribe con matrícula profesional y seguimiento del proceso de previa auditoría hasta la obtención de la autorización.",
+   "seccion": "PMO/PE",
+   "pagina": 85,
+   "repetida_en": [
+    96
+   ],
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662004",
+   "practica": "ACTO BIOQUÍMICO ADMINISTRATIVO COMPLETO CON DIGITALIZACIÓN",
+   "norma": "- Comprende el Acto Bioquímico Administrativo por validación, proceso de auditoría con la autorización del pedido médico y acceso a la digitalización.",
+   "interpretacion": "Incluye los códigos 662000 y 662003.",
+   "seccion": "PMO/PE",
+   "pagina": 86,
+   "repetida_en": [
+    96
+   ],
+   "incluye": [
+    "662000",
+    "662003"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662704",
+   "practica": "ANION GAP",
+   "norma": "- Comprende el cálculo e informe. - No Incluye los dosajes de analitos necesarios para el informe.",
+   "interpretacion": "No incluye los códigos individuales de determinaciones necesarias.",
+   "seccion": "PMO/PE",
+   "pagina": 86,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662709",
+   "practica": "ANTICOAGULANTE LÚPICO",
+   "norma": "- Comprende la realización de: Tiempo de Protrombina, % de Protrombina (RIN), KPTT, con correcciones con plasma Normal y tiempo de veneno de víbora de Russel diluido (dVVRT).",
+   "interpretacion": "Incluye los códigos: 660770, 660771, 660887.",
+   "seccion": "PMO/PE",
+   "pagina": 86,
+   "incluye": [
+    "660770",
+    "660771",
+    "660887"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662734",
+   "practica": "ANTÍGENO PROSTÁTICO ESPECÍFICO, Libre+Total (PSA-L+T)",
+   "norma": "- Comprende la realización de Antígeno Prostático Específico (PSA) Total y Libre.-",
+   "interpretacion": "Incluye el código 661000 (PSA-Total) con la determinación de PSA-Libre.",
+   "seccion": "PMO/PE",
+   "pagina": 86,
+   "incluye": [
+    "661000"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662739",
+   "practica": "ANTÍGENOS - PANEL GINECOLÓGICO - PCR",
+   "norma": "- Comprende la realización de: Chlamydia trachomatis / Mycoplasma hominis / Mycoplasma genitalium / Ureaplasma urealyticum / Neisseria gonorrhoeae.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 86,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662743",
+   "practica": "ANTÍGENOS VIRALES - PANEL de DIARREICOS – PCR",
+   "norma": "- Comprende la realización de: Rotavirus / Adenovirus / Norovirus / Astrovirus / Sapovirus / Enterovirus.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 86,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662745",
+   "practica": "ANTÍGENOS VIRALES - PANEL de RESPIRATORIOS – BÁSICO",
+   "norma": "- Comprende la realización de: Influenza A- B / Parainfluenza 1-2-3 / Sincicial respiratorio / Adenovirus.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 86,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662749",
+   "practica": "ANTÍGENOS VIRALES - PANEL de RESPIRATORIOS - PCR BÁSICO",
+   "norma": "- Comprende la realización de: Influenza A- B / Parainfluenza 1-2-3 / Sincicial respiratorio A-B / Adenovirus.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 86,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "662751",
+   "practica": "ANTÍGENOS VIRALES - PANEL de RESPIRATORIOS - PCR EXTENDIDO",
+   "norma": "- Comprende la realización de: Influenza A- B / Parainfluenza 1-2-3 / Sincicial respiratorio A-B / Adenovirus / Rinovirus Humanos / Mycoplasma pneumoniae / Metapneumovirus humano / Bocavirus humano / Chlamydophila pneumoniae)",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 86,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "663056",
+   "practica": "Beta Libre hCG.",
+   "norma": "- Comprende la realización de: BETA Libre hCG para realizar conjuntamente con PAPP-A.",
+   "interpretacion": "No incluye el código: 668018. Cubre solo determinación: BETA Libre hCG sin incluir PAPP-A.",
+   "seccion": "PMO/PE",
+   "pagina": 87,
+   "incluye": [],
+   "no_incluye": [
+    "668018"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "663538",
+   "practica": "CD, SUBPOBLACION LINFOCITARIA Citometría de Flujo (C/U)",
+   "norma": "- Comprende la realización de c/u de los CD no codificados individuales que no poseen ítems propios.",
+   "interpretacion": "No incluye las determinaciones CD codificadas individualmente.",
+   "seccion": "PMO/PE",
+   "pagina": 87,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "663905",
+   "practica": "COFACTOR DE RISTOCETINA (Agregometría)",
+   "norma": "- Comprende la realización por Agregometría.",
+   "interpretacion": "No debe ser utilizado en determinaciones automatizadas.",
+   "seccion": "PMO/PE",
+   "pagina": 87,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "663910",
+   "practica": "COLESTEROL NO HDL",
+   "norma": "- Comprende la realización de Colesterol, HDL y los correspondientes cálculos.",
+   "interpretacion": "Incluye los códigos: 660174, 661035.",
+   "seccion": "PMO/PE",
+   "pagina": 87,
+   "incluye": [
+    "660174",
+    "661035"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "663916",
+   "practica": "COLESTEROL REMANENTE",
+   "norma": "- Comprende la realización de Colesterol total, HDL-C y de LDL-C (medido) con el correspondiente cálculo.",
+   "interpretacion": "Incluye los códigos: 660174, 661035 y 1040.",
+   "seccion": "PMO/PE",
+   "pagina": 87,
+   "incluye": [
+    "660174",
+    "661035"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "664256",
+   "practica": "CRYPTOSPORIDIUM Sp,",
+   "norma": "- Comprende la Investigación Microscópica de Ag. (M.F.)",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 87,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "664623",
+   "practica": "ENA, Ac. Anti(ANTÍGENOS NUCLEARES EXTRAÍDOS Ac. Anti- )",
+   "norma": "- Comprende la realización de los Ac. Anti- : SSA - SSB - RNP y Sm.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 87,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "664775",
+   "practica": "ESPERMA, CÉLULAS REDONDAS CON DIFERENCIACIÓN DE PEROXIDASAS",
+   "norma": "",
+   "interpretacion": "Incluye el código: 664778.",
+   "seccion": "PMO/PE",
+   "pagina": 87,
+   "incluye": [
+    "664778"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "664825",
+   "practica": "ESPERMA, ESPERMATOZOIDES DE ORINA, RECUPERACIÓN PARA SELECCIÓN DIAGNÓSTICA",
+   "norma": "- Comprende: el informe del material recibido con recuento de espermatozoides, determinación de movilidad, vitalidad y selección de los mismos por técnica de swim up o gradiente según lo exija la muestra.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 87,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "664827",
+   "practica": "ESPERMA, ESPERMATOZOIDES DE ORINA, RECUPERACIÓN PARA SELECCIÓN EN INSEMINACIÓN",
+   "norma": "- Comprende: el informe del material recibido con recuento de espermatozoides, determinación de movilidad, vitalidad y selección de los mismos preparados para la inseminación, por técnica de swim up o gradiente según lo exija la muestra.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 87,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "664858",
+   "practica": "ESPERMA, MÓDULO I (ESPERMOGRAMA COMPLETO)",
+   "norma": "- Comprende la realización de: Examen Macroscópico: aspecto, volumen, licuefacción, viscosidad y Ph. Examen Microscópico (recuento; morfología espermática según la OMS y/o Kruger y vitalidad). Test de Eosina – Tinción de Peroxidasa. Química Seminal (dosaje de: Ácido cítrico, Fructosa, Proteínas totales).",
+   "interpretacion": "Incluye los códigos: 660298, 660167, 665478, 660763. Ante la solicitud médica con la prescripción: “Espermograma completo” Por ser una expresión muy amplia y abarcativa, se sugiere codificar con el presente Ítem a modo de unificar criterio y universalizar las pautas de trabajo siguiendo la recomendación de todo lo que comprende realizar de acuerdo a la Norma Mínima de Trabajo.",
+   "seccion": "PMO/PE",
+   "pagina": 88,
+   "incluye": [
+    "660167",
+    "660298",
+    "660763",
+    "665478"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "664860",
+   "practica": "ESPERMA, MÓDULO II (ESPERMOGRAMA AMPLIADO)",
+   "norma": "- Comprende: volumen, pH, viscosidad, licuefacción, recuento de espermatozoides, movilidad, vitalidad, morfología (criterio estricto), anticuerpos anti-espermatozoides directo, recuento de células redondas con diferenciación de peroxidasas, marcadores de secreción de glándulas anexas y epidídimos (Alfa glucosidasa neutra, Zn, Fructosa, Ácido Cítrico, Proteínas totales).",
+   "interpretacion": "Incluye los códigos: 660167, 660298, 665478, 669987, 662555, 664749 y 660763. (Mar test directo - Ac. Anti espermatozoide).",
+   "seccion": "PMO/PE",
+   "pagina": 88,
+   "incluye": [
+    "660167",
+    "660298",
+    "660763",
+    "662555",
+    "664749",
+    "665478",
+    "669987"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "664878",
+   "practica": "ESPERMA, PRUEBA DE SOBREVIDA ESPERMÁTICA",
+   "norma": "",
+   "interpretacion": "No incluye el código: 664941.",
+   "seccion": "PMO/PE",
+   "pagina": 88,
+   "incluye": [],
+   "no_incluye": [
+    "664941"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "664949",
+   "practica": "ESPERMA, SWIM UP (INSEMINACIÓN)",
+   "norma": "- Incluye la preparación de la muestra para ser Inseminada.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 88,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "664978",
+   "practica": "ESPERMA, TEST DE MOST",
+   "norma": "- Incluye Espermograma, Swim-up - Test diagnóstico.",
+   "interpretacion": "Incluye el código: 664941.",
+   "seccion": "PMO/PE",
+   "pagina": 88,
+   "incluye": [
+    "664941"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "665050",
+   "practica": "EUGLOBULINAS, LISIS de (pre y post-isquemia)",
+   "norma": "- Comprende la realización de la fracción de euglobulinas pre- y postisquemia en plasma para evaluar la actividad fibrinolítica.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 88,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "665061",
+   "practica": "FACTOR DE COAGULACIÓN (NO VIII / NO IX) DETECCIÓN DE ANTICUERPO",
+   "norma": "- Comprende la realización de tres factores para obtener el índice de inhibición de la actividad del factor en cuestión",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 88,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "665062",
+   "practica": "FACTOR DE COAGULACIÓN (NO VIII / NO IX) TITULACIÓN DE ANTICUERPO",
+   "norma": "- Comprende la realización de cinco factores para obtener la actividad coagulante residual de cinco mezclas, que permitan calcular el título del inhibidor del factor en cuestión.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 89,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "665063",
+   "practica": "FACTOR DE COAGULACIÓN VIII, TITULACIÓN DE ANTICUERPO (Titulación - Met. Bethesda)",
+   "norma": "- Comprende la realización de cinco FVIII para obtener la actividad coagulante residual de cinco mezclas, que permitan calcular el título del Inhibidor de FVIII.",
+   "interpretacion": "Implica una corrección con PN previa incubación de las muestras.",
+   "seccion": "PMO/PE",
+   "pagina": 89,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "665064",
+   "practica": "FACTOR DE COAGULACIÓN VIII, ANTICUERPO (Titulación - Met. Bethesda Crom.)",
+   "norma": "- Comprende la realización de cinco FVIII por método cromogénico para obtener la actividad residual de cinco mezclas, que permitan calcular el título del Inhibidor de FVIII.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 89,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "665066",
+   "practica": "FACTOR DE COAGULACIÓN VIII, DETECCIÓN DE ANTICUERPO",
+   "norma": "- Comprende la realización de: tres FVIII post incubación a 37°C para obtener el índice de inhibición de la actividad coagulante del FVIII.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 89,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "665068",
+   "practica": "FACTOR DE COAGULACIÓN IX, TITULACIÓN DE ANTICUERPO (Titulación - Met. Bethesda)",
+   "norma": "- Comprende la realización de cinco FIX para obtener la actividad coagulante residual de cinco mezclas, que permitan calcular el título del Inhibidor de FIX.",
+   "interpretacion": "Implica una corrección con PN previa incubación de las muestras.",
+   "seccion": "PMO/PE",
+   "pagina": 89,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "665069",
+   "practica": "FACTOR DE COAGULACIÓN IX, DETECCIÓN DE ANTICUERPO",
+   "norma": "- Comprende la realización de: tres FIX para obtener el índice de inhibición de la actividad coagulante del FIX.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 89,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "665116",
+   "practica": "FACTOR VON WILLEBRAND, Funcional",
+   "norma": "- Comprende la realización de: FvW Func con el cofactor de ristocetina por método automatizado y nuevas formas de evaluación de la función de la proteína.",
+   "interpretacion": "- Incluye código: 663905",
+   "seccion": "PMO/PE",
+   "pagina": 89,
+   "incluye": [
+    "663905"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "665871",
+   "practica": "HEPARINA, ACTIVIDAD ANTI XA de la (LMWH) - HEPARINA de BAJO PESO MOLECULAR (HBPM).",
+   "norma": "- Comprende la realización de: HEPARINA de BAJO PESO MOLECULAR (HBPM) o DOAC, ACTIVIDAD ANTI-XA - (Rivaroxaban, Apixaban), Cuantitativo o DOAC, ACTIVIDAD ANTI-Iia, (Dabigatrán), Cuantitativo",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 90,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666640",
+   "practica": "IgG - INMUNOGLOBULINA G, Índice de (LCR/Sérica)",
+   "norma": "- Comprende la realización de: Dosaje de Albúmina sérica y de LCR con IgG sérica y de LCR.",
+   "interpretacion": "Incluye los códigos: 660015 (x2), 660540, 666648.",
+   "seccion": "PMO/PE",
+   "pagina": 90,
+   "incluye": [
+    "660015",
+    "660540",
+    "666648"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666708",
+   "practica": "INDICE de INSULINO RESISTENCIA",
+   "norma": "- Comprende cálculos e informe de Índices de Insulino-Resistencia. - Incluye los dosajes de Glucosa e Insulina.",
+   "interpretacion": "Incluye los códigos: 660412, 660543.",
+   "seccion": "PMO/PE",
+   "pagina": 90,
+   "incluye": [
+    "660412",
+    "660543"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666711",
+   "practica": "INDICE de FUNCIÓN RENAL",
+   "norma": "- Comprende cálculos e informe de Índices de Función Renal. - Incluye el dosaje de Creatinina",
+   "interpretacion": "Incluye el código: 660192 y el cálculo del Índice de FGe.",
+   "seccion": "PMO/PE",
+   "pagina": 90,
+   "incluye": [
+    "660192"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666713",
+   "practica": "ÍNDICE de LESIÓN RENAL (ALBÚMINA / CREATININA) - urinario",
+   "norma": "- Comprende cálculos e informe de Índices de Lesión Renal. - Incluye los dosajes de Albuminuria y Creatininuria.",
+   "interpretacion": "Incluye los códigos: 661130, 660191 y el cálculo del Índice de Lesión Renal (RAC).",
+   "seccion": "PMO/PE",
+   "pagina": 90,
+   "incluye": [
+    "660191",
+    "661130"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666714",
+   "practica": "ÍNDICE de LESIÓN RENAL (PROTEINURIA / CREATININA) - urinario",
+   "norma": "- Comprende cálculos e informe de Índices de Lesión Renal. - Incluye los dosajes de Proteinuria y Creatininuria.",
+   "interpretacion": "Incluye los códigos: 660767, 660191 y el cálculo del Índice de Lesión Renal (RPC).",
+   "seccion": "PMO/PE",
+   "pagina": 90,
+   "incluye": [
+    "660191",
+    "660767"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666717",
+   "practica": "ÍNDICE de PRODUCCIÓN RETICULOCITARIA",
+   "norma": "- Comprende el cálculo e informe del índice de Producción Reticulocitaria. - Incluye las determinaciones de: Hematocrito, Hemoglobina y de Reticulocitos.",
+   "interpretacion": "Incluye los códigos: 660466, 660470, 660818 y el cálculo e informe correspondiente (IPR).",
+   "seccion": "PMO/PE",
+   "pagina": 90,
+   "incluye": [
+    "660466",
+    "660470",
+    "660818"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666720",
+   "practica": "ÍNDICE de RESORCIÓN ÓSEA.",
+   "norma": "- Comprende el cálculo e informe del Índice de Resorción Ósea. Incluye el dosaje de: calciuria y creatininuria en orina de 2 o de 24 hs.",
+   "interpretacion": "Incluye los códigos: 660136, 660191.",
+   "seccion": "PMO/PE",
+   "pagina": 90,
+   "incluye": [
+    "660136",
+    "660191"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666722",
+   "practica": "ÍNDICE de RIESGO CARDIOVASCULAR",
+   "norma": "- Comprende el cálculo e informe del Índice de Riesgo Cardiovascular.",
+   "interpretacion": "- No incluye las determinaciones y las mediciones necesarias para su obtención e informe.",
+   "seccion": "PMO/PE",
+   "pagina": 91,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666848",
+   "practica": "INMUNOFIJACIÓN – LCR",
+   "norma": "- Comprende la determinación de Inmunoglobulinas: A, G y M.",
+   "interpretacion": "No incluye los códigos: 660108, 660131.",
+   "seccion": "PMO/PE",
+   "pagina": 91,
+   "incluye": [],
+   "no_incluye": [
+    "660108",
+    "660131"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666850",
+   "practica": "INMUNOFIJACIÓN – sérica",
+   "norma": "- Comprende la determinación de Inmunoglobulinas: A, G y M.",
+   "interpretacion": "No incluye los códigos: 660108, 660131.",
+   "seccion": "PMO/PE",
+   "pagina": 91,
+   "incluye": [],
+   "no_incluye": [
+    "660108",
+    "660131"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666852",
+   "practica": "INMUNOFIJACIÓN – urinaria",
+   "norma": "- Comprende la determinación de Inmunoglobulinas: A, G y M.",
+   "interpretacion": "No incluye los códigos: 660108, 660131.",
+   "seccion": "PMO/PE",
+   "pagina": 91,
+   "incluye": [],
+   "no_incluye": [
+    "660108",
+    "660131"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666898",
+   "practica": "IRREGULARES ANTICUERPOS, Identificación.",
+   "norma": "- Comprende la determinación de anticuerpos sin cuantificar.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 91,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "666939",
+   "practica": "LACTOSA, TOLERANCIA A LA",
+   "norma": "- Comprende las 4 determinaciones de glucosa: Basal y post- 30, 60 y 120 min.",
+   "interpretacion": "No incluye el producto a administrar.",
+   "seccion": "PMO/PE",
+   "pagina": 91,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "667017",
+   "practica": "LEUCEMIA LINFOBLÁSTICA AGUDA, detección de variantes puntuales en",
+   "norma": "- Comprende la búsqueda de mutaciones con carácter diagnóstico o pronóstico a través de Secuenciación SANGER.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 91,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "667018",
+   "practica": "LEUCEMIA LINFOBLÁSTICA AGUDA, rearreglo de los genes de inmunoglobulina",
+   "norma": "- Comprende la caracterización de los reordenamientos genéticos de las cadenas pesadas y livianas (kappa) de inmunoglobulinas.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 91,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "667019",
+   "practica": "LEUCEMIA LINFOBLÁSTICA AGUDA, rearreglo de los genes del receptor de Linfocitos T",
+   "norma": "- Comprende la caracterización de los reordenamientos genéticos de las cadenas beta, gamma y delta del receptor de linfocitos T.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 91,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "667020",
+   "practica": "LEUCEMIA LINFOBLÁSTICA AGUDA, rearreglo Ig/TCR para enfermedad mínima residual",
+   "norma": "- Comprende el diseño de oligonucleótidos específicos de pacientes y cuantificación del reordenamiento clonal detectado al diagnóstico de la leucemia.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 91,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "667021",
+   "practica": "LEUCEMIA LINFOBLÁSTICA AGUDA, variante en número de copias de genes",
+   "norma": "- Comprende la búsqueda del número de copias de genes con carácter diagnóstico o pronóstico a través de MLPA.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 91,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "667022",
+   "practica": "LEUCEMIA MIELOBLÁSTICA AGUDA, detección de variantes puntuales en",
+   "norma": "- Comprende la búsqueda de mutaciones con carácter diagnóstico o pronóstico a través de Secuenciación SANGER.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 92,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "667489",
+   "practica": "MICOLOGÍA, CULTIVO DE HONGOS PRODUCTORES DE MICOSIS PROFUNDAS O SISTÉMICAS.",
+   "norma": "- Comprende cultivo de hongos productores de micosis profundas (sistémicas, hipodérmicas o dermohipodérmicas u orgánicas).",
+   "interpretacion": "No incluye códigos: 667490, 667491.",
+   "seccion": "PMO/PE",
+   "pagina": 92,
+   "incluye": [],
+   "no_incluye": [
+    "667490",
+    "667491"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "667490",
+   "practica": "MICOLOGÍA, IDENTIFICACIÓN DE HONGOS PRODUCTORES DE MICOSIS PROFUNDAS O SISTÉMICAS.",
+   "norma": "- Comprende identificación de hongos productores de micosis profundas (sistémicas, hipodérmicas o dermohipodérmicas u orgánicas).",
+   "interpretacion": "No incluye códigos: 667489, 667491.",
+   "seccion": "PMO/PE",
+   "pagina": 92,
+   "incluye": [],
+   "no_incluye": [
+    "667489",
+    "667491"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "667491",
+   "practica": "MICOLOGÍA, PRUEBA DE SENSIBILIDAD A ANTIFÚNGICOS.",
+   "norma": "- Comprende prueba de sensibilidad a antifúngicos en hongos productores de micosis profundas (sistémicas, hipodérmicas o dermohipodérmicas u orgánicas).",
+   "interpretacion": "No incluye códigos: 667489, 667490.",
+   "seccion": "PMO/PE",
+   "pagina": 92,
+   "incluye": [],
+   "no_incluye": [
+    "667489",
+    "667490"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "667775",
+   "practica": "SCREENING NEONATAL AMPLIADO POR ESPECTROMETRÍA DE MASA EN TANDEM (PESQUISA NEONATAL AMPLIADA POR ESPECTROMETRÍA DE MASA EN TANDEM): Aminoácidos y Acilcarnitinas.",
+   "norma": "- Comprende la realización de prácticas en muestras de sangre entera de recién nacidos colectadas en papel de filtro, que permiten la detección simultánea de diferentes Aminoacidopatías, Acidurias Orgánicas y Defectos de la Oxidación de Ácidos Grasos. Aminoacidopatías: Fenilcetonuria, Enfermedad de Jarabe de Arce, Homocistinuria, Citrulinemia Tipo I, Acidemia Argininosuccínica, Tirosinemia Tipo I. Acidurias Orgánicas: Acidemia Isovalérica, Acidemia Glutárica Tipo I, Acidemia 3-hidroxi-3-metilGlutárica, Deficiencia Múltiple de Carboxilasas, Acidemia Metilmalónica, Deficiencia de 3-metilcrotonil-CoA Carboxilasa, Acidemia Metilmalónica, Acidemia Propiónica, Deficiencia de β-Cetotiolasa. Defectos de Oxidación de Ácidos Grasos: Deficiencia de Acil-CoA Deshidrogenasa de cadena media (MCAD), Deficiencia de Acil-CoA Deshidrogenasa de cadena muy larga (VLCAD), Deficiencia de 3-OH-Acil CoA Deshidrogenasa de cadena larga (LCHAD), Deficiencia de Proteína Trifuncional, Déficit Primario de Carnitina.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 92,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "667999",
+   "practica": "PANEL HEPÁTICO INMUNOLÓGICO",
+   "norma": "- Comprende la realización de: ANTI M2 - ANTI gp210 - ANTI sp100 - ANTI LKM 1 - ANTI LC1 - ANTI SLA - ANTI F-ACTINA.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 93,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "668018",
+   "practica": "PPAP-A (PROTEÍNA A PLASMÁTICA ASOCIADA A EMBARAZO)",
+   "norma": "- Comprende la realización de: PAPP-A a efectuar conjuntamente con BETA Libre hCG.",
+   "interpretacion": "No incluye el código: 663056. Cubre solo determinación de PAPP-A sin incluir BETA Libre hCG.",
+   "seccion": "PMO/PE",
+   "pagina": 93,
+   "incluye": [],
+   "no_incluye": [
+    "663056"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "668298",
+   "practica": "PERFIL LIPÍDICO",
+   "norma": "- Comprende la realización de: Colesterol Total - HDL-Colesterol - LDL Colesterol - Triglicéridos.",
+   "interpretacion": "Incluye los códigos: 660174, 661035, 661040, 660876.",
+   "seccion": "PMO/PE",
+   "pagina": 93,
+   "incluye": [
+    "660174",
+    "660876",
+    "661035",
+    "661040"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "668327",
+   "practica": "PESTICIDAS NITROGENADOS - c/u",
+   "norma": "- Comprende la detección de los siguientes productos: AMETRYN, ATRAZINA, PROMETRYN, PROPAZINA, SIMAZINA, TERBUTRYN y TERBUTHYLAZINE.",
+   "interpretacion": "Incluye la determinación por screening de los siguientes códigos: 662598, 662850, 668584, 668588, 669067, 669309, 669311.",
+   "seccion": "PMO/PE",
+   "pagina": 93,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "668332",
+   "practica": "PESTICIDAS ORGANOCLORADOS (plaguicidas), urinarios",
+   "norma": "- Comprende la detección de los siguientes productos: ALDRÍN, Alfa-BHC, Beta-BHC, 4,4’-DDD (p,p’-DDD), 4,4’-DDE (p,p’-DDE), 4,4’-DDT (p,p’-DDT), Delta-BHC, DIELDRÍN, ENDOSULFÁN I, ENDOSULFÁN II, ENDOSULFÁN SULFATO, ENDRÍN, ENDRÍN ALDEHÍDO, Gamma-BHC, HEPTACLORO, HEPTACLORO EPÓXIDO y LINDANE.",
+   "interpretacion": "Incluye la determinación por screening de los siguientes códigos: 662469, 662538, 663016, 664307, 664315, 664324, 664324, 664350, 664392, 664648, 664649, 664652, 664666, 664668, 665520, 665520, 666016, 666019, 667119.",
+   "seccion": "PMO/PE",
+   "pagina": 93,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "668337",
+   "practica": "PESTICIDAS ORGANOFOSFORADOS (plaguicidas - parathion), plasmáticos",
+   "norma": "- Comprende la detección de los siguientes productos: CLORPIRIFOS ETIL, DIAZINÓN, DIMETOATO, DISULFOTON, ETIÓN, FAMFUR, FENITROTIÓN, FORATO, MALATIÓN, METIL PARATIÓN, METIL-TRITÓN, O,O,O-TIETILFOSFOROTOATO, PARATIÓN, SULFOTEP, TIONACINA.",
+   "interpretacion": "Incluye la determinación por screening de los siguientes códigos: 663756, 664388, 664435, 664452, 665043, 665127, 665204, 665307, 667319, 667449, 667454, 667919, 668170, 669246, 669426.",
+   "seccion": "PMO/PE",
+   "pagina": 93,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "668366",
+   "practica": "PLAQUETARIA AGREGACIÓN en PRP (con 5 inductores)",
+   "norma": "- Comprende la realización de un PRP y el ensayo de cinco inductores (ADP, Epinefrina, Colágeno, Ac. Araquidónico y Ristocetina).",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 93,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "668369",
+   "practica": "PLAQUETARIA AGREGACIÓN RÁPIDA para ASPIRINA (Método Óptico POC)",
+   "norma": "- Comprende el uso POC y no el uso de agregación plaquetaria.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 94,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "668370",
+   "practica": "PLAQUETARIA AGREGACIÓN RÁPIDA para P2Y12 (Método Óptico POC)",
+   "norma": "- Comprende el uso POC y no el uso de agregación plaquetaria.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 94,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "668375",
+   "practica": "PLAQUETAS, Ac. Anti-",
+   "norma": "- Comprende la realización por Citometría de flujo.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 94,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "668378",
+   "practica": "PLAQUETAS, INDICES PLAQUETARIOS",
+   "norma": "- Comprende la realización de volumen plaquetario medio (VPM) y ancho de distribución plaquetaria (ADP).",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 94,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "668379",
+   "practica": "PLASMA RICO EN PLAQUETAS, PREPARACIÓN DE (PRP).",
+   "norma": "La práctica comprende la preparación de productos biológicos autólogos derivados de sangre periférica, incluyendo Plasma Rico en Plaquetas (PRP), Fibrina Rica en Plaquetas (PRF), geles plaquetarios y demás formulaciones obtenidas mediante procedimientos bioquímicos estandarizados. La prestación incluye las etapas preanalítica, analítica y de acondicionamiento del producto biológico, necesarias para su utilización clínica. Norma complementaria: La unidad base comprende el procesamiento de hasta 4 tubos de extracción o la obtención de hasta 4 ml de producto biológico, según la técnica empleada. Por cada tubo ó 1 ml adicional de producto biológico preparado, se adicionarán 10 Unidades Bioquímicas (UB)",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 94,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "668977",
+   "practica": "SANGRÍA, TIEMPO DE Método de Ivy",
+   "norma": "- Comprende el Método de Ivy. - No se debe utilizar este código para el Método de Duke.",
+   "interpretacion": "No incluye el código: 660169.",
+   "seccion": "PMO/PE",
+   "pagina": 94,
+   "incluye": [],
+   "no_incluye": [
+    "660169"
+   ],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "669026",
+   "practica": "SENSIBILIDAD ALIMENTARIA, PANEL de Ac. IgG Anti-",
+   "norma": "- Comprende la realización de 10 Anticuerpos IgG Específicos de alimentos solicitados por intolerancia alimenticia.",
+   "interpretacion": "Se incluye un código cada 10 determinaciones según Anticuerpos IgG específicos de alimentos solicitados en prescripción médica.",
+   "seccion": "PMO/PE",
+   "pagina": 95,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "669127",
+   "practica": "SREPTOCOCCUS BETA HEMOLÍTICO Grupo B - Prenatal",
+   "norma": "- Comprende la realización de la Investigación de Streptococcus beta hemolíticos en ambas muestras: Vaginal y Anal, a realizarse en mujeres embarazadas a partir de las 35 semanas de gestación.",
+   "interpretacion": "Según Ley 26369. Pasa al código 660844.",
+   "seccion": "PMO/PE",
+   "pagina": 95,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "669183",
+   "practica": "SUBPOBLACIONES LINFOCITARIAS - SCREENING (PANEL).",
+   "norma": "- Corresponde realizar hasta 7 CD.",
+   "interpretacion": "Se incluyen hasta 7 determinaciones de CD. De superar la cantidad de 7 CD se codifican individualmente como 663537.",
+   "seccion": "PMO/PE",
+   "pagina": 95,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "669223",
+   "practica": "SUDOR, TEST CONFIRMATORIO.",
+   "norma": "- Comprende la determinación de Sodio y Cloro en sudor, previa Iontoforesis, mediante Metodología con Inductor de Sudor con corriente iontoforética de configuración automática para la recolección de la muestra y sistema de circuitos electrónicos.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 95,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "669637",
+   "practica": "TRANSLOCACIÓN, varias - Cualitativa (c/u)",
+   "norma": "Comprende la realización de la detección por PCR punto final de una translocación cromosómica característica en leucemias y/o tumores.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 95,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "669642",
+   "practica": "TRANSLOCACIÓN, varios - Cuantitativa (c/u)",
+   "norma": "- Comprende la cuantificación del transcripto de fusión característico de Leucemias y/o tumores.",
+   "interpretacion": "",
+   "seccion": "PMO/PE",
+   "pagina": 95,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "669672",
+   "practica": "TRIPLE TEST",
+   "norma": "- Incluye el dopaje de Beta-HCG, AFP y UE3 (Estriol no conjugado o E3 Libre).",
+   "interpretacion": "Incluye los códigos: 660020, 661175 y 665033.",
+   "seccion": "PMO/PE",
+   "pagina": 95,
+   "incluye": [
+    "660020",
+    "661175",
+    "665033"
+   ],
+   "no_incluye": [],
+   "incluido_en": [],
+   "anula": []
+  },
+  {
+   "codigo": "669759",
+   "practica": "UREAPLASMA UREALÍTICUM (Cultivo)",
+   "norma": "- Comprende la realización de MYCOPLASMA - UREAPLASMA, por Cultivo.",
+   "interpretacion": "Incluido en el código 667700.",
+   "seccion": "PMO/PE",
+   "pagina": 95,
+   "incluye": [],
+   "no_incluye": [],
+   "incluido_en": [
+    "667700"
+   ],
+   "anula": []
+  }
+ ]
+}

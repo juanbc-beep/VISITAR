@@ -7,8 +7,13 @@
 //   · los códigos que ya tenían U.B. siguen diciendo «base v2016» con su valor de siempre;
 //   · lo mismo del lado del Único (su ficha cita la U.B. del NBU equivalente).
 //
-//   660044 (ub vacía, PDF 6, vigente 5)  -> «CUBRA 2012: 6»
-//   660005 (ub 15, PDF 10, vigente 20)   -> sigue «base v2016: 15» (el PDF NO se aplicó)
+//   660044 (ub vacía, PDF 6, vigente 12) -> «CUBRA 2012: 6»
+//   660005 (ub 15, PDF 10, vigente 30)   -> sigue «base v2016: 15» (el PDF NO se aplicó)
+//
+// Las vigentes son las del NBU · Actualización 2026 (ver HANDOFF 4.13), que es lo que la app
+// muestra y multiplica. El caso no las fija a un número: lo que prueba es que aplicar el PDF
+// de 2012 NO las pisa — si mañana sale otra actualización, el invariante sigue siendo el
+// mismo y el caso no hay que tocarlo.
 
 import { chromium } from 'playwright';
 import { crearDB, altaUsuario, instalarSimulador } from '../simulador.mjs';
@@ -48,7 +53,8 @@ async function main() {
     };
 
     const cargado = await valorizacion('660044');
-    afirmar(cargado.includes('vigente') && cargado.includes('5'), `la U.B. vigente (5) tiene que seguir ahí, vino: ${cargado}`);
+    afirmar(/U\.B\. vigente \(NBU[^)]*2026[^)]*\): 12/.test(cargado),
+      `la U.B. vigente tiene que seguir siendo la del NBU 2026 (12), no la del PDF, vino: ${cargado}`);
     afirmar(cargado.includes('CUBRA 2012: 6'), `el valor cargado tiene que decir «CUBRA 2012: 6», vino: ${cargado}`);
     afirmar(!cargado.includes('base v2016'), 'no puede rotular de 2016 un valor de CUBRA 2012');
 
@@ -85,7 +91,14 @@ async function main() {
     for (const [c, e] of Object.entries(cur.no_aplicadas)) {
       afirmar(nbu[c].valor.ub === e.ub_base && !nbu[c].valor.ub_fuente, `el ${c} no se tenía que haber tocado (base ${e.ub_base})`);
     }
-    afirmar(Object.keys(cur.valores).every(c => nbu[c].valor.ub_vigente != null), 'todos los completados conservan su U.B. vigente');
+    /* Conservan su U.B. vigente todos menos los que el NBU 2026 renumeró a otra práctica y
+       dejó por presupuesto (667022, 667626): ahí la vigente que había era del código anterior
+       y arrastrarla haría facturar una práctica con el valor de otra. Ver HANDOFF 4.13. */
+    const renumPP = Object.keys(cur.valores).filter(c =>
+      nbu[c].nbu2026 && nbu[c].nbu2026.renumerada && nbu[c].nbu2026.estado !== 'vigente');
+    const perdidos = Object.keys(cur.valores).filter(c => nbu[c].valor.ub_vigente == null);
+    afirmar(perdidos.every(c => renumPP.includes(c)),
+      'sólo pueden quedar sin U.B. vigente los renumerados por el 2026: ' + perdidos.join(', '));
   });
 
   await browser.close();

@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Assemble the unified intelligent NBU database from catalog.json + intel.json (+ 2024 overlay)."""
 import json, os, re, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from nbu2026_apply import (EST_LABEL, ROTULO_2026, aplicar_nbu2026, auditoria_2026,
+                           reequivalenciar_unico_lab, estado_unico_y_auditorias)
 from collections import defaultdict
 
 catalog = json.load(open("catalog.json"))
@@ -229,6 +232,9 @@ def aplicar_ub_cubra2012(records, rutas=("data/nbu_ub_cubra2012.json", "nbu_ub_c
     return n
 _ub_cubra = aplicar_ub_cubra2012(records)
 print(f"U.B. CUBRA 2012 (PDF): aplicadas {_ub_cubra}", file=sys.stderr)
+
+OV26 = aplicar_nbu2026(records, classify, extract_frecuencia)
+
 
 # ---------- reverse relationships (bidirectional graph) ----------
 for code, rec in records.items():
@@ -718,6 +724,8 @@ except FileNotFoundError:
         UNICO_LAB = json.load(open("unico_lab.json", encoding="utf-8"))
     except FileNotFoundError:
         UNICO_LAB = []
+
+reequivalenciar_unico_lab(UNICO_LAB, OV26)
 
 lab_added = lab_annot = lab_nofit = 0
 nbu_to_ulab = {}   # NBU code -> ÚNICO-lab _key (para traducir relaciones/parentesco)
@@ -1509,6 +1517,11 @@ for _k, _r in records.items():
     if code2ley.get(_k):
         _r["leyes_rel"] = code2ley[_k]; _ley_n += 1
 print(f"relaciones inversas: {_cie_n} códigos con CIE-10 · {_ley_n} códigos con normativa", file=sys.stderr)
+
+if OV26:
+    estado_unico_y_auditorias(records, OV26, leyes)
+
+
 
 # ---------- SURGE — Sistema Único de Reintegro por Gestión de Enfermedades ----------
 try:

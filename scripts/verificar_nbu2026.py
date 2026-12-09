@@ -131,68 +131,18 @@ for c in sorted(set(list(nbu)+list(pdfm))):
 
 
 # ---- marca ----
-TEAL='FF0D7A86'; TEAL_INK='FF0A5A63'; SOFT='FFD6ECEE'; TINTA='FF1B2A2E'; GRIS='FF6B7A7E'
-AMBAR='FFFFF4D6'; AMBAR_TX='FF8A5A00'; ROJO='FFFDE7E9'; ROJO_TX='FF9B1C2E'
-VERDE='FFE8F5EC'; VERDE_TX='FF14612F'; AZUL='FFEAF2FB'; AZUL_TX='FF1A4E8A'
-BLANCO='FFFFFFFF'; LINEA='FFDCE4E6'
+# Vive en scripts/estilo_xlsx.py: la comparte con resultado_nbu2026.py, para que el teal
+# y el formato del encabezado no se separen entre los dos libros.
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from estilo_xlsx import (TEAL, TEAL_INK, SOFT, TINTA, GRIS, AMBAR, AMBAR_TX, ROJO, ROJO_TX,
+                         VERDE, VERDE_TX, AZUL, AZUL_TX, BLANCO, LINEA, F, BOX, BOT,
+                         SI, NO, sino, f2, libro, pinta, banda)
+from estilo_xlsx import hoja as _hoja
 
-F=lambda c: PatternFill('solid',fgColor=c)
-thin=Side(style='thin',color=LINEA)
-BOX=Border(left=thin,right=thin,top=thin,bottom=thin)
-BOT=Border(bottom=thin)
+wb = libro()
+hoja = lambda *a, **k: _hoja(wb, *a, **k)
 
-wb=openpyxl.Workbook()
-wb.remove(wb.active)
-
-def hoja(nombre, cols, filas, titulo, bajada, anchos=None, congelar='A5'):
-    ws=wb.create_sheet(nombre)
-    ws.sheet_properties.tabColor=TEAL[2:]
-    ws.sheet_view.showGridLines=False
-    # titulo
-    ws['A1']=titulo; ws['A1'].font=Font(name='Segoe UI Semibold',size=15,color=TEAL_INK)
-    ws['A2']=bajada; ws['A2'].font=Font(name='Segoe UI',size=9.5,color=GRIS)
-    ws.row_dimensions[1].height=24; ws.row_dimensions[2].height=16; ws.row_dimensions[3].height=6
-    hr=4
-    for j,c in enumerate(cols,1):
-        cel=ws.cell(row=hr,column=j,value=c)
-        cel.font=Font(name='Segoe UI Semibold',size=9.5,color=BLANCO)
-        cel.fill=F(TEAL); cel.alignment=Alignment(vertical='center',horizontal='center',wrap_text=True)
-        cel.border=BOX
-    ws.row_dimensions[hr].height=30
-    for i,fila in enumerate(filas):
-        for j,v in enumerate(fila,1):
-            cel=ws.cell(row=hr+1+i,column=j,value=v)
-            cel.font=Font(name='Segoe UI',size=9.5,color=TINTA)
-            cel.border=BOX
-            cel.alignment=Alignment(vertical='center',wrap_text=False)
-            if isinstance(v,float): cel.number_format='0.##'
-    if anchos:
-        for j,w in enumerate(anchos,1): ws.column_dimensions[get_column_letter(j)].width=w
-    ws.freeze_panes=congelar
-    if filas:
-        ref=f'A{hr}:{get_column_letter(len(cols))}{hr+len(filas)}'
-        ws.auto_filter.ref=ref
-    return ws, hr
-
-def pinta(ws,hr,nfilas,col,mapa):
-    """Colorea una columna segun texto."""
-    for i in range(nfilas):
-        cel=ws.cell(row=hr+1+i,column=col)
-        v=cel.value
-        if v in mapa:
-            bg,tx=mapa[v]; cel.fill=F(bg); cel.font=Font(name='Segoe UI Semibold',size=9,color=tx)
-            cel.alignment=Alignment(vertical='center',horizontal='center',wrap_text=True)
-
-def banda(ws,hr,nfilas,ncols):
-    for i in range(nfilas):
-        if i%2: 
-            for j in range(1,ncols+1):
-                c=ws.cell(row=hr+1+i,column=j)
-                if c.fill.fgColor.rgb in (None,'00000000'): c.fill=F('FFF7FAFA')
-
-SI='Sí'; NO='—'
-def sino(b): return SI if b else NO
-def f2(v): return None if v is None else float(v)
 
 # ===================== 1. RESUMEN =====================
 ws=wb.create_sheet('Resumen'); ws.sheet_view.showGridLines=False

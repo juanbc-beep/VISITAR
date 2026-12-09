@@ -34,7 +34,7 @@
      alojamiento. -->
 <meta http-equiv="Content-Security-Policy" content="
   default-src 'self';
-  script-src 'self' 'sha256-MXq2q5t2rrJvd00GMwTNlFpKjlTqi7XRxh3rt8KhP2E=' 'sha256-BM86PXUZpwaeT/Anw+GFvkrNHO+QLxIddmHnjoGeEAs=' 'sha256-sWOWPSeX9U8jZ/zdHPFwPR0s6lAbCU6K66xBwXtQnYw=';
+  script-src 'self' 'sha256-MXq2q5t2rrJvd00GMwTNlFpKjlTqi7XRxh3rt8KhP2E=' 'sha256-BM86PXUZpwaeT/Anw+GFvkrNHO+QLxIddmHnjoGeEAs=' 'sha256-xpih3DSjfYEBoj48aDyXYauUPQ13AdlaJUAb2qwwkdA=';
   style-src 'self' 'unsafe-inline';
   img-src 'self' data: blob:;
   font-src 'self' data:;
@@ -1078,6 +1078,29 @@ aside{position:sticky;top:128px;display:flex;flex-direction:column;gap:16px;max-
 .norma-txt{font-size:14px;color:var(--ink-2);background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);padding:13px 16px;line-height:1.55}
 .norma-txt .nt-lbl{font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:var(--muted);font-weight:700;display:block;margin-bottom:4px}
 .norma-txt+.norma-txt{margin-top:4px}
+/* ---------- estado en el NBU 2026 ---------- */
+/* La actualización 2026 renumeró prácticas: un mismo número puede nombrar hoy otra
+   determinación. Por eso el estado va arriba de la valorización y con color propio:
+   el que liquida tiene que verlo antes de mirar la U.B., no después. */
+.e26{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:13px 16px;border-radius:var(--radius);
+  background:var(--new-soft);border:1px solid color-mix(in srgb,var(--new) 30%,transparent)}
+.e26.v-presupuesto,.e26.v-sin_ub_propia{background:var(--norma-soft);border-color:color-mix(in srgb,var(--norma) 30%,transparent)}
+.e26.v-desuso,.e26.v-no_vigente_2026{background:var(--urg-soft);border-color:color-mix(in srgb,var(--urg) 32%,transparent)}
+.e26 .e26-chip{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;padding:4px 9px;border-radius:12px;
+  background:var(--new);color:var(--sobre-acento)}
+.e26.v-presupuesto .e26-chip,.e26.v-sin_ub_propia .e26-chip{background:var(--norma)}
+.e26.v-desuso .e26-chip,.e26.v-no_vigente_2026 .e26-chip{background:var(--urg)}
+.e26 .e26-ub{font-family:var(--font-mono);font-variant-numeric:tabular-nums;font-size:24px;font-weight:800;color:var(--ink);line-height:1}
+.e26 .e26-s{font-size:13px;color:var(--ink-2)}
+.e26 .e26-meta{flex-basis:100%;font-size:12px;color:var(--muted);border-top:1px dashed var(--line-2);padding-top:9px;margin-top:2px;
+  display:flex;flex-wrap:wrap;gap:4px 16px}
+.e26-aviso{flex-basis:100%;font-size:13px;line-height:1.5;color:var(--ink-2);background:var(--urg-soft);
+  border:1px solid color-mix(in srgb,var(--urg) 32%,transparent);border-left:3px solid var(--urg);border-radius:8px;padding:10px 13px}
+.e26-aviso b{color:var(--urg)}
+/* La auditoría de autorizaciones contesta otra pregunta que la de facturación
+   —si corresponde hacerla, no cuánto se cobra— así que se lee aparte y en otro color. */
+.audit.aut li{background:var(--norma-soft);border-left-color:var(--norma)}
+.audit.aut li .mono{color:var(--norma)}
 .audit{display:flex;flex-direction:column;gap:8px}
 .audit li{list-style:none;display:flex;flex-wrap:wrap;gap:10px;font-size:14px;color:var(--ink-2);padding:11px 14px;
   background:var(--accent-soft);border-radius:10px;border-left:3px solid var(--accent);line-height:1.45}
@@ -2768,6 +2791,60 @@ function fmtMoney(n){return '$'+Number(n).toLocaleString('es-AR',{maximumFractio
    con ése: llamar «base v2016» a un valor de 2012 sería mentirle al que audita. */
 const ubRotulo=v=>(v&&v.ub_fuente)?esc(v.ub_fuente):'base v2016';
 function getUB(c){if(!c||!c.valor)return null;return c.valor.ub_vigente!=null?c.valor.ub_vigente:c.valor.ub;}
+/* ---------- NBU · Versión 2012 · Actualización 2026 (CUBRA) ----------
+   El estado de una práctica en la edición vigente. Son cinco y ninguno es
+   intercambiable con otro:
+
+     vigente          tiene U.B. propia en 2026.
+     sin_ub_propia    el 2026 le pone «0,0»: se hace, pero no se factura aparte
+                      porque ya está comprendida en otro código. No es «sin valor»:
+                      tratarlo como cero deja el arancel en cero, y tratarlo como
+                      «sin dato» hace que se cobre dos veces lo mismo.
+     presupuesto      «PP»: se cotiza caso por caso, sin U.B. de referencia.
+     desuso           el 2026 la lista entre las prácticas en desuso.
+     no_vigente_2026  estaba en 2012/2016 y el 2026 no la trae. Se conserva con su
+                      valor histórico para poder leer facturación y expedientes
+                      anteriores, pero no se factura con el nomenclador vigente. */
+const EST26_TXT={
+  vigente:['U.B. propia en la edición 2026','Se factura con esta U.B.'],
+  sin_ub_propia:['Sin U.B. propia — ya está incluida en otro código','No se factura por separado'],
+  presupuesto:['Por presupuesto (PP) — sin U.B. de referencia','Se conviene caso por caso'],
+  desuso:['En desuso según el NBU 2026','No facturar en prestaciones nuevas'],
+  no_vigente_2026:['Fuera de la edición 2026','Se conserva por facturación anterior'],
+};
+const EST26_CHIP={vigente:'Vigente 2026',sin_ub_propia:'Incluida en otro código',
+  presupuesto:'Por presupuesto',desuso:'En desuso',no_vigente_2026:'No vigente en 2026'};
+function bloque2026(c){
+  const n=c.nbu2026||{}, est=n.estado||'vigente';
+  const txt=EST26_TXT[est]||EST26_TXT.vigente;
+  const esUnico=c.nomenclador==='UNICO';
+  const ub=esUnico?n.ub_unico_2026:n.ub;
+  const ant=esUnico?n.ub_unico_anterior:null;
+  const meta=[];
+  if(n.seccion)meta.push('Sección '+esc(n.seccion==='GESTION'?'Gestión Administrativa':n.seccion==='PMO'?'P.M.O.':'Prácticas Especiales (P.E.)'));
+  if(esUnico&&n.equivalente)meta.push('Equivale al NBU <b>'+esc(n.equivalente)+'</b>'+(n.determinacion_2026?' — '+esc(n.determinacion_2026):''));
+  if(esUnico&&n.ub_nbu_2026!=null&&n.ub_nbu_2026!==ub)meta.push('En el NBU 2026: <b>'+n.ub_nbu_2026+'</b> U.B.');
+  if(n.pagina)meta.push('PDF oficial, pág. '+n.pagina);
+  if(n.origen_equivalencia)meta.push(esc(n.origen_equivalencia));
+  let avisos='';
+  if(n.renumerada&&c.nombre_edicion_anterior)
+    avisos+='<div class="e26-aviso"><b>Código reasignado.</b> En la edición anterior este número era «'+esc(c.nombre_edicion_anterior)+'». Un pedido o una factura con el nombre viejo y este número no hablan de la misma práctica: verificar qué se realizó antes de liquidar.</div>';
+  if(n.nueva)
+    avisos+='<div class="e26-aviso"><b>Nueva en 2026.</b> No existía en la edición anterior. Si el convenio todavía no la incorporó, no hay valor pactado con el que liquidarla.</div>';
+  if(c.alerta_cruce_2026){
+    const a=c.alerta_cruce_2026;
+    avisos+='<div class="e26-aviso"><b>Revisar el cruce.</b> '+linkCodes(esc(a.motivo))
+      +(a.candidato?' Candidato del NBU 2026: <b>'+linkCodes(esc(a.candidato))+'</b>.':'')
+      +' Hasta confirmarlo se liquida con <b>'+esc(String(a.ub_conservada))+'</b> U.B.</div>';
+  }
+  return '<div class="sec"><div class="slabel">Estado en el NBU 2026</div>'
+    +'<div class="e26 v-'+est+'"><span class="e26-chip">'+esc(EST26_CHIP[est]||est)+'</span>'
+    +(ub!=null&&ub!==0?'<span class="e26-ub">'+ub+'</span><span class="e26-s">U.B.'
+        +(ant!=null&&ant!==ub?' · antes '+ant:'')+'</span>':'')
+    +'<span class="e26-s">'+esc(txt[0])+' · <b>'+esc(txt[1])+'</b></span>'
+    +(meta.length?'<div class="e26-meta">'+meta.map(m=>'<span>'+m+'</span>').join('')+'</div>':'')
+    +avisos+'</div></div>';
+}
 function aranStr(ub){return (ubValue>0&&ub!=null)?fmtMoney(ub*ubValue):'';}
 function starBtn(code){return `<span class="star${FAVS.has(code)?' on':''}" data-fav="${code}" role="button" aria-label="Favorito" title="Marcar favorito">${FAVS.has(code)?'★':'☆'}</span>`;}
 
@@ -2878,6 +2955,14 @@ const GRUPOS_FLAGS=[
   ['Estado del dato',[['con_rel','Con relaciones'],['con_equiv','Con equivalencia (Único)'],
     ['sin_equiv','⚠ Sin equivalencia (Único)'],['valores','Con valores validados'],
     ['new2024','Actualizado 2024'],['pcr','Metodología PCR']]],
+  /* La actualización 2026 no es un dato más de la ficha: es trabajo. Son 237 prácticas
+     nuevas, 66 números que pasaron a nombrar otra práctica, 436 que salieron de la
+     edición y 18 cruces con el Único que conviene mirar de nuevo. Sin filtro hay que
+     dar con ellos de casualidad entre 6.715 códigos, que es como no tenerlos. */
+  ['NBU · Actualización 2026',[['ub2026','↑ U.B. actualizada 2026'],
+    ['nuevo2026','✦ Nueva en 2026'],['renum2026','⇄ Código reasignado en 2026'],
+    ['pp2026','Por presupuesto en 2026'],['novig2026','⚠ No vigente en 2026'],
+    ['alerta2026','⚑ Cruce a revisar']]],
 ];
 const FLAGS=GRUPOS_FLAGS.flatMap(([,l])=>l);
 const revisionPuesta=k=>!!(window.NBUProfile&&NBUProfile.revisionDe&&NBUProfile.revisionDe(claveObs(k)));
@@ -2890,11 +2975,17 @@ window.pintarFiltros=()=>pintarFiltros();
    de verdad hay algo pendiente, y vuelve solo el día que lo haya. */
 const hayAlcanceDudoso=()=>Object.values(BYCODE).some(c=>
   c.alcance_nn&&c.alcance_nn.texto&&c.alcance_nn.fuente!=='original');
+/* Mismo criterio para la edición 2026: si la base cargada es anterior, el bloque de
+   filtros no existe en vez de quedar en cero. */
+const hay2026=()=>!!(typeof DB!=='undefined'&&DB&&DB.meta&&DB.meta.nbu2026);
 function pintarFiltros(){
   const med=!!(window.NBUProfile&&NBUProfile.esMedico&&NBUProfile.esMedico());
   const puestos=new Set(state.flags);
   const dudosos=hayAlcanceDudoso();
-  el('fFlags').innerHTML=GRUPOS_FLAGS.filter(([,,solo])=>solo!=='med'||med).map(([t,lst])=>
+  const v26=hay2026();
+  el('fFlags').innerHTML=GRUPOS_FLAGS
+    .filter(([,,solo])=>solo!=='med'||med)
+    .filter(([t])=>t!=='NBU · Actualización 2026'||v26).map(([t,lst])=>
     `<div class="fsub">${t}</div>`+lst
       .filter(([k])=>k!=='alcance_dudoso'||dudosos)
       .map(([k,l])=>
@@ -3141,6 +3232,23 @@ function passFlags(c){
     if(f==='pcr'&&!c.flags.pcr)return false;
     if(f==='con_rel'&&!hasRel(c))return false;
     if(f==='new2024'&&c.valor.ub_actualizado_2024==null)return false;
+    /* Los seis de la actualización 2026. «U.B. actualizada» se lee del dato, no de una
+       lista aparte: en el Único la comparación es contra la U.B. que tenía la planilla,
+       y en el NBU contra la de la edición anterior — son dos campos distintos porque
+       son dos nomencladores distintos, y confundirlos daría de alta cambios que no
+       hubo. */
+    if(f==='ub2026'){
+      const n=c.nbu2026||{};
+      const antU=n.ub_unico_anterior, actU=n.ub_unico_2026;
+      const movUnico=(antU!=null&&actU!=null&&antU!==actU)||c.valor.ub_edicion_anterior!=null;
+      const movNBU=c.valor.ub_2026!=null&&c.valor.ub_2026!==0&&c.valor.ub!=null&&c.valor.ub_2026!==c.valor.ub;
+      if(!(movUnico||movNBU))return false;
+    }
+    if(f==='nuevo2026'&&!(c.nbu2026&&c.nbu2026.nueva))return false;
+    if(f==='renum2026'&&!(c.nbu2026&&c.nbu2026.renumerada))return false;
+    if(f==='pp2026'&&(c.nbu2026||{}).estado!=='presupuesto')return false;
+    if(f==='novig2026'&&(c.nbu2026||{}).estado!=='no_vigente_2026')return false;
+    if(f==='alerta2026'&&!c.alerta_cruce_2026)return false;
     /* FAVS guarda la clave interna (_key), que en el Único lleva una U adelante:
        comparar contra c.code hacía que los favoritos del Único se guardaran y se
        vieran con la estrella marcada, pero nunca pasaran el filtro. Cuatro
@@ -4962,8 +5070,19 @@ function veredictoHTML(c){
     <span class="vt-v">${esc(String(vv))}</span><span class="vt-s">${esc(vs)}</span></button>`);
   // 3. autorización — todas las prácticas se toman como autorización previa
   const nreq=(c.surge&&c.surge.requerimiento)?c.surge.requerimiento.length:0;
-  t.push(`<button class="vtile warn" data-ir="${c.surge?'surge':'auditoria'}"><span class="vt-l">Autorización</span>
-    <span class="vt-v">Previa</span><span class="vt-s">${nreq?nreq+' requisito'+(nreq!==1?'s':'')+' SURGE':(c.flags.requiere_norma?'requiere norma':'sin requisitos cargados')}</span></button>`);
+  /* El atajo lleva a la auditoría de autorizaciones cuando la hay: es la sección que
+     contesta la pregunta del mosaico. Antes caía en la de facturación, que contesta otra. */
+  const naut=(c.auditoria_autorizacion||[]).length;
+  const irAut=c.surge?'surge':(naut?'autorizacion':'auditoria');
+  const n26=c.nbu2026||{};
+  const subAut=nreq?nreq+' requisito'+(nreq!==1?'s':'')+' SURGE'
+    :(n26.estado==='presupuesto'?'presupuesto previo'
+    :(n26.estado==='desuso'||n26.estado==='no_vigente_2026'?'no vigente en 2026'
+    :((c.nomenclador==='NBU'||c.unico_tipo==='lab')&&n26.seccion==='PMO'?'cobertura PMO'
+    :((c.nomenclador==='NBU'||c.unico_tipo==='lab')&&n26.seccion==='PE'?'fuera del PMO (P.E.)'
+    :(c.flags.requiere_norma?'requiere norma':(naut?naut+' punto'+(naut!==1?'s':'')+' a verificar':'sin requisitos cargados'))))));
+  t.push(`<button class="vtile warn" data-ir="${irAut}"><span class="vt-l">Autorización</span>
+    <span class="vt-v">Previa</span><span class="vt-s">${esc(subAut)}</span></button>`);
   // 4. muestra — para el usuario de carga es la diferencia entre cargar bien o mal
   if(c.muestra&&c.muestra.length){
     const m=c.muestra, uno=m.length===1?m[0]:null;
@@ -4996,7 +5115,10 @@ function veredictoHTML(c){
    equivalencia arrancaba abierta y del lado del PMO plegada, así que desde
    Prestaciones Médicas parecía que la equivalencia no existía. Existe en 1.183
    de las 1.221 prestaciones; lo que faltaba era verla. */
-const SEC_ABIERTAS=/Obligación de cobertura|Cuándo corresponde|Valorización|Lateralidad|Tipo de muestra|Qué abarca este código|Puede venir solicitada como|Equivalencia|También en Nomenclador Único|Sistema Único de Reintegro|Norma mínima de trabajo/i;
+/* «Estado en el NBU 2026» arranca abierta por la misma razón: la edición 2026
+   renumeró, y el estado cambia qué se puede facturar con ese número. Plegada sería
+   un dato que hay que saber que está para ir a buscarlo — justo el que no se sabe. */
+const SEC_ABIERTAS=/Obligación de cobertura|Cuándo corresponde|Estado en el NBU 2026|Valorización|Lateralidad|Tipo de muestra|Qué abarca este código|Puede venir solicitada como|Equivalencia|También en Nomenclador Único|Sistema Único de Reintegro|Norma mínima de trabajo/i;
 function plegState(){try{return JSON.parse(localStorage.getItem('nbu-secs'))||{};}catch(e){return {};}}
 function plegSave(o){try{localStorage.setItem('nbu-secs',JSON.stringify(o));}catch(e){}}
 function plegarSecciones(d){
@@ -5013,7 +5135,11 @@ function plegarSecciones(d){
     const n=cuerpo.querySelectorAll('.codechip,.cie-chip,.pill,.ld-code,.audit li,.vtrow,.norma-txt').length;
     if(n)lbl.insertAdjacentHTML('beforeend',`<span class="sc-n">${n}</span>`);
     sec.classList.add('pleg');
-    const abierta=(clave in st)?st[clave]:SEC_ABIERTAS.test(clave);
+    /* Un aviso dentro de la sección la abre aunque esté plegada en las preferencias:
+       plegar «Estado en el NBU 2026» una vez no puede esconder para siempre un cruce
+       que hay que revisar antes de liquidar. */
+    const fuerza=!!cuerpo.querySelector('.e26-aviso');
+    const abierta=fuerza||((clave in st)?st[clave]:SEC_ABIERTAS.test(clave));
     if(abierta)sec.classList.add('abierta');
     /* El título es un botón de verdad: como <div> no se alcanzaba con el tabulador y
        quien navega por teclado abría la ficha pero no podía desplegar ninguna de sus
@@ -5065,6 +5191,7 @@ function irASeccion(dr,clave){
   const mapa={cobertura:/Obligación de cobertura|Cuándo corresponde|Cobertura obligatoria/i,
               valor:/Valorización/i, surge:/Sistema Único de Reintegro/i,
               auditoria:/Normas de auditoría|Norma e interpretación/i,
+              autorizacion:/Auditoría de autorizaciones/i, estado2026:/Estado en el NBU 2026/i,
               lateralidad:/Lateralidad/i, frecuencia:/Frecuencia/i, muestra:/Tipo de muestra/i};
   const re=mapa[clave]; if(!re)return;
   const sec=[...dr.querySelectorAll('.sec')].find(x=>{const l=x.querySelector('.slabel');return l&&re.test(l.textContent);});
@@ -5379,6 +5506,13 @@ function openCode(code,origen){
     html+=`<div class="sec"><div class="slabel">También en Nomenclador Único (VISITAR)</div><div class="equiv-card"><div style="font-size:13px;color:var(--ink-2);margin-bottom:2px">Presente en ambos nomencladores.</div>${items}<div style="margin-top:6px;font-size:12px;color:var(--faint)">Tocá el código para abrir su ficha en el Nomenclador Único.</div></div></div>`;
   }
 
+  // ---- estado en el NBU 2026 ----
+  /* Va ANTES de la valorización a propósito. La actualización 2026 renumeró: hay 66
+     códigos que hoy nombran otra práctica y 436 que salieron de la edición. Mirar la
+     U.B. sin haber visto eso es el camino directo a liquidar la práctica equivocada
+     con el número correcto. */
+  if(c.nbu2026)html+=bloque2026(c);
+
   // valor
   const v=c.valor;
   const ubEff=getUB(c);
@@ -5394,7 +5528,7 @@ function openCode(code,origen){
     ${ubEff!=null?`<div class="big">${ubEff}</div><div class="lbl">${v.unidad}${v.ub_vigente!=null?' · <b style="color:var(--new)">vigente</b>':''}</div>`:`<div class="lbl" style="font-size:15px;color:var(--ink)">${novalor}</div>`}
     ${aran?`<div class="big" style="color:var(--accent-ink)">${aran}</div><div class="lbl">arancel (U.B. × ${fmtMoney(ubValue)})</div>`:''}
     <div class="arancel">${aran?'Arancel calculado con el valor de U.B. que cargaste arriba.':esc(v.arancel)}</div>
-    ${v.ub_vigente!=null?`<div class="val2024">U.B. <b>vigente</b> (act. al día): <b>${v.ub_vigente}</b>${v.ub!=null&&v.ub!==v.ub_vigente?` · ${ubRotulo(v)}: ${v.ub}`:''}${v.ub_actualizado_2024!=null&&v.ub_actualizado_2024!==v.ub_vigente?` · Anexo 2024: ${v.ub_actualizado_2024}`:''}</div>`
+    ${v.ub_vigente!=null?`<div class="val2024">U.B. <b>vigente</b> (${v.ub_vigente_fuente?esc(v.ub_vigente_fuente):'act. al día'}): <b>${v.ub_vigente}</b>${v.ub!=null&&v.ub!==v.ub_vigente?` · ${ubRotulo(v)}: ${v.ub}`:''}${v.ub_actualizado_2024!=null&&v.ub_actualizado_2024!==v.ub_vigente?` · Anexo 2024: ${v.ub_actualizado_2024}`:''}</div>`
       :(v.ub_actualizado_2024!=null?`<div class="val2024">Anexo Enero 2024 · U.B. actualizada: <b>${v.ub_actualizado_2024}</b>${v.ub!=null?` (${ubRotulo(v)}: ${v.ub})`:''}${aran?` · arancel 2024: <b>${fmtMoney(v.ub_actualizado_2024*ubValue)}</b>`:''}</div>`:'')}
     ${refNBU}
   </div></div>`;
@@ -5502,6 +5636,17 @@ function openCode(code,origen){
     const edA=c._orig&&JSON.stringify(c._orig.auditoria)!==JSON.stringify(c.auditoria);
     html+=`<div class="sec"><div class="slabel">Normas de auditoría / facturación${edA?'<span class="ovr-badge">editado</span>':''}</div><ul class="audit">${
       c.auditoria.map(a=>`<li>${linkCodes(esc(a))}</li>`).join('')}</ul></div>`;
+  }
+
+  /* Auditoría de autorizaciones: la otra mitad del trabajo. «¿Se puede cobrar y con
+     qué otros códigos?» y «¿corresponde autorizarla y con qué respaldo?» son dos
+     preguntas distintas, las contestan dos personas distintas y mezcladas en una
+     sola lista no se leen. Esta sale de la sección del NBU 2026 (P.M.O. es cobertura
+     obligatoria; P.E. queda fuera), de la norma de trabajo, de las sinonimias con
+     que puede venir pedida y de la normativa que la alcanza. */
+  if(c.auditoria_autorizacion&&c.auditoria_autorizacion.length){
+    html+=`<div class="sec"><div class="slabel">Auditoría de autorizaciones</div><ul class="audit aut">${
+      c.auditoria_autorizacion.map(a=>`<li>${linkCodes(esc(a))}</li>`).join('')}</ul></div>`;
   }
 
   // relaciones
